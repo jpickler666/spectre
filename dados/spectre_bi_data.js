@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "14/12/2026 17:00",
+  "atualizado_em": "14/12/2026 17:03",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 13873,
