@@ -1882,3 +1882,100 @@ async function atualizarGraficosBI() {
     btn.textContent = "🔄 Atualizar Gráficos";
   }
 }
+// =========================================================================
+// 6. MODO PÚBLICO (SOMENTE LEITURA) & AUTO-ATUALIZAÇÃO (GITHUB PAGES)
+// =========================================================================
+(function inicializarModoPublicoEAutoSync() {
+  if (!IS_PUBLIC_MODE) return;
+
+  document.body.classList.add("modo-publico");
+
+  // 1. Injeta CSS para ocultar botões/ações que dependem do servidor local
+  const style = document.createElement("style");
+  style.id = "spectre-public-css";
+  style.textContent = `
+    body.modo-publico #btn-atualizar-bi,
+    body.modo-publico #btn-analisar-saidas,
+    body.modo-publico #btn-importar-abs,
+    body.modo-publico #sel-periodo-motivos,
+    body.modo-publico button[onclick*="salvarSetor"],
+    body.modo-publico button[onclick*="excluirSetor"],
+    body.modo-publico button[onclick*="editarSetor"],
+    body.modo-publico button[onclick*="salvarOperador"],
+    body.modo-publico button[onclick*="excluirOperador"],
+    body.modo-publico button[onclick*="editarOperador"],
+    body.modo-publico button[onclick*="inativarOperador"],
+    body.modo-publico button[onclick*="reativarOperador"],
+    body.modo-publico button[onclick*="alternarAtestado"],
+    body.modo-publico button[onclick*="importarAbsExcel"],
+    body.modo-publico button[onclick*="salvarEmailID"],
+    body.modo-publico button[onclick*="excluirEmail"],
+    body.modo-publico button[onclick*="consultarCargaC6"],
+    body.modo-publico button[onclick*="baixarCargaCSV"],
+    body.modo-publico button[onclick*="carregarMotivosSaida"],
+    body.modo-publico button[onclick*="baixarMotivosSaidaCSV"],
+    body.modo-publico .somente-local {
+      display: none !important;
+    }
+    body.modo-publico select[onchange*="moverSetorOperador"] {
+      pointer-events: none;
+      opacity: 0.85;
+    }
+  `;
+  document.head.appendChild(style);
+
+  // 2. Oculta painéis que são exclusivamente formulários de cadastro/consulta MySQL
+  [
+    "inp-setor-nome",
+    "inp-op-login",
+    "inp-abs-file",
+    "em-id",
+    "inp-busca-contrato-carga",
+  ].forEach((id) => {
+    const el = document.getElementById(id);
+    const panel = el ? el.closest(".panel") : null;
+    if (panel) panel.classList.add("somente-local");
+  });
+
+  // 3. Atualiza selo de status na barra lateral e aviso da pizza
+  const pill = document.querySelector(".status-pill");
+  if (pill) {
+    const rotulo =
+      window.location.protocol === "file:"
+        ? "MODO VISUALIZAÇÃO"
+        : "MODO PÚBLICO • AUTO-SYNC";
+    pill.innerHTML = `<span class="status-dot"></span> ${rotulo}`;
+  }
+
+  const infoMotivos = document.getElementById("lbl-motivos-info");
+  if (infoMotivos) {
+    infoMotivos.textContent =
+      "Análise ao vivo no MySQL disponível apenas no servidor local.";
+  }
+
+  // 4. Auto-atualização a cada 60s quando hospedado via HTTP/HTTPS (GitHub Pages)
+  if (!window.location.protocol.startsWith("http")) return;
+
+  const versaoAtual = DATA.atualizado_em || "";
+  const INTERVALO_MS = 60000;
+
+  async function verificarNovaVersao() {
+    if (document.visibilityState !== "visible") return;
+    try {
+      const resp = await fetch(`dados/spectre_bi_data.js?t=${Date.now()}`, {
+        cache: "no-store",
+      });
+      if (!resp.ok) return;
+      const texto = await resp.text();
+      const match = texto.match(/"atualizado_em"\s*:\s*"([^"]+)"/);
+      if (match && match && match !== versaoAtual) {
+        mostrarToast("🔄 Novos dados publicados! Atualizando painel...");
+        setTimeout(() => window.location.reload(), 1500);
+      }
+    } catch (err) {
+      console.warn("Auto-sync indisponível no momento:", err);
+    }
+  }
+
+  setInterval(verificarNovaVersao, INTERVALO_MS);
+})();
