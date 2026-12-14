@@ -358,6 +358,76 @@ charts.motivosSaida = new Chart(document.getElementById("chartMotivosSaida"), {
 });
 
 let _ultimosMotivosItens = [];
+function renderizarMotivosSaidaSalvos(r) {
+  if (!r || !Array.isArray(r.resumo) || !r.resumo.length) return;
+  const resumo = r.resumo;
+  const info = document.getElementById("lbl-motivos-info");
+  const tbodyRes = document.getElementById("tbody-resumo-motivos");
+
+  const rotPer =
+    r.periodo === "dia"
+      ? `Último dia (${r.ultima_data})`
+      : `Mês atual até ${r.ultima_data}`;
+  if (info) {
+    info.textContent = `${rotPer} • Total analisado: ${Number(
+      r.total_saidas || 0
+    ).toLocaleString("pt-BR")} saída(s)`;
+  }
+
+  if (charts.motivosSaida) charts.motivosSaida.destroy();
+  charts.motivosSaida = new Chart(document.getElementById("chartMotivosSaida"), {
+    type: "pie",
+    data: {
+      labels: resumo.map((x) => `${x.motivo} (${x.qtd})`),
+      datasets: [
+        {
+          data: resumo.map((x) => x.qtd),
+          backgroundColor: resumo.map((x) => x.cor),
+          borderColor: "#13161C",
+          borderWidth: 2,
+        },
+      ],
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: {
+          position: "bottom",
+          labels: { color: "#F3F5F8", padding: 10, font: { size: 11 } },
+        },
+        tooltip: {
+          callbacks: {
+            label: (ctx) => {
+              const item = resumo[ctx.dataIndex];
+              return item
+                ? ` ${item.motivo}: ${item.qtd.toLocaleString("pt-BR")} (${item.pct}%)`
+                : "";
+            },
+          },
+        },
+      },
+    },
+  });
+
+  if (tbodyRes) {
+    tbodyRes.innerHTML = resumo
+      .map(
+        (x) => `<tr>
+          <td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${esc(
+            x.cor
+          )};margin-right:8px;"></span><strong>${esc(x.motivo)}</strong></td>
+          <td><strong>${Number(x.qtd).toLocaleString("pt-BR")}</strong></td>
+          <td><span class="pill pill-muted">${x.pct}%</span></td>
+        </tr>`
+      )
+      .join("");
+  }
+}
+
+if (cg.motivos_saida) {
+  renderizarMotivosSaidaSalvos(cg.motivos_saida);
+}
 
 async function carregarMotivosSaida() {
   const periodo = document.getElementById("sel-periodo-motivos")?.value || "mes";
