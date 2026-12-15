@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 14:43",
+  "atualizado_em": "15/12/2026 14:54",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -523,8 +523,8 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "geiciane-m",
         "nome": "GEICIANE PEREIRA MARQUES",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
+        "setor": "OLOS TARDE",
+        "supervisor": "VICTOR",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -1140,7 +1140,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "geiciane-m",
         "nome": "GEICIANE PEREIRA MARQUES",
-        "setor": "OLOS MANHA",
+        "setor": "OLOS TARDE",
         "data_entrada": "03/11/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1375,6 +1375,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "15/12/2026 14:54",
+        "login": "geiciane-m",
+        "nome": "GEICIANE PEREIRA MARQUES",
+        "de": "OLOS MANHA",
+        "para": "OLOS TARDE"
+      },
       {
         "data": "15/12/2026 14:43",
         "login": "kleycyane-",
@@ -2777,8 +2784,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3391,8 +3398,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3978,8 +3985,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4583,8 +4590,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5197,8 +5204,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5775,8 +5782,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6380,8 +6387,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7003,8 +7010,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7617,8 +7624,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8195,8 +8202,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true

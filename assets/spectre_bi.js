@@ -1839,25 +1839,51 @@ function gerarCapacityPNG(copiarClipboard = false) {
       if (!grupos[o.setor]) grupos[o.setor] = { sup: o.supervisor, ops: [] };
       grupos[o.setor].ops.push(o);
     });
-
-    const setoresArr = Object.entries(grupos).sort((a, b) => b[1].ops.length - a[1].ops.length);
+    const setoresArr = Object.entries(grupos).sort(
+      (a, b) => b.ops.length - a.ops.length
+    );
     const curta = base.filter((x) => x.faixa === "Faixa Curta").length;
     const longa = base.filter((x) => x.faixa === "Faixa Longa").length;
 
-    const W = 860;
-    let alturaGrupos = 0;
-    setoresArr.forEach(([, g]) => { alturaGrupos += 40 + g.ops.length * 26 + 18; });
-    const H = 205 + alturaGrupos + 45;
+    // Layout Widescreen (2 colunas balanceadas para ficar "gordinho" e legível sem zoom)
+    const NUM_COLS = setoresArr.length > 1 ? 2 : 1;
+    const PAD = 32;
+    const GAP = 24;
+    const COL_W = 776;
+    const W = PAD * 2 + NUM_COLS * COL_W + (NUM_COLS - 1) * GAP; // 1640px com 2 colunas
+    const ROW_H = 30;
+    const HDR_H = 38;
+    const BLOCK_GAP = 18;
 
-    const SCALE = Math.min(3840 / W, 16000 / H);
+    // Distribui cada setor na coluna mais curta para equilibrar a altura
+    const colunas = Array.from({ length: NUM_COLS }, () => ({ altura: 0, itens: [] }));
+    setoresArr.forEach(([nomeSetor, g]) => {
+      let menor = 0;
+      for (let i = 1; i < NUM_COLS; i++) {
+        if (colunas[i].altura < colunas[menor].altura) menor = i;
+      }
+      const altBloco = HDR_H + 4 + g.ops.length * ROW_H + BLOCK_GAP;
+      colunas[menor].itens.push([nomeSetor, g]);
+      colunas[menor].altura += altBloco;
+    });
+
+    const maxColH = Math.max(...colunas.map((c) => c.altura));
+    const TOP_CONTENT_Y = 204;
+    const H = TOP_CONTENT_Y + maxColH + 48;
+
+    const SCALE = Math.min(3840 / W, 16000 / H, 2.5);
     const cv = document.createElement("canvas");
     cv.width = Math.round(W * SCALE);
     cv.height = Math.round(H * SCALE);
     const ctx = cv.getContext("2d");
     ctx.scale(SCALE, SCALE);
 
-    const cortar = (t, m) => (String(t || "").length > m ? String(t).slice(0, m - 1) + "…" : String(t || ""));
+    const cortar = (t, m) => {
+      const s = String(t || "");
+      return s.length > m ? s.slice(0, m - 1) + "…" : s;
+    };
 
+    // Fundo + barra gradiente no topo
     ctx.fillStyle = "#0B0D10";
     ctx.fillRect(0, 0, W, H);
     const grad = ctx.createLinearGradient(0, 0, W, 0);
@@ -1865,81 +1891,117 @@ function gerarCapacityPNG(copiarClipboard = false) {
     grad.addColorStop(0.5, "#00D4FF");
     grad.addColorStop(1, "#A855F7");
     ctx.fillStyle = grad;
-    ctx.fillRect(0, 0, W, 6);
+    ctx.fillRect(0, 0, W, 7);
 
+    // Cabeçalho
     const hoje = new Date().toLocaleDateString("pt-BR");
     ctx.fillStyle = "#00D4FF";
-    ctx.font = "bold 12px Segoe UI";
-    ctx.fillText("SPECTRE OS • CAPACITY OPERACIONAL POR SETOR (SOMENTE ATIVOS)", 28, 36);
+    ctx.font = "bold 13px Segoe UI";
+    ctx.fillText("SPECTRE OS • CAPACITY OPERACIONAL POR SETOR (SOMENTE ATIVOS)", PAD, 38);
     ctx.fillStyle = "#F3F5F8";
-    ctx.font = "bold 24px Segoe UI";
-    ctx.fillText(`Capacity C6 Bank — ${hoje}`, 28, 68);
+    ctx.font = "bold 28px Segoe UI";
+    ctx.fillText(`Capacity C6 Bank — ${hoje}`, PAD, 74);
 
-    [
+    // 4 KPI Cards distribuídos em toda a largura
+    const kpis = [
       { lbl: "ATIVOS TOTAL", val: String(base.length), cor: "#00E676" },
-      { lbl: "FAIXA CURTA", val: String(curta), cor: "#00D4FF" },
-      { lbl: "FAIXA LONGA", val: String(longa), cor: "#FFB020" },
-      { lbl: "SETORES", val: String(setoresArr.length), cor: "#A855F7" },
-    ].forEach((k, i) => {
-      const x = 28 + i * 204;
+      { lbl: "FAIXA CURTA (≤60d)", val: String(curta), cor: "#00D4FF" },
+      { lbl: "FAIXA LONGA (61d+)", val: String(longa), cor: "#FFB020" },
+      { lbl: "SETORES ATIVOS", val: String(setoresArr.length), cor: "#A855F7" },
+    ];
+    const kpiGap = 18;
+    const kpiW = (W - PAD * 2 - kpiGap * 3) / 4;
+    kpis.forEach((k, i) => {
+      const x = PAD + i * (kpiW + kpiGap);
       ctx.fillStyle = "#13161C";
-      ctx.fillRect(x, 88, 192, 74);
+      ctx.fillRect(x, 96, kpiW, 82);
       ctx.fillStyle = k.cor;
-      ctx.fillRect(x, 88, 192, 4);
+      ctx.fillRect(x, 96, kpiW, 5);
       ctx.fillStyle = "#8A94A6";
-      ctx.font = "bold 11px Segoe UI";
-      ctx.fillText(k.lbl, x + 12, 113);
+      ctx.font = "bold 12px Segoe UI";
+      ctx.fillText(k.lbl, x + 16, 124);
       ctx.fillStyle = "#F3F5F8";
-      ctx.font = "bold 28px Segoe UI";
-      ctx.fillText(k.val, x + 12, 148);
+      ctx.font = "bold 34px Segoe UI";
+      ctx.fillText(k.val, x + 16, 164);
     });
 
-    let y = 192;
-    setoresArr.forEach(([nomeSetor, g]) => {
-      // Cabeçalho do setor
-      ctx.fillStyle = "#1A1E26";
-      ctx.fillRect(28, y, W - 56, 30);
-      ctx.fillStyle = "#00D4FF";
-      ctx.fillRect(28, y, 4, 30);
-      ctx.font = "bold 13px Segoe UI";
-      ctx.fillText(`${nomeSetor.toUpperCase()}  •  SUP: ${cortar(g.sup, 28)}`, 40, y + 20);
-      ctx.fillStyle = "#00E676";
-      ctx.textAlign = "right";
-      ctx.fillText(`${g.ops.length} ATIVO(S)`, W - 40, y + 20);
-      ctx.textAlign = "left";
-      y += 34;
+    // Renderização das colunas lado a lado
+    colunas.forEach((col, colIdx) => {
+      const x = PAD + colIdx * (COL_W + GAP);
+      let y = TOP_CONTENT_Y;
 
-      g.ops.forEach((o, idx) => {
-        ctx.fillStyle = idx % 2 === 0 ? "#13161C" : "#161B24";
-        ctx.fillRect(28, y, W - 56, 24);
+      col.itens.forEach(([nomeSetor, g]) => {
+        // Cabeçalho do setor
+        ctx.fillStyle = "#1A1E26";
+        ctx.fillRect(x, y, COL_W, HDR_H);
+        ctx.fillStyle = "#00D4FF";
+        ctx.fillRect(x, y, 5, HDR_H);
+
         ctx.fillStyle = "#F3F5F8";
-        ctx.font = "bold 12px Segoe UI";
-        ctx.fillText(cortar(o.nome, 34), 40, y + 16);
-        ctx.fillStyle = "#8A94A6";
-        ctx.font = "11px Consolas";
-        ctx.fillText(cortar(o.login, 16), 340, y + 16);
-        ctx.fillStyle = o.faixa === "Faixa Curta" ? "#00D4FF" : o.faixa === "Faixa Longa" ? "#FFB020" : "#A855F7";
-        ctx.font = "bold 11px Segoe UI";
-        ctx.fillText(o.faixa, 495, y + 16);
-        ctx.fillStyle = "#A8F0C6";
-        ctx.font = "bold 11px Segoe UI";
+        ctx.font = "bold 14px Segoe UI";
+        ctx.fillText(
+          `${cortar(nomeSetor.toUpperCase(), 26)}  •  SUP: ${cortar(g.sup, 24)}`,
+          x + 14,
+          y + 24
+        );
+
+        ctx.fillStyle = "#00E676";
+        ctx.font = "bold 13px Segoe UI";
         ctx.textAlign = "right";
-        ctx.fillText(`Adm: ${o.admissao}`, W - 40, y + 16);
+        ctx.fillText(`${g.ops.length} ATIVO(S)`, x + COL_W - 14, y + 24);
         ctx.textAlign = "left";
-        y += 26;
+        y += HDR_H + 4;
+
+        // Funcionários do setor
+        g.ops.forEach((o, idx) => {
+          ctx.fillStyle = idx % 2 === 0 ? "#13161C" : "#171C26";
+          ctx.fillRect(x, y, COL_W, ROW_H - 2);
+
+          ctx.fillStyle = "#F3F5F8";
+          ctx.font = "bold 13px Segoe UI";
+          ctx.fillText(cortar(o.nome, 30), x + 14, y + 19);
+
+          ctx.fillStyle = "#8A94A6";
+          ctx.font = "12px Consolas";
+          ctx.fillText(cortar(o.login, 15), x + 310, y + 19);
+
+          ctx.fillStyle =
+            o.faixa === "Faixa Curta"
+              ? "#00D4FF"
+              : o.faixa === "Faixa Longa"
+              ? "#FFB020"
+              : "#A855F7";
+          ctx.font = "bold 12px Segoe UI";
+          ctx.fillText(o.faixa, x + 465, y + 19);
+
+          ctx.fillStyle = "#A8F0C6";
+          ctx.font = "bold 12px Segoe UI";
+          ctx.textAlign = "right";
+          ctx.fillText(`Adm: ${o.admissao}`, x + COL_W - 14, y + 19);
+          ctx.textAlign = "left";
+
+          y += ROW_H;
+        });
+
+        y += BLOCK_GAP;
       });
-      y += 18;
     });
 
+    // Rodapé
     ctx.fillStyle = "#8A94A6";
-    ctx.font = "11px Segoe UI";
-    ctx.fillText(`Gerado em 4K pelo Spectre OS em ${new Date().toLocaleString("pt-BR")}`, 28, H - 16);
+    ctx.font = "12px Segoe UI";
+    ctx.fillText(
+      `Gerado em 4K pelo Spectre OS em ${new Date().toLocaleString("pt-BR")}`,
+      PAD,
+      H - 16
+    );
 
     exportarCanvasPNG(cv, `CAPACITY_C6_${hoje.replace(/\//g, "-")}_4K.png`, copiarClipboard);
   } catch (e) {
     alert("Erro ao gerar Capacity PNG: " + e.message);
   }
 }
+
 
 renderCapacity();
 
