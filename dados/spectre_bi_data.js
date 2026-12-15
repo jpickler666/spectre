@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 14:41",
+  "atualizado_em": "15/12/2026 14:42",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -236,7 +236,7 @@ window.SPECTRE_BI_DATA = {
         "login": "mara-max",
         "nome": "MARA MAX AUGUSTO",
         "setor": "BACKOFFICE",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -605,7 +605,7 @@ window.SPECTRE_BI_DATA = {
         "login": "hevellyn-h",
         "nome": "HEVELLYN HAUPTMAN GOMES",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -614,7 +614,7 @@ window.SPECTRE_BI_DATA = {
         "login": "jg-ramos",
         "nome": "JOAO GUILHERME RAMOS DE SOUZA",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -623,7 +623,7 @@ window.SPECTRE_BI_DATA = {
         "login": "matheus-p",
         "nome": "MATHEUS PIRES DE OLIVEIRA",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -632,7 +632,7 @@ window.SPECTRE_BI_DATA = {
         "login": "nicolly-ap",
         "nome": "NICOLLY APARECIDA GONCALVES",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -641,7 +641,7 @@ window.SPECTRE_BI_DATA = {
         "login": "sandro-j",
         "nome": "SANDRO JOAO DE LARIA MARCON",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -650,7 +650,7 @@ window.SPECTRE_BI_DATA = {
         "login": "saulo_s",
         "nome": "SAULO RICARDO CORREA SALLES",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -794,7 +794,7 @@ window.SPECTRE_BI_DATA = {
     "setores": [
       {
         "nome": "RECEPITIVO",
-        "supervisor": "EVELISE"
+        "supervisor": "SUELLEM"
       },
       {
         "nome": "RENEG",
@@ -802,7 +802,7 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "BACKOFFICE",
-        "supervisor": "EVELISE"
+        "supervisor": "SUELLEM"
       },
       {
         "nome": "MAIORES SALDOS",
@@ -2309,7 +2309,7 @@ window.SPECTRE_BI_DATA = {
         "login": "keila-b",
         "nome": "KEILA CRISTINA NUNES BATISTA",
         "setor": "BACKOFFICE",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "ativo": false,
         "faltas": 2,
         "datas": [
@@ -2402,7 +2402,7 @@ window.SPECTRE_BI_DATA = {
         "login": "hevellyn-h",
         "nome": "HEVELLYN HAUPTMAN GOMES",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2413,7 +2413,7 @@ window.SPECTRE_BI_DATA = {
         "login": "jg-ramos",
         "nome": "JOAO GUILHERME RAMOS DE SOUZA",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2435,7 +2435,7 @@ window.SPECTRE_BI_DATA = {
         "login": "saulo_s",
         "nome": "SAULO RICARDO CORREA SALLES",
         "setor": "RECEPITIVO",
-        "supervisor": "EVELISE",
+        "supervisor": "SUELLEM",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2453,7 +2453,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -2498,7 +2498,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2867,7 +2867,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2876,7 +2876,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2885,7 +2885,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2894,7 +2894,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2903,7 +2903,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2912,7 +2912,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3058,7 +3058,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -3121,7 +3121,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3472,7 +3472,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3481,7 +3481,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3490,7 +3490,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3499,7 +3499,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3508,7 +3508,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3517,7 +3517,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3699,7 +3699,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4059,7 +4059,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4068,7 +4068,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4077,7 +4077,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4086,7 +4086,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4095,7 +4095,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4104,7 +4104,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4286,7 +4286,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4295,7 +4295,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4673,7 +4673,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4682,7 +4682,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4691,7 +4691,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4700,7 +4700,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4709,7 +4709,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4718,7 +4718,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4882,7 +4882,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -4900,7 +4900,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4909,7 +4909,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5287,7 +5287,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5296,7 +5296,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5305,7 +5305,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5314,7 +5314,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5323,7 +5323,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5505,7 +5505,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5514,7 +5514,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5874,7 +5874,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5883,7 +5883,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5892,7 +5892,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5901,7 +5901,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5910,7 +5910,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5919,7 +5919,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6101,7 +6101,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6110,7 +6110,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6479,7 +6479,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6488,7 +6488,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6497,7 +6497,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6506,7 +6506,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6515,7 +6515,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6524,7 +6524,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6697,7 +6697,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -6715,7 +6715,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6724,7 +6724,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7102,7 +7102,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7111,7 +7111,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7120,7 +7120,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7129,7 +7129,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7138,7 +7138,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7311,7 +7311,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -7329,7 +7329,7 @@ window.SPECTRE_BI_DATA = {
           "login": "keila-b",
           "nome": "KEILA CRISTINA NUNES BATISTA",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7338,7 +7338,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7707,7 +7707,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7716,7 +7716,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7725,7 +7725,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7734,7 +7734,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7743,7 +7743,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7907,7 +7907,7 @@ window.SPECTRE_BI_DATA = {
           "login": "mara-max",
           "nome": "MARA MAX AUGUSTO",
           "setor": "BACKOFFICE",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8276,7 +8276,7 @@ window.SPECTRE_BI_DATA = {
           "login": "hevellyn-h",
           "nome": "HEVELLYN HAUPTMAN GOMES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8285,7 +8285,7 @@ window.SPECTRE_BI_DATA = {
           "login": "jg-ramos",
           "nome": "JOAO GUILHERME RAMOS DE SOUZA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8294,7 +8294,7 @@ window.SPECTRE_BI_DATA = {
           "login": "matheus-p",
           "nome": "MATHEUS PIRES DE OLIVEIRA",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8303,7 +8303,7 @@ window.SPECTRE_BI_DATA = {
           "login": "nicolly-ap",
           "nome": "NICOLLY APARECIDA GONCALVES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8312,7 +8312,7 @@ window.SPECTRE_BI_DATA = {
           "login": "sandro-j",
           "nome": "SANDRO JOAO DE LARIA MARCON",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8321,7 +8321,7 @@ window.SPECTRE_BI_DATA = {
           "login": "saulo_s",
           "nome": "SAULO RICARDO CORREA SALLES",
           "setor": "RECEPITIVO",
-          "supervisor": "EVELISE",
+          "supervisor": "SUELLEM",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
