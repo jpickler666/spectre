@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 14:54",
+  "atualizado_em": "15/12/2026 14:55",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -550,8 +550,8 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
+        "setor": "OLOS TARDE",
+        "supervisor": "VICTOR",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -1124,7 +1124,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
-        "setor": "OLOS MANHA",
+        "setor": "OLOS TARDE",
         "ativo": true,
         "data_entrada": "23/11/2026",
         "faixa": "Faixa Curta"
@@ -1375,6 +1375,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "15/12/2026 14:55",
+        "login": "l-negrao",
+        "nome": "LUCAS DE OLIVEIRA NEGRAO",
+        "de": "OLOS MANHA",
+        "para": "OLOS TARDE"
+      },
       {
         "data": "15/12/2026 14:54",
         "login": "geiciane-m",
@@ -2341,8 +2348,8 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
+        "setor": "OLOS TARDE",
+        "supervisor": "VICTOR",
         "ativo": true,
         "faltas": 2,
         "datas": [
@@ -2820,8 +2827,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3101,8 +3108,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -3688,8 +3695,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -4626,8 +4633,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5240,8 +5247,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5818,8 +5825,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6432,8 +6439,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7055,8 +7062,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7660,8 +7667,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8229,8 +8236,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
