@@ -124,6 +124,11 @@ function exportarCanvasPNG(cv, nomeArquivo, copiarClipboard = false) {
 
 // --- NAVEGAÇÃO ENTRE ABAS ---
 const TITULOS = {
+    "tab-capacity": [
+    "Capacity Operacional por Setor — C6 Bank",
+    "Quadro de funcionários ativos, supervisores, faixas e datas de admissão (sem desligados)",
+  ],
+
   "tab-campanhas": [
     "Campanhas no Ar & Elegibilidade de Desconto",
     "Acompanhamento de campanhas ativas e faixas de atraso (Curta ≤60d / Longa 61d+)",
@@ -1020,6 +1025,28 @@ function renderOperadoresDia() {
     `<tr><td colspan="4" class="empty-cell">Nenhum operador encontrado.</td></tr>`;
 }
 
+async function sincronizarEmailsSheets() {
+  const btn = document.getElementById("btn-sync-sheets-emails");
+  const caminho = (document.getElementById("inp-url-sheets-emails")?.value || "").trim();
+  if (btn) { btn.disabled = true; btn.textContent = "⏳ Lendo Drive..."; }
+  try {
+    const r = await postAPI("/api/email/sincronizar-sheets", {
+      caminho: caminho.endsWith(".json") ? caminho : "",
+    });
+    alert(`✅ Sincronizado com AÇÕES MASSIVAS!\n\n• Novos: ${r.novos}\n• Atualizados: ${r.atualizados}\n• Ignorados (vermelho/inativo): ${r.ignorados}\n• Total no BI: ${r.total}`);
+    location.reload();
+  } catch (e) {
+    alert("Erro ao sincronizar: " + e.message);
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = "🔄 Sincronizar AÇÕES MASSIVAS"; }
+  }
+}
+
+const savedSheetsUrl = localStorage.getItem("spectre_sheets_emails_url");
+if (savedSheetsUrl && document.getElementById("inp-url-sheets-emails")) {
+  document.getElementById("inp-url-sheets-emails").value = savedSheetsUrl;
+}
+
 function atualizarPorMes() {
   const mesSel = document.getElementById("filtro-mes-abs")?.value || "TODOS";
   const datasDoMes = obterDatasDoMesSelecionado();
@@ -1712,6 +1739,209 @@ function gerarRelatorioCapacity() {
     alert("Erro ao gerar Capacity: " + e.message);
   }
 }
+
+// =========================================================================
+// CAPACITY (C6) — SOMENTE ATIVOS (SEM DESLIGADOS NA TELA E NO PNG 4K)
+// =========================================================================
+function obterBaseCapacityAtivos() {
+  const ativos = (cadastro || []).filter((o) => o.ativo !== false);
+  return ativos.map((o) => {
+    const k = (o.login || "").trim().toLowerCase();
+    const setor = o.setor || "Sem Setor";
+    return {
+      nome: o.nome || o.login,
+      login: o.login || "",
+      setor,
+      supervisor: mapaSupLocal[setor] || o.supervisor || "--",
+      faixa: o.faixa || mapaFaixa[k] || "Faixa Curta",
+      admissao: o.data_entrada || mapaEntrada[k] || "--",
+    };
+  }).sort((a, b) => a.setor.localeCompare(b.setor) || a.nome.localeCompare(b.nome));
+}
+
+function renderCapacity() {
+    const tbody = document.getElementById("tbody-capacity");
+  if (!tbody) return;
+
+  const selSetor = document.getElementById("filtro-cap-setor");
+  if (selSetor && !selSetor.options.length) {
+    selSetor.innerHTML = `<option value="TODOS">Todos os setores</option>` + optsSetores;
+  }
+
+  const base = obterBaseCapacityAtivos();
+  const porSetor = {};
+  let curta = 0, longa = 0;
+  base.forEach((o) => {
+    porSetor[o.setor] = (porSetor[o.setor] || 0) + 1;
+    if (o.faixa === "Faixa Curta") curta++;
+    else if (o.faixa === "Faixa Longa") longa++;
+  });
+
+  document.getElementById("kpi-cap-total").textContent = base.length;
+  document.getElementById("kpi-cap-curta").textContent = curta;
+  document.getElementById("kpi-cap-longa").textContent = longa;
+  document.getElementById("kpi-cap-setores").textContent = Object.keys(porSetor).length;
+
+  // Gráfico de headcount por setor
+    const setoresOrd = Object.entries(porSetor).sort((a, b) => b[1] - a[1]);
+  if (charts.capacitySetor) charts.capacitySetor.destroy();
+  const cvChart = document.getElementById("chartCapacitySetor");
+  if (cvChart) {
+    charts.capacitySetor = new Chart(cvChart, {
+      type: "bar",
+      data: {
+        labels: setoresOrd.map((x) => x[0]),
+        datasets: [{
+          label: "Ativos no Setor",
+          data: setoresOrd.map((x) => x[1]),
+          backgroundColor: "#00D4FF",
+          borderRadius: 6,
+          maxBarThickness: 42,
+        }],
+      },
+      options: optBar,
+    });
+  }
+
+  // Filtros da tabela
+  const busca = (document.getElementById("busca-cap")?.value || "").trim().toLowerCase();
+  const fSetor = selSetor?.value || "TODOS";
+  const fFaixa = document.getElementById("filtro-cap-faixa")?.value || "TODAS";
+
+  const filtrados = base.filter((o) => {
+    if (fSetor !== "TODOS" && o.setor !== fSetor) return false;
+    if (fFaixa !== "TODAS" && o.faixa !== fFaixa) return false;
+    if (busca && !`${o.nome} ${o.login} ${o.setor} ${o.supervisor} ${o.admissao}`.toLowerCase().includes(busca)) return false;
+    return true;
+  });
+
+  document.getElementById("lbl-qtd-cap").textContent = `${filtrados.length} ativo(s)`;
+  tbody.innerHTML = filtrados.map((o) => {
+    const pillFx = o.faixa === "Faixa Curta" ? "pill-safra" : o.faixa === "Faixa Longa" ? "pill-warn" : "pill-c6";
+    return `<tr>
+      <td><strong>${esc(o.setor)}</strong></td>
+      <td>${esc(o.supervisor)}</td>
+      <td><strong>${esc(o.nome)}</strong><div class="sub-cell"><code>${esc(o.login)}</code></div></td>
+      <td><span class="pill ${pillFx}">${esc(o.faixa)}</span></td>
+      <td><strong>${esc(o.admissao)}</strong></td>
+      <td><span class="pill pill-ok">ATIVO</span></td>
+    </tr>`;
+  }).join("") || `<tr><td colspan="6" class="empty-cell">Nenhum funcionário ativo encontrado.</td></tr>`;
+}
+
+function gerarCapacityPNG(copiarClipboard = false) {
+  try {
+    const base = obterBaseCapacityAtivos(); // Somente ativos (SEM desligados!)
+    if (!base.length) return alert("Nenhum funcionário ativo cadastrado para gerar o Capacity PNG.");
+
+    const grupos = {};
+    base.forEach((o) => {
+      if (!grupos[o.setor]) grupos[o.setor] = { sup: o.supervisor, ops: [] };
+      grupos[o.setor].ops.push(o);
+    });
+
+    const setoresArr = Object.entries(grupos).sort((a, b) => b[1].ops.length - a[1].ops.length);
+    const curta = base.filter((x) => x.faixa === "Faixa Curta").length;
+    const longa = base.filter((x) => x.faixa === "Faixa Longa").length;
+
+    const W = 860;
+    let alturaGrupos = 0;
+    setoresArr.forEach(([, g]) => { alturaGrupos += 40 + g.ops.length * 26 + 18; });
+    const H = 205 + alturaGrupos + 45;
+
+    const SCALE = Math.min(3840 / W, 16000 / H);
+    const cv = document.createElement("canvas");
+    cv.width = Math.round(W * SCALE);
+    cv.height = Math.round(H * SCALE);
+    const ctx = cv.getContext("2d");
+    ctx.scale(SCALE, SCALE);
+
+    const cortar = (t, m) => (String(t || "").length > m ? String(t).slice(0, m - 1) + "…" : String(t || ""));
+
+    ctx.fillStyle = "#0B0D10";
+    ctx.fillRect(0, 0, W, H);
+    const grad = ctx.createLinearGradient(0, 0, W, 0);
+    grad.addColorStop(0, "#00E676");
+    grad.addColorStop(0.5, "#00D4FF");
+    grad.addColorStop(1, "#A855F7");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, 6);
+
+    const hoje = new Date().toLocaleDateString("pt-BR");
+    ctx.fillStyle = "#00D4FF";
+    ctx.font = "bold 12px Segoe UI";
+    ctx.fillText("SPECTRE OS • CAPACITY OPERACIONAL POR SETOR (SOMENTE ATIVOS)", 28, 36);
+    ctx.fillStyle = "#F3F5F8";
+    ctx.font = "bold 24px Segoe UI";
+    ctx.fillText(`Capacity C6 Bank — ${hoje}`, 28, 68);
+
+    [
+      { lbl: "ATIVOS TOTAL", val: String(base.length), cor: "#00E676" },
+      { lbl: "FAIXA CURTA", val: String(curta), cor: "#00D4FF" },
+      { lbl: "FAIXA LONGA", val: String(longa), cor: "#FFB020" },
+      { lbl: "SETORES", val: String(setoresArr.length), cor: "#A855F7" },
+    ].forEach((k, i) => {
+      const x = 28 + i * 204;
+      ctx.fillStyle = "#13161C";
+      ctx.fillRect(x, 88, 192, 74);
+      ctx.fillStyle = k.cor;
+      ctx.fillRect(x, 88, 192, 4);
+      ctx.fillStyle = "#8A94A6";
+      ctx.font = "bold 11px Segoe UI";
+      ctx.fillText(k.lbl, x + 12, 113);
+      ctx.fillStyle = "#F3F5F8";
+      ctx.font = "bold 28px Segoe UI";
+      ctx.fillText(k.val, x + 12, 148);
+    });
+
+    let y = 192;
+    setoresArr.forEach(([nomeSetor, g]) => {
+      // Cabeçalho do setor
+      ctx.fillStyle = "#1A1E26";
+      ctx.fillRect(28, y, W - 56, 30);
+      ctx.fillStyle = "#00D4FF";
+      ctx.fillRect(28, y, 4, 30);
+      ctx.font = "bold 13px Segoe UI";
+      ctx.fillText(`${nomeSetor.toUpperCase()}  •  SUP: ${cortar(g.sup, 28)}`, 40, y + 20);
+      ctx.fillStyle = "#00E676";
+      ctx.textAlign = "right";
+      ctx.fillText(`${g.ops.length} ATIVO(S)`, W - 40, y + 20);
+      ctx.textAlign = "left";
+      y += 34;
+
+      g.ops.forEach((o, idx) => {
+        ctx.fillStyle = idx % 2 === 0 ? "#13161C" : "#161B24";
+        ctx.fillRect(28, y, W - 56, 24);
+        ctx.fillStyle = "#F3F5F8";
+        ctx.font = "bold 12px Segoe UI";
+        ctx.fillText(cortar(o.nome, 34), 40, y + 16);
+        ctx.fillStyle = "#8A94A6";
+        ctx.font = "11px Consolas";
+        ctx.fillText(cortar(o.login, 16), 340, y + 16);
+        ctx.fillStyle = o.faixa === "Faixa Curta" ? "#00D4FF" : o.faixa === "Faixa Longa" ? "#FFB020" : "#A855F7";
+        ctx.font = "bold 11px Segoe UI";
+        ctx.fillText(o.faixa, 495, y + 16);
+        ctx.fillStyle = "#A8F0C6";
+        ctx.font = "bold 11px Segoe UI";
+        ctx.textAlign = "right";
+        ctx.fillText(`Adm: ${o.admissao}`, W - 40, y + 16);
+        ctx.textAlign = "left";
+        y += 26;
+      });
+      y += 18;
+    });
+
+    ctx.fillStyle = "#8A94A6";
+    ctx.font = "11px Segoe UI";
+    ctx.fillText(`Gerado em 4K pelo Spectre OS em ${new Date().toLocaleString("pt-BR")}`, 28, H - 16);
+
+    exportarCanvasPNG(cv, `CAPACITY_C6_${hoje.replace(/\//g, "-")}_4K.png`, copiarClipboard);
+  } catch (e) {
+    alert("Erro ao gerar Capacity PNG: " + e.message);
+  }
+}
+
+renderCapacity();
 
 async function salvarSetor() {
   try {

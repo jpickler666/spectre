@@ -19,6 +19,7 @@
     <div>
       <div class="nav-title">Páginas do Painel</div>
       <div class="nav" id="nav-menu">
+        <button data-tab="tab-capacity">📋 Capacity (C6)</button>
         <button class="active" data-tab="tab-campanhas">🎯 Campanhas &amp; Descontos</button>
         <button data-tab="tab-carga">📦 Dados de Carga (C6)</button>
         <button data-tab="tab-operadores">👥 Operadores ABS (C6)</button>
@@ -489,6 +490,10 @@
 
     <!-- ABA 4: IDs DE E-MAIL (SAFRA & C6) -->
     <section id="tab-emails" class="tab-page">
+      <div class="form-row mb-8">
+        <input type="text" id="inp-url-sheets-emails" placeholder="Cole a URL /exec do Apps Script (AÇÕES MASSIVAS)..." style="flex:1;" />
+      <button id="btn-sync-sheets-emails" class="btn btn-cyan" onclick="sincronizarEmailsSheets()">🔄 Sincronizar AÇÕES MASSIVAS</button>
+    </div>
       <div class="panel">
         <div class="panel-header">
           <h3>➕ Cadastrar ID de E-mail (com Texto e Arte)</h3>
@@ -540,7 +545,82 @@
         </div>
       </div>
     </section>
-  </main>
+  
+    <!-- ABA 5: CAPACITY (C6) — SOMENTE ATIVOS (SEM DESLIGADOS) -->
+<section id="tab-capacity" class="tab-page">
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Ativos (Capacity)</div>
+      <div class="kpi-value" id="kpi-cap-total">0</div>
+      <div class="kpi-sub ok">Operadores na ativa</div>
+    </div>
+    <div class="kpi-card cyan">
+      <div class="kpi-label">Faixa Curta (≤60d)</div>
+      <div class="kpi-value" id="kpi-cap-curta">0</div>
+      <div class="kpi-sub ok">Headcount curta</div>
+    </div>
+    <div class="kpi-card amber">
+      <div class="kpi-label">Faixa Longa (61d+)</div>
+      <div class="kpi-value" id="kpi-cap-longa">0</div>
+      <div class="kpi-sub">Headcount longa</div>
+    </div>
+    <div class="kpi-card purple">
+      <div class="kpi-label">Setores / Equipes</div>
+      <div class="kpi-value" id="kpi-cap-setores">0</div>
+      <div class="kpi-sub">Com operadores ativos</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header">
+      <div>
+        <h3>📋 Capacity por Setor &amp; Admissão (Somente Ativos)</h3>
+        <span id="lbl-cap-info">Desligados ocultos automaticamente no painel e no PNG 4K</span>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-cyan" onclick="gerarCapacityPNG(false)">📸 Baixar Capacity (PNG 4K)</button>
+        <button class="btn btn-cyan" onclick="gerarCapacityPNG(true)">📋 Copiar Capacity</button>
+        <button class="btn btn-purple" onclick="gerarRelatorioCapacity()">📥 Baixar Excel (CSV)</button>
+      </div>
+    </div>
+    <div class="chart-box compact"><canvas id="chartCapacitySetor"></canvas></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header">
+      <div class="toolbar">
+        <h3>👥 Quadro de Funcionários por Setor</h3>
+        <span id="lbl-qtd-cap" class="badge">0 ativos</span>
+      </div>
+      <div class="toolbar">
+        <input type="text" id="busca-cap" placeholder="Buscar funcionário, login ou sup..." oninput="renderCapacity()" style="min-width:220px;padding:5px 9px;" />
+        <select id="filtro-cap-setor" onchange="renderCapacity()" style="padding:5px 9px;"></select>
+        <select id="filtro-cap-faixa" onchange="renderCapacity()" style="padding:5px 9px;">
+          <option value="TODAS">Todas faixas</option>
+          <option value="Faixa Curta">Faixa Curta (≤60d)</option>
+          <option value="Faixa Longa">Faixa Longa (61d+)</option>
+          <option value="Geral">Geral / Ambas</option>
+        </select>
+      </div>
+    </div>
+    <div class="table-wrap scroll-lg">
+      <table>
+        <thead>
+          <tr>
+            <th>Setor / Equipe</th>
+            <th>Supervisor</th>
+            <th>Funcionário / Login</th>
+            <th>Faixa</th>
+            <th>Data Admissão</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-capacity"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 
   <!-- Modal de Visualização de E-mail -->
   <div class="modal-bg" id="modal-email" onclick="if(event.target===this)this.classList.remove('open')">
