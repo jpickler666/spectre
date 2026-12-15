@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 14:42",
+  "atualizado_em": "15/12/2026 14:43",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -835,6 +835,10 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "BACKOFFICE LONGA",
         "supervisor": "ELLEN"
+      },
+      {
+        "nome": "OLOS TARDE",
+        "supervisor": "VICTOR"
       }
     ],
     "cadastro": [
