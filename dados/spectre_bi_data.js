@@ -217,7 +217,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "kleycyane-",
         "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "--",
         "status": "FALTOU",
@@ -487,7 +487,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "ana-prun",
         "nome": "ANA CAROLINA PEREIRA PRUNER",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -496,7 +496,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "brenda-ale",
         "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -505,7 +505,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "camily-ani",
         "nome": "CAMILY VITORIA MENDES ANICETO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -514,7 +514,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "carol-vid",
         "nome": "CAROLINA VIDAL OLCEZESKI",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -523,7 +523,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "erick-ng",
         "nome": "ERICK NEMETH GOUVEIA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -532,7 +532,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "geiciane-m",
         "nome": "GEICIANE PEREIRA MARQUES",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -541,7 +541,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "ju-delima",
         "nome": "JULIANA DE LIMA ASSUNCAO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -550,7 +550,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "lia-silva",
         "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -559,7 +559,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -568,7 +568,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "m-paula",
         "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -577,7 +577,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "m-beppler",
         "nome": "MATHEUS ONESKO BEPPLER",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -586,7 +586,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "miriasilva",
         "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -595,7 +595,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "myllena-p",
         "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "horas": "No relatório",
         "status": "PRESENTE",
@@ -821,7 +821,7 @@ window.SPECTRE_BI_DATA = {
         "supervisor": "DAPHINE/MARIA"
       },
       {
-        "nome": "OLOS",
+        "nome": "OLOS MANHA",
         "supervisor": "GEORGELYS"
       },
       {
@@ -905,7 +905,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "erick-ng",
         "nome": "ERICK NEMETH GOUVEIA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "02/09/2026",
         "faixa": "Faixa Curta"
@@ -1073,7 +1073,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "ana-prun",
         "nome": "ANA CAROLINA PEREIRA PRUNER",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "20/07/2026",
         "faixa": "Faixa Curta"
@@ -1081,7 +1081,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "carol-vid",
         "nome": "CAROLINA VIDAL OLCEZESKI",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "11/09/2026",
         "faixa": "Faixa Curta"
@@ -1097,7 +1097,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "camily-ani",
         "nome": "CAMILY VITORIA MENDES ANICETO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "03/11/2026",
         "faixa": "Faixa Curta"
@@ -1105,7 +1105,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "miriasilva",
         "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "03/11/2026",
         "faixa": "Faixa Curta"
@@ -1113,7 +1113,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "lia-silva",
         "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "16/09/2026",
         "faixa": "Faixa Curta"
@@ -1121,7 +1121,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "m-paula",
         "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "20/10/2026",
         "faixa": "Faixa Curta"
@@ -1129,7 +1129,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "ativo": true,
         "data_entrada": "23/11/2026",
         "faixa": "Faixa Curta"
@@ -1145,7 +1145,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "geiciane-m",
         "nome": "GEICIANE PEREIRA MARQUES",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "03/11/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1153,7 +1153,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "brenda-ale",
         "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "09/11/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1161,7 +1161,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "y-nicole",
         "nome": "YASMIN NICOLE COELHO DE MELO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "01/12/2026",
         "faixa": "Faixa Curta",
         "ativo": false,
@@ -1170,7 +1170,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "ju-delima",
         "nome": "JULIANA DE LIMA ASSUNCAO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "01/12/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1178,7 +1178,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "myllena-p",
         "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "01/12/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1186,7 +1186,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "kleycyane-",
         "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "23/11/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1194,7 +1194,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "isa-porto",
         "nome": "ISABELA PORTO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "23/11/2026",
         "faixa": "Faixa Curta",
         "ativo": false,
@@ -1211,7 +1211,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "m-beppler",
         "nome": "MATHEUS ONESKO BEPPLER",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "data_entrada": "13/11/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -2239,7 +2239,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "isa-porto",
         "nome": "ISABELA PORTO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": false,
         "faltas": 5,
@@ -2254,7 +2254,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "y-nicole",
         "nome": "YASMIN NICOLE COELHO DE MELO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": false,
         "faltas": 5,
@@ -2269,7 +2269,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "ana-prun",
         "nome": "ANA CAROLINA PEREIRA PRUNER",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 3,
@@ -2332,7 +2332,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "kleycyane-",
         "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 2,
@@ -2344,7 +2344,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 2,
@@ -2368,7 +2368,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "brenda-ale",
         "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 1,
@@ -2379,7 +2379,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "camily-ani",
         "nome": "CAMILY VITORIA MENDES ANICETO",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 1,
@@ -2390,7 +2390,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "carol-vid",
         "nome": "CAROLINA VIDAL OLCEZESKI",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 1,
@@ -2423,7 +2423,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "lia-silva",
         "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-        "setor": "OLOS",
+        "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": true,
         "faltas": 1,
@@ -2461,7 +2461,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -2470,7 +2470,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -2479,7 +2479,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -2740,7 +2740,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2749,7 +2749,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2758,7 +2758,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2767,7 +2767,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2776,7 +2776,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2785,7 +2785,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2794,7 +2794,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2803,7 +2803,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2812,7 +2812,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2821,7 +2821,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2830,7 +2830,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2839,7 +2839,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -2848,7 +2848,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3066,7 +3066,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3075,7 +3075,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3084,7 +3084,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3093,7 +3093,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3102,7 +3102,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3363,7 +3363,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3372,7 +3372,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3381,7 +3381,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3390,7 +3390,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3399,7 +3399,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3408,7 +3408,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3417,7 +3417,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3426,7 +3426,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3435,7 +3435,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3444,7 +3444,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3453,7 +3453,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3662,7 +3662,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3671,7 +3671,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3680,7 +3680,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3689,7 +3689,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -3941,7 +3941,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3950,7 +3950,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3959,7 +3959,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3968,7 +3968,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3977,7 +3977,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3986,7 +3986,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -3995,7 +3995,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4004,7 +4004,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4013,7 +4013,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4022,7 +4022,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4031,7 +4031,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4040,7 +4040,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4258,7 +4258,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -4267,7 +4267,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -4537,7 +4537,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4546,7 +4546,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4555,7 +4555,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4564,7 +4564,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4573,7 +4573,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4582,7 +4582,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4591,7 +4591,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4600,7 +4600,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4609,7 +4609,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4618,7 +4618,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4627,7 +4627,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4636,7 +4636,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4645,7 +4645,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4654,7 +4654,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -4863,7 +4863,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -4872,7 +4872,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -5151,7 +5151,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5160,7 +5160,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5169,7 +5169,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5178,7 +5178,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5187,7 +5187,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5196,7 +5196,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5205,7 +5205,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5214,7 +5214,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5223,7 +5223,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5232,7 +5232,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5241,7 +5241,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5250,7 +5250,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5259,7 +5259,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5268,7 +5268,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5477,7 +5477,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -5486,7 +5486,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -5495,7 +5495,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -5747,7 +5747,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5756,7 +5756,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5765,7 +5765,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5774,7 +5774,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5783,7 +5783,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5792,7 +5792,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5801,7 +5801,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5810,7 +5810,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5819,7 +5819,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5828,7 +5828,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5837,7 +5837,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5846,7 +5846,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -5864,7 +5864,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6334,7 +6334,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6343,7 +6343,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6352,7 +6352,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6361,7 +6361,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6370,7 +6370,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6379,7 +6379,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6388,7 +6388,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6397,7 +6397,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6406,7 +6406,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6415,7 +6415,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6424,7 +6424,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6433,7 +6433,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6442,7 +6442,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6451,7 +6451,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6460,7 +6460,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6469,7 +6469,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6957,7 +6957,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6966,7 +6966,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6975,7 +6975,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6984,7 +6984,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -6993,7 +6993,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7002,7 +7002,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7011,7 +7011,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7020,7 +7020,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7029,7 +7029,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7038,7 +7038,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7047,7 +7047,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7056,7 +7056,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7065,7 +7065,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7074,7 +7074,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7083,7 +7083,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7092,7 +7092,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7292,7 +7292,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -7571,7 +7571,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7580,7 +7580,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7589,7 +7589,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7598,7 +7598,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7607,7 +7607,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7616,7 +7616,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7625,7 +7625,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "isa-porto",
           "nome": "ISABELA PORTO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7634,7 +7634,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7643,7 +7643,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7652,7 +7652,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7661,7 +7661,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7670,7 +7670,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7679,7 +7679,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7688,7 +7688,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7697,7 +7697,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "y-nicole",
           "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -7888,7 +7888,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
@@ -8158,7 +8158,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8167,7 +8167,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "brenda-ale",
           "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8176,7 +8176,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "camily-ani",
           "nome": "CAMILY VITORIA MENDES ANICETO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8185,7 +8185,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "carol-vid",
           "nome": "CAROLINA VIDAL OLCEZESKI",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8194,7 +8194,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "erick-ng",
           "nome": "ERICK NEMETH GOUVEIA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8203,7 +8203,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "geiciane-m",
           "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8212,7 +8212,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8221,7 +8221,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "lia-silva",
           "nome": "LIA BIANCA DOS SANTOS DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8230,7 +8230,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "l-negrao",
           "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8239,7 +8239,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8248,7 +8248,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8257,7 +8257,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
@@ -8266,7 +8266,7 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "myllena-p",
           "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
-          "setor": "OLOS",
+          "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
           "horas": "No relatório",
           "status": "PRESENTE",
