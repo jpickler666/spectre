@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 14:55",
+  "atualizado_em": "15/12/2026 16:15",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -8557,15 +8557,6 @@ window.SPECTRE_BI_DATA = {
       "texto": "Tema: Plantão Sábado (Advertência)\nCanal: ADM / CALL\nOlá, tudo bem? Gostaria de aproveitar os descontos especiais do mutirão de descontos usando meu 13º para pagar hoje!",
       "imagem": "dados/imagens_emails/15084_20261208_111129.png",
       "data": "15/12/2026",
-      "status": "ATIVO"
-    },
-    {
-      "banco": "SAFRA",
-      "id": "13969",
-      "campanha": "Notificação Eletronica",
-      "texto": "Tema: Marco Legal das garantias\nCanal: ADM / CALL\nOlá, tudo bem? Recebi uma notificação com o tema #extrajudicial e gostaria de entender como posso regularizar minha situação.",
-      "imagem": "",
-      "data": "06 a 14 16.11",
       "status": "ATIVO"
     },
     {

@@ -1839,9 +1839,12 @@ function gerarCapacityPNG(copiarClipboard = false) {
       if (!grupos[o.setor]) grupos[o.setor] = { sup: o.supervisor, ops: [] };
       grupos[o.setor].ops.push(o);
     });
+    
     const setoresArr = Object.entries(grupos).sort(
-      (a, b) => b.ops.length - a.ops.length
+      (a, b) => b[1].ops.length - a[1].ops.length
     );
+
+
     const curta = base.filter((x) => x.faixa === "Faixa Curta").length;
     const longa = base.filter((x) => x.faixa === "Faixa Longa").length;
 
