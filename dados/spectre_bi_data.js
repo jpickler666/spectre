@@ -568,8 +568,8 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "m-beppler",
         "nome": "MATHEUS ONESKO BEPPLER",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
+        "setor": "OLOS TARDE",
+        "supervisor": "VICTOR",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -1207,7 +1207,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "m-beppler",
         "nome": "MATHEUS ONESKO BEPPLER",
-        "setor": "OLOS MANHA",
+        "setor": "OLOS TARDE",
         "data_entrada": "13/11/2026",
         "faixa": "Faixa Curta",
         "ativo": true
@@ -1375,6 +1375,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "15/12/2026 14:55",
+        "login": "m-beppler",
+        "nome": "MATHEUS ONESKO BEPPLER",
+        "de": "OLOS MANHA",
+        "para": "OLOS TARDE"
+      },
       {
         "data": "15/12/2026 14:55",
         "login": "l-negrao",
@@ -2845,8 +2852,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3450,8 +3457,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4037,8 +4044,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4651,8 +4658,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5265,8 +5272,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5843,8 +5850,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6457,8 +6464,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7080,8 +7087,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7685,8 +7692,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8254,8 +8261,8 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "m-beppler",
           "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
