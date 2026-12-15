@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 10:16",
+  "atualizado_em": "15/12/2026 10:17",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 13873,
@@ -140,7 +140,7 @@ window.SPECTRE_BI_DATA = {
   "operadores_c6": {
     "data_ref": "14/12/2026",
     "presentes": 62,
-    "faltaram": 3,
+    "faltaram": 2,
     "historico": [
       {
         "data": "01/12",
@@ -209,7 +209,7 @@ window.SPECTRE_BI_DATA = {
         "data": "14/12",
         "data_full": "14/12/2026",
         "presentes": 62,
-        "faltaram": 3,
+        "faltaram": 2,
         "atestados": 0
       }
     ],
@@ -217,15 +217,6 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "kleycyane-",
         "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-        "setor": "OLOS",
-        "supervisor": "GEORGELYS",
-        "horas": "--",
-        "status": "FALTOU",
-        "cadastrado": true
-      },
-      {
-        "login": "y-nicole",
-        "nome": "YASMIN NICOLE COELHO DE MELO",
         "setor": "OLOS",
         "supervisor": "GEORGELYS",
         "horas": "--",
@@ -1173,7 +1164,8 @@ window.SPECTRE_BI_DATA = {
         "setor": "OLOS",
         "data_entrada": "01/12/2026",
         "faixa": "Faixa Curta",
-        "ativo": true
+        "ativo": false,
+        "data_desligamento": "15/12/2026"
       },
       {
         "login": "ju-delima",
@@ -1387,6 +1379,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "15/12/2026 10:17",
+        "login": "y-nicole",
+        "nome": "YASMIN NICOLE COELHO DE MELO",
+        "de": "OLOS",
+        "para": "DESLIGADO (15/12/2026)"
+      },
       {
         "data": "15/12/2026 10:16",
         "login": "isa-porto",
@@ -2218,27 +2217,10 @@ window.SPECTRE_BI_DATA = {
       ],
       "14/12/2026": [
         "kleycyane-",
-        "y-nicole",
         "prestesg"
       ]
     },
     "ranking_faltas": [
-      {
-        "login": "y-nicole",
-        "nome": "YASMIN NICOLE COELHO DE MELO",
-        "setor": "OLOS",
-        "supervisor": "GEORGELYS",
-        "ativo": true,
-        "faltas": 6,
-        "datas": [
-          "07/12/2026",
-          "08/12/2026",
-          "09/12/2026",
-          "10/12/2026",
-          "11/12/2026",
-          "14/12/2026"
-        ]
-      },
       {
         "login": "prestesg",
         "nome": "GABRIELLY JAMIELNIAK PRESTES",
@@ -2257,6 +2239,21 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "isa-porto",
         "nome": "ISABELA PORTO",
+        "setor": "OLOS",
+        "supervisor": "GEORGELYS",
+        "ativo": false,
+        "faltas": 5,
+        "datas": [
+          "07/12/2026",
+          "08/12/2026",
+          "09/12/2026",
+          "10/12/2026",
+          "11/12/2026"
+        ]
+      },
+      {
+        "login": "y-nicole",
+        "nome": "YASMIN NICOLE COELHO DE MELO",
         "setor": "OLOS",
         "supervisor": "GEORGELYS",
         "ativo": false,
@@ -7891,15 +7888,6 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS",
-          "supervisor": "GEORGELYS",
-          "horas": "--",
-          "status": "FALTOU",
-          "cadastrado": true
-        },
-        {
-          "login": "y-nicole",
-          "nome": "YASMIN NICOLE COELHO DE MELO",
           "setor": "OLOS",
           "supervisor": "GEORGELYS",
           "horas": "--",
