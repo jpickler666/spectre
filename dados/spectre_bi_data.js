@@ -140,7 +140,7 @@ window.SPECTRE_BI_DATA = {
   "operadores_c6": {
     "data_ref": "14/12/2026",
     "presentes": 62,
-    "faltaram": 2,
+    "faltaram": 1,
     "historico": [
       {
         "data": "01/12",
@@ -209,20 +209,11 @@ window.SPECTRE_BI_DATA = {
         "data": "14/12",
         "data_full": "14/12/2026",
         "presentes": 62,
-        "faltaram": 2,
+        "faltaram": 1,
         "atestados": 0
       }
     ],
     "lista": [
-      {
-        "login": "kleycyane-",
-        "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
-        "horas": "--",
-        "status": "FALTOU",
-        "cadastrado": true
-      },
       {
         "login": "prestesg",
         "nome": "GABRIELLY JAMIELNIAK PRESTES",
@@ -1193,7 +1184,8 @@ window.SPECTRE_BI_DATA = {
         "setor": "OLOS MANHA",
         "data_entrada": "23/11/2026",
         "faixa": "Faixa Curta",
-        "ativo": true
+        "ativo": false,
+        "data_desligamento": "15/12/2026"
       },
       {
         "login": "isa-porto",
@@ -1383,6 +1375,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "15/12/2026 14:43",
+        "login": "kleycyane-",
+        "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
+        "de": "OLOS MANHA",
+        "para": "DESLIGADO (15/12/2026)"
+      },
       {
         "data": "15/12/2026 10:17",
         "login": "y-nicole",
@@ -2220,7 +2219,6 @@ window.SPECTRE_BI_DATA = {
         "y-nicole"
       ],
       "14/12/2026": [
-        "kleycyane-",
         "prestesg"
       ]
     },
@@ -2334,18 +2332,6 @@ window.SPECTRE_BI_DATA = {
         ]
       },
       {
-        "login": "kleycyane-",
-        "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
-        "ativo": true,
-        "faltas": 2,
-        "datas": [
-          "04/12/2026",
-          "14/12/2026"
-        ]
-      },
-      {
         "login": "l-negrao",
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
         "setor": "OLOS MANHA",
@@ -2422,6 +2408,17 @@ window.SPECTRE_BI_DATA = {
         "faltas": 1,
         "datas": [
           "02/12/2026"
+        ]
+      },
+      {
+        "login": "kleycyane-",
+        "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
+        "setor": "OLOS MANHA",
+        "supervisor": "GEORGELYS",
+        "ativo": false,
+        "faltas": 1,
+        "datas": [
+          "04/12/2026"
         ]
       },
       {
@@ -7889,15 +7886,6 @@ window.SPECTRE_BI_DATA = {
         }
       ],
       "14/12/2026": [
-        {
-          "login": "kleycyane-",
-          "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
-          "horas": "--",
-          "status": "FALTOU",
-          "cadastrado": true
-        },
         {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
