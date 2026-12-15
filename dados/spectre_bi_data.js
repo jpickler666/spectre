@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 14:36",
+  "atualizado_em": "15/12/2026 14:41",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -227,7 +227,7 @@ window.SPECTRE_BI_DATA = {
         "login": "prestesg",
         "nome": "GABRIELLY JAMIELNIAK PRESTES",
         "setor": "RENEG",
-        "supervisor": "VICTOR",
+        "supervisor": "EVELISE",
         "horas": "--",
         "status": "FALTOU",
         "cadastrado": true
@@ -659,7 +659,7 @@ window.SPECTRE_BI_DATA = {
         "login": "D-GALVANI",
         "nome": "DANIEL ALMEIDA MARTINS GALVANI",
         "setor": "RENEG",
-        "supervisor": "VICTOR",
+        "supervisor": "EVELISE",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -668,7 +668,7 @@ window.SPECTRE_BI_DATA = {
         "login": "leo-coelho",
         "nome": "LEONARDO COELHO BRUNATTI",
         "setor": "RENEG",
-        "supervisor": "VICTOR",
+        "supervisor": "EVELISE",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -677,7 +677,7 @@ window.SPECTRE_BI_DATA = {
         "login": "VICENTAI",
         "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
         "setor": "RENEG",
-        "supervisor": "VICTOR",
+        "supervisor": "EVELISE",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -798,7 +798,7 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "RENEG",
-        "supervisor": "VICTOR"
+        "supervisor": "EVELISE"
       },
       {
         "nome": "BACKOFFICE",
@@ -2225,7 +2225,7 @@ window.SPECTRE_BI_DATA = {
         "login": "prestesg",
         "nome": "GABRIELLY JAMIELNIAK PRESTES",
         "setor": "RENEG",
-        "supervisor": "VICTOR",
+        "supervisor": "EVELISE",
         "ativo": true,
         "faltas": 5,
         "datas": [
@@ -2489,7 +2489,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -2921,7 +2921,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2930,7 +2930,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -2939,7 +2939,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3112,7 +3112,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -3526,7 +3526,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3535,7 +3535,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3544,7 +3544,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4113,7 +4113,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4122,7 +4122,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4131,7 +4131,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4140,7 +4140,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4277,7 +4277,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -4727,7 +4727,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4736,7 +4736,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4745,7 +4745,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4891,7 +4891,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -5332,7 +5332,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5341,7 +5341,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5350,7 +5350,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5928,7 +5928,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5937,7 +5937,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5946,7 +5946,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5955,7 +5955,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6533,7 +6533,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6542,7 +6542,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6551,7 +6551,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6560,7 +6560,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7147,7 +7147,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7156,7 +7156,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7165,7 +7165,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7174,7 +7174,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7752,7 +7752,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7761,7 +7761,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7770,7 +7770,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7779,7 +7779,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7898,7 +7898,7 @@ window.SPECTRE_BI_DATA = {
           "login": "prestesg",
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -8330,7 +8330,7 @@ window.SPECTRE_BI_DATA = {
           "login": "D-GALVANI",
           "nome": "DANIEL ALMEIDA MARTINS GALVANI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8339,7 +8339,7 @@ window.SPECTRE_BI_DATA = {
           "login": "leo-coelho",
           "nome": "LEONARDO COELHO BRUNATTI",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8348,7 +8348,7 @@ window.SPECTRE_BI_DATA = {
           "login": "VICENTAI",
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
-          "supervisor": "VICTOR",
+          "supervisor": "EVELISE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
