@@ -98,7 +98,6 @@ const lerArquivoBase64 = (file) =>
 function exportarCanvasPNG(cv, nomeArquivo, copiarClipboard = false) {
   cv.toBlob(async (blob) => {
     if (!blob) return alert("Erro ao gerar imagem PNG.");
-
     if (copiarClipboard) {
       if (navigator.clipboard && window.ClipboardItem) {
         try {
@@ -113,7 +112,6 @@ function exportarCanvasPNG(cv, nomeArquivo, copiarClipboard = false) {
       }
       mostrarToast("⚠️ Navegador bloqueou cópia direta — baixando PNG...");
     }
-
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.download = nomeArquivo;
@@ -363,7 +361,6 @@ function renderizarMotivosSaidaSalvos(r) {
   const resumo = r.resumo;
   const info = document.getElementById("lbl-motivos-info");
   const tbodyRes = document.getElementById("tbody-resumo-motivos");
-
   const rotPer =
     r.periodo === "dia"
       ? `Último dia (${r.ultima_data})`
@@ -373,7 +370,6 @@ function renderizarMotivosSaidaSalvos(r) {
       r.total_saidas || 0
     ).toLocaleString("pt-BR")} saída(s)`;
   }
-
   if (charts.motivosSaida) charts.motivosSaida.destroy();
   charts.motivosSaida = new Chart(document.getElementById("chartMotivosSaida"), {
     type: "pie",
@@ -409,7 +405,6 @@ function renderizarMotivosSaidaSalvos(r) {
       },
     },
   });
-
   if (tbodyRes) {
     tbodyRes.innerHTML = resumo
       .map(
@@ -434,23 +429,19 @@ async function carregarMotivosSaida() {
   const btn = document.getElementById("btn-analisar-saidas");
   const info = document.getElementById("lbl-motivos-info");
   const tbodyRes = document.getElementById("tbody-resumo-motivos");
-
   if (btn) {
     btn.disabled = true;
     btn.textContent = "⏳ Analisando...";
   }
   if (info) info.textContent = "⏳ Cruzando CARGA_C6 com Quitação, Honorários, Retomados, BSC e Jurídico...";
-
   try {
     const r = await postAPI("/api/carga/motivos-saida", { periodo, limite: 500 });
     const resumo = r.resumo || [];
     _ultimosMotivosItens = r.itens || [];
-
     const rotPer = periodo === "dia" ? `Último dia (${r.ultima_data})` : `Mês atual até ${r.ultima_data}`;
     if (info) {
       info.textContent = `${rotPer} • Total analisado: ${Number(r.total_saidas || 0).toLocaleString("pt-BR")} saída(s)`;
     }
-
     // Atualiza Gráfico de Pizza
     if (charts.motivosSaida) charts.motivosSaida.destroy();
     charts.motivosSaida = new Chart(document.getElementById("chartMotivosSaida"), {
@@ -492,7 +483,6 @@ async function carregarMotivosSaida() {
         },
       },
     });
-
     // Atualiza tabela resumo (clicável para filtrar na tabela inferior)
     tbodyRes.innerHTML =
       resumo
@@ -505,7 +495,6 @@ async function carregarMotivosSaida() {
         )
         .join("") ||
       `<tr><td colspan="3" class="empty-cell">Nenhuma saída encontrada neste período.</td></tr>`;
-
     filtrarSaidasPorMotivo("TODOS");
     mostrarToast(`🍕 Análise concluída: ${Number(r.total_saidas || 0).toLocaleString("pt-BR")} saída(s) classificadas!`);
   } catch (e) {
@@ -526,12 +515,10 @@ function filtrarSaidasPorMotivo(motivo) {
     motivo === "TODOS"
       ? _ultimosMotivosItens
       : _ultimosMotivosItens.filter((x) => x.motivo === motivo);
-
   lbl.textContent =
     motivo === "TODOS"
       ? `Saídas classificadas por motivo • Exibindo ${lista.length} contrato(s) (clique no gráfico ou resumo para filtrar)`
       : `Filtro por motivo: "${motivo}" • Exibindo ${lista.length} contrato(s)`;
-
   tbody.innerHTML =
     lista
       .map(
@@ -567,7 +554,6 @@ const op = DATA.operadores_c6 || DADOS_DEMO.operadores_c6;
 const setores = op.setores || [];
 const cadastro = op.cadastro || [];
 const logs = op.log_movimentacoes || [];
-
 const mapaEntrada = {};
 const mapaFaixa = {};
 const mapaCadastro = {};
@@ -587,12 +573,10 @@ const parseDataBR = (d) => {
   const p = String(d || "").split("/");
   return p.length === 3 ? new Date(+p[2], +p[1] - 1, +p[0]).getTime() : 0;
 };
-
 const extrairMesAno = (d) => {
   const p = String(d || "").split("/");
   return p.length === 3 ? `${p[1].padStart(2, "0")}/${p[2]}` : "";
 };
-
 const parseMesAno = (mmYyyy) => {
   const p = String(mmYyyy || "").split("/");
   return p.length === 2 ? new Date(+p[1], +p[0] - 1, 1).getTime() : 0;
@@ -666,9 +650,15 @@ const optsSetores =
         `<option value="${esc(s.nome)}">${esc(s.nome)} (${esc(s.supervisor)})</option>`
     )
     .join("");
+
 document.getElementById("sel-op-setor").innerHTML = optsSetores;
 document.getElementById("filtro-setor-dia").innerHTML =
   `<option value="TODOS">Todos os setores</option>` + optsSetores;
+
+const selDetSetor = document.getElementById("filtro-setor-detalhe-op");
+if (selDetSetor) {
+  selDetSetor.innerHTML = `<option value="TODOS">Todos os setores</option>` + optsSetores;
+}
 
 function renderCadastroOperadores() {
   const filtroAtivo = document.getElementById("filtro-cad-ativo")?.value || "ATIVOS";
@@ -735,8 +725,8 @@ function renderCadastroOperadores() {
             <button class="btn btn-sm" onclick="editarOperador('${esc(
               o.login
             )}','${esc(o.nome)}','${esc(o.setor || "Sem Setor")}','${esc(
-          o.data_entrada || ""
-        )}','${esc(o.faixa || "Faixa Curta")}')" title="Editar">✏️</button>
+              o.data_entrada || ""
+            )}','${esc(o.faixa || "Faixa Curta")}')" title="Editar">✏️</button>
             ${btnStatus}
             <button class="btn btn-danger" onclick="excluirOperador('${esc(
               o.login
@@ -746,9 +736,143 @@ function renderCadastroOperadores() {
       })
       .join("") ||
     `<tr><td colspan="4" class="empty-cell">Nenhum operador encontrado nesse filtro.</td></tr>`;
+
+  if (typeof renderDetalhamentoOperadores === "function") {
+    renderDetalhamentoOperadores();
+  }
+}
+
+// =========================================================================
+// DETALHAMENTO DO OPERADOR (ATIVOS & DESLIGADOS)
+// =========================================================================
+function renderDetalhamentoOperadores() {
+  const busca = (document.getElementById("busca-detalhe-op")?.value || "")
+    .trim()
+    .toLowerCase();
+
+  const fStatus =
+    document.getElementById("filtro-status-detalhe-op")?.value || "TODOS";
+  const fFaixa =
+    document.getElementById("filtro-faixa-detalhe-op")?.value || "TODAS";
+  const fSetor =
+    document.getElementById("filtro-setor-detalhe-op")?.value || "TODOS";
+
+  // Base completa de funcionários cadastrados
+  const baseOps =
+    cadastro && cadastro.length
+      ? cadastro
+      : (op.lista || []).map((x) => ({
+          login: x.login,
+          nome: x.nome,
+          setor: x.setor,
+          faixa: mapaFaixa[(x.login || "").trim().toLowerCase()] || "Faixa Curta",
+          data_entrada:
+            mapaEntrada[(x.login || "").trim().toLowerCase()] || "",
+          ativo: true,
+        }));
+
+  const filtrados = baseOps.filter((o) => {
+    const ehAtivo = o.ativo !== false;
+    if (fStatus === "ATIVOS" && !ehAtivo) return false;
+    if (fStatus === "DESLIGADOS" && ehAtivo) return false;
+
+    const k = (o.login || "").trim().toLowerCase();
+    const fx = o.faixa || mapaFaixa[k] || "Faixa Curta";
+    if (fFaixa !== "TODAS" && fx !== fFaixa) return false;
+
+    const setorOp = o.setor || "Sem Setor";
+    if (fSetor !== "TODOS" && setorOp !== fSetor) return false;
+
+    if (busca) {
+      const sup = mapaSupLocal[setorOp] || o.supervisor || "--";
+      const texto = `${o.nome} ${o.login} ${setorOp} ${sup} ${fx}`.toLowerCase();
+      if (!texto.includes(busca)) return false;
+    }
+    return true;
+  });
+
+  // Ordenação: Ativos primeiro, depois ordem alfabética por nome
+  filtrados.sort((a, b) => {
+    const ativoA = a.ativo !== false ? 0 : 1;
+    const ativoB = b.ativo !== false ? 0 : 1;
+    if (ativoA !== ativoB) return ativoA - ativoB;
+    return (a.nome || "").localeCompare(b.nome || "");
+  });
+
+  const ativosQtd = baseOps.filter((x) => x.ativo !== false).length;
+  const desligQtd = baseOps.length - ativosQtd;
+  const lbl = document.getElementById("lbl-qtd-detalhe-op");
+  if (lbl) {
+    lbl.textContent = `${filtrados.length} exibido(s) • ${ativosQtd} ativo(s) • ${desligQtd} desligado(s)`;
+  }
+
+  const tbody = document.getElementById("tbody-detalhamento-op");
+  if (!tbody) return;
+
+  tbody.innerHTML =
+    filtrados
+      .map((o) => {
+        const ehAtivo = o.ativo !== false;
+        const k = (o.login || "").trim().toLowerCase();
+        const setorOp = o.setor || "Sem Setor";
+        const supOp = mapaSupLocal[setorOp] || o.supervisor || "--";
+        const fx = o.faixa || mapaFaixa[k] || "Faixa Curta";
+        const dtAdmissao = o.data_entrada || mapaEntrada[k] || "--";
+        const dtDemissao = o.data_desligamento || "--";
+
+        const faixaPill =
+          fx === "Faixa Curta"
+            ? "pill-safra"
+            : fx === "Faixa Longa"
+            ? "pill-warn"
+            : "pill-c6";
+
+        let statusHtml = "";
+        if (ehAtivo) {
+          statusHtml = `<span class="pill pill-ok">ATIVO</span>`;
+        } else {
+          statusHtml = `
+            <span class="pill pill-bad">DESLIGADO</span>
+            <div class="sub-cell" style="color:#FF4D6D;font-weight:600;margin-top:2px;">
+              Demissão: ${esc(dtDemissao)}
+            </div>
+          `;
+        }
+
+        const labelEquipe = ehAtivo
+          ? `<strong>${esc(setorOp)}</strong>`
+          : `<span style="color:var(--muted);font-size:11px;">Era:</span> <strong>${esc(setorOp)}</strong>`;
+
+        const labelSup = ehAtivo
+          ? `${esc(supOp)}`
+          : `<span style="color:var(--muted);font-size:11px;">Era:</span> ${esc(supOp)}`;
+
+        return `
+          <tr class="${ehAtivo ? "" : "row-inativo"}">
+            <td>
+              <strong>${esc(o.nome)}</strong>
+              <div class="sub-cell"><code>${esc(o.login)}</code></div>
+            </td>
+            <td>${labelEquipe}</td>
+            <td>${labelSup}</td>
+            <td><span class="pill ${faixaPill}">${esc(fx)}</span></td>
+            <td><strong style="color:var(--text);">${esc(dtAdmissao)}</strong></td>
+            <td>${statusHtml}</td>
+            <td style="white-space:nowrap;">
+              <button 
+                class="btn btn-sm" 
+                onclick="editarOperador('${esc(o.login)}','${esc(o.nome)}','${esc(setorOp)}','${esc(o.data_entrada || "")}','${esc(fx)}')" 
+                title="Editar dados no formulário de cadastro">✏️</button>
+            </td>
+          </tr>
+        `;
+      })
+      .join("") ||
+    `<tr><td colspan="7" class="empty-cell">Nenhum operador encontrado com os critérios de busca.</td></tr>`;
 }
 
 renderCadastroOperadores();
+renderDetalhamentoOperadores();
 
 const mesesSet = new Set();
 Object.keys(histListas).forEach((dt) => {
@@ -780,7 +904,6 @@ function obterDatasDoMesSelecionado() {
 function calcularRankingDoMes() {
   const datasMes = obterDatasDoMesSelecionado();
   const porOp = {};
-
   datasMes.forEach((dt) => {
     const listaDia = histListas[dt] || [];
     listaDia.forEach((item) => {
@@ -803,7 +926,6 @@ function calcularRankingDoMes() {
       porOp[k].datas.push(dt);
     });
   });
-
   return Object.values(porOp).sort(
     (a, b) => b.faltas - a.faltas || a.nome.localeCompare(b.nome)
   );
@@ -814,7 +936,6 @@ function atualizarKPIsDia(dataSel, listaDia) {
   const falt = listaDia.filter((x) => x.status === "FALTOU").length;
   const atest = listaDia.filter((x) => x.status === "ATESTADO").length;
   const tot = pres + falt + atest;
-
   document.getElementById("kpi-op-pres").textContent = pres;
   document.getElementById("kpi-op-falt").textContent = falt;
   document.getElementById("kpi-op-atest").textContent = atest
@@ -832,16 +953,13 @@ function renderOperadoresDia() {
     histListas[dataSel] && histListas[dataSel].length
       ? histListas[dataSel]
       : op.lista || [];
-
   atualizarKPIsDia(dataSel || op.data_ref, listaDiaBase);
-
   const fSetor = document.getElementById("filtro-setor-dia").value;
   const fStatus = document.getElementById("filtro-status-dia").value;
   const fFaixa = document.getElementById("filtro-faixa-dia").value;
   const termo = (document.getElementById("busca-op-dia").value || "")
     .trim()
     .toLowerCase();
-
   const lista = listaDiaBase.filter((o) => {
     const fx = mapaFaixa[(o.login || "").trim().toLowerCase()] || "Não definida";
     return (
@@ -852,7 +970,6 @@ function renderOperadoresDia() {
         `${o.nome} ${o.login} ${o.setor || ""}`.toLowerCase().includes(termo))
     );
   });
-
   document.getElementById("tbody-operadores").innerHTML =
     lista
       .map((o) => {
@@ -906,7 +1023,6 @@ function renderOperadoresDia() {
 function atualizarPorMes() {
   const mesSel = document.getElementById("filtro-mes-abs")?.value || "TODOS";
   const datasDoMes = obterDatasDoMesSelecionado();
-
   const selDataDia = document.getElementById("filtro-data-dia");
   selDataDia.innerHTML = datasDoMes.length
     ? datasDoMes
@@ -922,7 +1038,6 @@ function atualizarPorMes() {
   const dadosFalt = datasAsc.map(
     (d) => (histListas[d] || []).filter((x) => x.status === "FALTOU").length
   );
-
   if (charts.op) charts.op.destroy();
   charts.op = new Chart(document.getElementById("chartOperadores"), {
     type: "bar",
@@ -1411,7 +1526,6 @@ function gerarRelatorioCompletoPNG(copiarClipboard = false) {
       const ry = topY + 42 + i * rowH;
       ctx.fillStyle = i % 2 === 0 ? "#13161C" : "#181D26";
       ctx.fillRect(pad, ry, leftW, rowH);
-
       ctx.fillStyle = "#F3F5F8";
       ctx.font = "bold 14px Segoe UI";
       ctx.fillText(cortar(o.nome, 24), pad + 14, ry + 22);
@@ -1446,7 +1560,6 @@ function gerarRelatorioCompletoPNG(copiarClipboard = false) {
           ctx.fillText("-", cx + colDiaW / 2, ry + 22);
         }
       });
-
       ctx.fillStyle = "#00E676";
       ctx.font = "bold 14px Segoe UI";
       ctx.fillText(String(o.veio), totX + 28, ry + 22);
@@ -1563,6 +1676,7 @@ function gerarRelatorioCapacity() {
         a.setor.localeCompare(b.setor) ||
         a.nome.localeCompare(b.nome)
     );
+
     const limpar = (v) => `"${String(v || "").replace(/"/g, '""')}"`;
     const linhas = [
       [
@@ -1581,6 +1695,7 @@ function gerarRelatorioCapacity() {
           .join(";")
       ),
     ];
+
     const blob = new Blob(["\uFEFF" + linhas.join("\r\n")], {
       type: "text/csv;charset=utf-8;",
     });
@@ -1711,11 +1826,9 @@ async function importarAbsExcel() {
   const btn = document.getElementById("btn-importar-abs");
   if (!inp.files.length)
     return alert("Selecione 1 ou mais arquivos Excel/CSV de ABS primeiro.");
-
   const arquivos = Array.from(inp.files);
   const dataManual = document.getElementById("inp-abs-data").value.trim();
   const resumos = [];
-
   if (btn) btn.disabled = true;
   try {
     for (let i = 0; i < arquivos.length; i++) {
@@ -1876,7 +1989,8 @@ async function consultarCargaC6(modo) {
   }
 
   lbl.textContent = "⏳ Consultando tabela CARGA_C6 no MySQL...";
-  tbody.innerHTML = `<tr><td colspan="5" class="empty-cell">Consultando banco de dados...</td></tr>`;
+  tbody.innerHTML =
+    `<tr><td colspan="5" class="empty-cell">Consultando banco de dados...</td></tr>`;
 
   try {
     const r = await postAPI("/api/carga/consultar", { modo, termo, limite: 500 });
@@ -1952,9 +2066,15 @@ async function atualizarGraficosBI() {
     btn.textContent = "🔄 Atualizar Gráficos";
   }
 }
+
 // =========================================================================
 // 6. MODO PÚBLICO (SOMENTE LEITURA) & AUTO-ATUALIZAÇÃO (GITHUB PAGES)
 // =========================================================================
+const IS_PUBLIC_MODE =
+  typeof window.IS_PUBLIC_MODE !== "undefined"
+    ? window.IS_PUBLIC_MODE
+    : (window.location.protocol === "file:" || window.location.hostname.includes("github.io"));
+
 (function inicializarModoPublicoEAutoSync() {
   if (!IS_PUBLIC_MODE) return;
 
@@ -2036,9 +2156,10 @@ async function atualizarGraficosBI() {
         cache: "no-store",
       });
       if (!resp.ok) return;
+
       const texto = await resp.text();
       const match = texto.match(/"atualizado_em"\s*:\s*"([^"]+)"/);
-      if (match && match && match !== versaoAtual) {
+      if (match && match[1] !== versaoAtual) {
         mostrarToast("🔄 Novos dados publicados! Atualizando painel...");
         setTimeout(() => window.location.reload(), 1500);
       }

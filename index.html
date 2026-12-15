@@ -392,6 +392,57 @@
         </div>
       </div>
 
+      <!-- NOVO PAINEL: Detalhamento do Operador (Quadro Completo com Ativos e Desligados) -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="toolbar">
+            <h3>👥 Detalhamento do Operador</h3>
+            <span id="lbl-qtd-detalhe-op" class="badge">0 operadores</span>
+          </div>
+          <div class="toolbar">
+            <input 
+              type="text" 
+              id="busca-detalhe-op" 
+              placeholder="Pesquisar por nome, login, equipe, sup..." 
+              oninput="renderDetalhamentoOperadores()" 
+              style="min-width:230px;padding:5px 9px;" 
+            />
+            <select id="filtro-status-detalhe-op" onchange="renderDetalhamentoOperadores()" style="padding:5px 9px;">
+              <option value="TODOS">Todos (Ativos &amp; Desligados)</option>
+              <option value="ATIVOS">Somente Ativos</option>
+              <option value="DESLIGADOS">Somente Desligados</option>
+            </select>
+            <select id="filtro-faixa-detalhe-op" onchange="renderDetalhamentoOperadores()" style="padding:5px 9px;">
+              <option value="TODAS">Todas faixas</option>
+              <option value="Faixa Curta">Faixa Curta (≤60d)</option>
+              <option value="Faixa Longa">Faixa Longa (61d+)</option>
+              <option value="Geral">Geral / Ambas</option>
+            </select>
+            <select id="filtro-setor-detalhe-op" onchange="renderDetalhamentoOperadores()" style="padding:5px 9px;">
+              <option value="TODOS">Todos os setores</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap scroll-lg">
+          <table>
+            <thead>
+              <tr>
+                <th>Operador</th>
+                <th>Equipe / Setor</th>
+                <th>Supervisor</th>
+                <th>Faixa</th>
+                <th>Data Admissão</th>
+                <th>Status / Demissão</th>
+                <th>Ação</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-detalhamento-op">
+              <tr><td colspan="7" class="empty-cell">Carregando operadores...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
       <!-- Ranking do Mês + Log de Movimentações -->
       <div class="charts-grid-2">
         <div class="panel">

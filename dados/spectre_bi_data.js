@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "14/12/2026 17:07",
+  "atualizado_em": "15/12/2026 10:16",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 13873,
@@ -140,7 +140,7 @@ window.SPECTRE_BI_DATA = {
   "operadores_c6": {
     "data_ref": "14/12/2026",
     "presentes": 62,
-    "faltaram": 4,
+    "faltaram": 3,
     "historico": [
       {
         "data": "01/12",
@@ -209,20 +209,11 @@ window.SPECTRE_BI_DATA = {
         "data": "14/12",
         "data_full": "14/12/2026",
         "presentes": 62,
-        "faltaram": 4,
+        "faltaram": 3,
         "atestados": 0
       }
     ],
     "lista": [
-      {
-        "login": "isa-porto",
-        "nome": "ISABELA PORTO",
-        "setor": "OLOS",
-        "supervisor": "GEORGELYS",
-        "horas": "--",
-        "status": "FALTOU",
-        "cadastrado": true
-      },
       {
         "login": "kleycyane-",
         "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
@@ -1214,7 +1205,8 @@ window.SPECTRE_BI_DATA = {
         "setor": "OLOS",
         "data_entrada": "23/11/2026",
         "faixa": "Faixa Curta",
-        "ativo": true
+        "ativo": false,
+        "data_desligamento": "15/12/2026"
       },
       {
         "login": "n-colleta",
@@ -1395,6 +1387,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "15/12/2026 10:16",
+        "login": "isa-porto",
+        "nome": "ISABELA PORTO",
+        "de": "OLOS",
+        "para": "DESLIGADO (15/12/2026)"
+      },
       {
         "data": "12/12/2026 11:14",
         "login": "pedrofuris",
@@ -2218,29 +2217,12 @@ window.SPECTRE_BI_DATA = {
         "y-nicole"
       ],
       "14/12/2026": [
-        "isa-porto",
         "kleycyane-",
         "y-nicole",
         "prestesg"
       ]
     },
     "ranking_faltas": [
-      {
-        "login": "isa-porto",
-        "nome": "ISABELA PORTO",
-        "setor": "OLOS",
-        "supervisor": "GEORGELYS",
-        "ativo": true,
-        "faltas": 6,
-        "datas": [
-          "07/12/2026",
-          "08/12/2026",
-          "09/12/2026",
-          "10/12/2026",
-          "11/12/2026",
-          "14/12/2026"
-        ]
-      },
       {
         "login": "y-nicole",
         "nome": "YASMIN NICOLE COELHO DE MELO",
@@ -2270,6 +2252,21 @@ window.SPECTRE_BI_DATA = {
           "09/12/2026",
           "10/12/2026",
           "14/12/2026"
+        ]
+      },
+      {
+        "login": "isa-porto",
+        "nome": "ISABELA PORTO",
+        "setor": "OLOS",
+        "supervisor": "GEORGELYS",
+        "ativo": false,
+        "faltas": 5,
+        "datas": [
+          "07/12/2026",
+          "08/12/2026",
+          "09/12/2026",
+          "10/12/2026",
+          "11/12/2026"
         ]
       },
       {
@@ -7891,15 +7888,6 @@ window.SPECTRE_BI_DATA = {
         }
       ],
       "14/12/2026": [
-        {
-          "login": "isa-porto",
-          "nome": "ISABELA PORTO",
-          "setor": "OLOS",
-          "supervisor": "GEORGELYS",
-          "horas": "--",
-          "status": "FALTOU",
-          "cadastrado": true
-        },
         {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
