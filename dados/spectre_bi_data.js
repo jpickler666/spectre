@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 15:41",
+  "atualizado_em": "16/12/2026 15:59",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -810,11 +810,13 @@ window.SPECTRE_BI_DATA = {
     "setores": [
       {
         "nome": "RECEPITIVO",
-        "supervisor": "SUELLEM"
+        "supervisor": "SUELLEM",
+        "gerente": "DRIELY"
       },
       {
         "nome": "RENEG",
-        "supervisor": "EVELISE"
+        "supervisor": "EVELISE",
+        "gerente": "DANIELLEN"
       },
       {
         "nome": "BACKOFFICE",
