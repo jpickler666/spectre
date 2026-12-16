@@ -1438,7 +1438,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "karol-r",
         "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
-        "setor": "RETOMADOS ATIVO",
+        "setor": "RETOMADOS ADM",
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
@@ -1469,6 +1469,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:24",
+        "login": "karol-r",
+        "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+        "de": "RETOMADOS ATIVO",
+        "para": "RETOMADOS ADM"
+      },
       {
         "data": "16/12/2026 16:24",
         "login": "jennifer_",
