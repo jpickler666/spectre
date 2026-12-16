@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:14",
+  "atualizado_em": "16/12/2026 16:15",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -869,7 +869,7 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "RETOMADOS ADM",
-        "supervisor": "KELLEN GRACIELLE",
+        "supervisor": "EVELIN",
         "gerente": "JOÃO OTTO"
       },
       {
