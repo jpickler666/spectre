@@ -224,8 +224,18 @@
                 <th>Ação</th>
               </tr>
             </thead>
+                        <thead>
+              <tr>
+                <th>Contrato / Cliente</th>
+                <th>Status / Motivo</th>
+                <th>Faixa de Entrada</th>
+                <th>Quando Entrou</th>
+                <th>Quando Saiu</th>
+                <th>Ação</th>
+              </tr>
+            </thead>
             <tbody id="tbody-consulta-carga">
-              <tr><td colspan="5" class="empty-cell">Digite um contrato acima ou clique em um dos botões para consultar o MySQL.</td></tr>
+              <tr><td colspan="6" class="empty-cell">Digite um contrato acima ou clique em um dos botões para consultar o MySQL.</td></tr>
             </tbody>
           </table>
         </div>
@@ -280,10 +290,11 @@
             <h3>🏢 Setores &amp; Supervisores</h3>
             <span id="lbl-qtd-setores">0 setores</span>
           </div>
-          <div class="form-row mb-12">
+                    <div class="form-row mb-12">
             <input type="hidden" id="inp-setor-antigo" />
-            <input type="text" id="inp-setor-nome" placeholder="Nome do Setor (ex: C6 Cobrança)" style="flex:1;" />
+            <input type="text" id="inp-setor-nome" placeholder="Nome do Setor (ex: C6 Cobrança ou ADM)" style="flex:1;" />
             <input type="text" id="inp-setor-sup" placeholder="Supervisor" style="flex:1;" />
+            <input type="text" id="inp-setor-gerente" placeholder="Gerente (ex: João)" style="flex:1;" />
             <button class="btn btn-accent" onclick="salvarSetor()">+ Salvar</button>
           </div>
           <div class="table-wrap scroll-sm">
@@ -292,13 +303,14 @@
                 <tr>
                   <th>Setor</th>
                   <th>Supervisor</th>
+                  <th>Gerente</th>
                   <th>Ação</th>
                 </tr>
               </thead>
               <tbody id="tbody-setores"></tbody>
             </table>
           </div>
-        </div>
+
 
         <div class="panel">
           <div class="panel-header">
@@ -589,6 +601,20 @@
   <div class="panel">
     <div class="panel-header">
       <div class="toolbar">
+              <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>🏢 Hierarquia — Gerente → Supervisores → OPs (Geral + ADM)</h3>
+            <span id="lbl-hierarquia-info">Contagem automática de ativos agrupada por Gerente e Supervisor</span>
+          </div>
+          <div class="toolbar">
+            <button class="btn btn-accent" onclick="gerarHierarquiaCapacityPNG(false)">📸 Baixar Hierarquia (PNG 4K)</button>
+            <button class="btn btn-cyan" onclick="gerarHierarquiaCapacityPNG(true)">📋 Copiar Hierarquia</button>
+          </div>
+        </div>
+        <div id="grid-hierarquia-capacity" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;"></div>
+      </div>
+
         <h3>👥 Quadro de Funcionários por Setor</h3>
         <span id="lbl-qtd-cap" class="badge">0 ativos</span>
       </div>

@@ -1,11 +1,11 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 15:00",
+  "atualizado_em": "16/12/2026 15:39",
   "campanhas": {
-    "total_no_ar": 4,
-    "com_desconto": 24250,
-    "fora_do_desconto": 323,
-    "faixa_curta": 12818,
-    "faixa_longa": 11755,
+    "total_no_ar": 5,
+    "com_desconto": 24689,
+    "fora_do_desconto": 4063,
+    "faixa_curta": 15361,
+    "faixa_longa": 13391,
     "ativas": [
       {
         "nome": "PISTA DO RECOMECO",
@@ -19,17 +19,26 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "SPRINT DA RECUPERACAO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 69,
-        "fora_desconto": 215,
+        "contratos": 63,
+        "fora_desconto": 221,
         "faixa_curta": 190,
         "faixa_longa": 94,
         "status": "NO AR"
       },
       {
+        "nome": "DESCONTO TURBINADO",
+        "tipo": "QUITACAO/ATUALIZACAO",
+        "contratos": 4177,
+        "fora_desconto": 2,
+        "faixa_curta": 2543,
+        "faixa_longa": 1636,
+        "status": "NO AR"
+      },
+      {
         "nome": "NATAL SEM APUROS",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 14805,
-        "fora_desconto": 30,
+        "contratos": 11073,
+        "fora_desconto": 3762,
         "faixa_curta": 8608,
         "faixa_longa": 6227,
         "status": "NO AR"
