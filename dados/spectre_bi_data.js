@@ -871,6 +871,11 @@ window.SPECTRE_BI_DATA = {
         "nome": "RETOMADOS ADM",
         "supervisor": "KELLEN GRACIELLE",
         "gerente": "JOÃO OTTO"
+      },
+      {
+        "nome": "RETOMADOS POS",
+        "supervisor": "EVELIN",
+        "gerente": "JOÃO OTTO"
       }
     ],
     "cadastro": [
