@@ -288,7 +288,7 @@ window.SPECTRE_BI_DATA = {
         "login": "czerniak",
         "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "--",
         "status": "FALTOU",
         "cadastrado": true
@@ -711,7 +711,7 @@ window.SPECTRE_BI_DATA = {
         "login": "beatriza",
         "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -720,7 +720,7 @@ window.SPECTRE_BI_DATA = {
         "login": "an-felix",
         "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -729,7 +729,7 @@ window.SPECTRE_BI_DATA = {
         "login": "bruno-s",
         "nome": "BRUNO FELIPE SANTOS SOARES",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -738,7 +738,7 @@ window.SPECTRE_BI_DATA = {
         "login": "eloiz-e",
         "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -747,7 +747,7 @@ window.SPECTRE_BI_DATA = {
         "login": "fa_silva",
         "nome": "FATIMA MARCELINO DA SILVA",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -756,7 +756,7 @@ window.SPECTRE_BI_DATA = {
         "login": "janes-g",
         "nome": "JANES GIOVANNA DOS SANTOS MOTER",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -765,7 +765,7 @@ window.SPECTRE_BI_DATA = {
         "login": "j-zanon",
         "nome": "JOAO PEDRO ZANON RIBAS",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -774,7 +774,7 @@ window.SPECTRE_BI_DATA = {
         "login": "josilei-s",
         "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -783,7 +783,7 @@ window.SPECTRE_BI_DATA = {
         "login": "ketlyn-v",
         "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -792,7 +792,7 @@ window.SPECTRE_BI_DATA = {
         "login": "t-fdelis",
         "nome": "THALYTA FIDELIS GONCALVES",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -801,7 +801,7 @@ window.SPECTRE_BI_DATA = {
         "login": "yo-rrana",
         "nome": "YORRANA CALAUDINO DE OLIVEIRA",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -830,7 +830,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO"
+        "supervisor": "ROBERTO",
+        "gerente": "JOÃO"
       },
       {
         "nome": "SUPERVISOR",
@@ -2413,7 +2414,7 @@ window.SPECTRE_BI_DATA = {
         "login": "ketlyn-v",
         "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "ativo": true,
         "faltas": 2,
         "datas": [
@@ -2549,7 +2550,7 @@ window.SPECTRE_BI_DATA = {
         "login": "czerniak",
         "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
         "setor": "RETOMADOS ATIVO",
-        "supervisor": "JOÃO",
+        "supervisor": "ROBERTO",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -3073,7 +3074,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3082,7 +3083,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3091,7 +3092,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3100,7 +3101,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3109,7 +3110,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3118,7 +3119,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3127,7 +3128,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3136,7 +3137,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3145,7 +3146,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3154,7 +3155,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3163,7 +3164,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3172,7 +3173,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3678,7 +3679,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3687,7 +3688,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3696,7 +3697,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3705,7 +3706,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3714,7 +3715,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3723,7 +3724,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3732,7 +3733,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3741,7 +3742,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3750,7 +3751,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3759,7 +3760,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3768,7 +3769,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3777,7 +3778,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4274,7 +4275,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4283,7 +4284,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4292,7 +4293,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4301,7 +4302,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4310,7 +4311,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4319,7 +4320,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4328,7 +4329,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4337,7 +4338,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4346,7 +4347,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4355,7 +4356,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4364,7 +4365,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4373,7 +4374,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4879,7 +4880,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4888,7 +4889,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4897,7 +4898,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4906,7 +4907,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4915,7 +4916,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4924,7 +4925,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4933,7 +4934,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4942,7 +4943,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4951,7 +4952,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4960,7 +4961,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4969,7 +4970,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4978,7 +4979,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5484,7 +5485,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5493,7 +5494,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5502,7 +5503,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5511,7 +5512,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5520,7 +5521,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5529,7 +5530,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5538,7 +5539,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5547,7 +5548,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5556,7 +5557,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5565,7 +5566,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5574,7 +5575,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -5583,7 +5584,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6089,7 +6090,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6098,7 +6099,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6107,7 +6108,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6116,7 +6117,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6125,7 +6126,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6134,7 +6135,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6143,7 +6144,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6152,7 +6153,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6161,7 +6162,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6170,7 +6171,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6179,7 +6180,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6188,7 +6189,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6694,7 +6695,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6703,7 +6704,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6712,7 +6713,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6721,7 +6722,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6730,7 +6731,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6739,7 +6740,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6748,7 +6749,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6757,7 +6758,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6766,7 +6767,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6775,7 +6776,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6784,7 +6785,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6793,7 +6794,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6831,7 +6832,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -7308,7 +7309,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7317,7 +7318,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7326,7 +7327,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7335,7 +7336,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7344,7 +7345,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7353,7 +7354,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7362,7 +7363,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7371,7 +7372,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7380,7 +7381,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7389,7 +7390,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7398,7 +7399,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7445,7 +7446,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -7913,7 +7914,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7922,7 +7923,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7931,7 +7932,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7940,7 +7941,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7949,7 +7950,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7958,7 +7959,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7967,7 +7968,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7976,7 +7977,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7985,7 +7986,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -7994,7 +7995,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8003,7 +8004,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8473,7 +8474,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8482,7 +8483,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8491,7 +8492,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8500,7 +8501,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8509,7 +8510,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8518,7 +8519,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8527,7 +8528,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8536,7 +8537,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8545,7 +8546,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8554,7 +8555,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8563,7 +8564,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8572,7 +8573,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -8628,7 +8629,7 @@ window.SPECTRE_BI_DATA = {
           "login": "czerniak",
           "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -9051,7 +9052,7 @@ window.SPECTRE_BI_DATA = {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9060,7 +9061,7 @@ window.SPECTRE_BI_DATA = {
           "login": "an-felix",
           "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9069,7 +9070,7 @@ window.SPECTRE_BI_DATA = {
           "login": "bruno-s",
           "nome": "BRUNO FELIPE SANTOS SOARES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9078,7 +9079,7 @@ window.SPECTRE_BI_DATA = {
           "login": "eloiz-e",
           "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9087,7 +9088,7 @@ window.SPECTRE_BI_DATA = {
           "login": "fa_silva",
           "nome": "FATIMA MARCELINO DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9096,7 +9097,7 @@ window.SPECTRE_BI_DATA = {
           "login": "janes-g",
           "nome": "JANES GIOVANNA DOS SANTOS MOTER",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9105,7 +9106,7 @@ window.SPECTRE_BI_DATA = {
           "login": "j-zanon",
           "nome": "JOAO PEDRO ZANON RIBAS",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9114,7 +9115,7 @@ window.SPECTRE_BI_DATA = {
           "login": "josilei-s",
           "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9123,7 +9124,7 @@ window.SPECTRE_BI_DATA = {
           "login": "ketlyn-v",
           "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9132,7 +9133,7 @@ window.SPECTRE_BI_DATA = {
           "login": "t-fdelis",
           "nome": "THALYTA FIDELIS GONCALVES",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -9141,7 +9142,7 @@ window.SPECTRE_BI_DATA = {
           "login": "yo-rrana",
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
-          "supervisor": "JOÃO",
+          "supervisor": "ROBERTO",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
