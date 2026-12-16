@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:24",
+  "atualizado_em": "16/12/2026 16:25",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -1446,7 +1446,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "beatriz-m",
         "nome": "BEATRIZ MARTINS FERREIRA",
-        "setor": "RETOMADOS ATIVO",
+        "setor": "RETOMADOS ADM",
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
@@ -1469,6 +1469,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:25",
+        "login": "beatriz-m",
+        "nome": "BEATRIZ MARTINS FERREIRA",
+        "de": "RETOMADOS ATIVO",
+        "para": "RETOMADOS ADM"
+      },
       {
         "data": "16/12/2026 16:24",
         "login": "karol-r",
