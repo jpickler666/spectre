@@ -864,7 +864,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "OLOS TARDE",
-        "supervisor": "VICTOR"
+        "supervisor": "VICTOR",
+        "gerente": "DRIELLY"
       }
     ],
     "cadastro": [
