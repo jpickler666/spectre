@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:33",
+  "atualizado_em": "16/12/2026 16:44",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -233,8 +233,8 @@ window.SPECTRE_BI_DATA = {
       {
         "data": "15/12",
         "data_full": "15/12/2026",
-        "presentes": 57,
-        "faltaram": 6,
+        "presentes": 61,
+        "faltaram": 8,
         "atestados": 0
       },
       {
@@ -2483,10 +2483,12 @@ window.SPECTRE_BI_DATA = {
       ],
       "15/12/2026": [
         "thalysso",
+        "pedrofuris",
         "ana-prun",
         "erick-ng",
         "lia-silva",
         "prestesg",
+        "beatriz-m",
         "czerniak"
       ],
       "16/12/2026": [
@@ -2545,6 +2547,21 @@ window.SPECTRE_BI_DATA = {
         ]
       },
       {
+        "login": "pedrofuris",
+        "nome": "PEDRO HENRIQUE FURIS DA COSTA",
+        "setor": "MIDIAS",
+        "supervisor": "DAPHINE/MARIA",
+        "ativo": true,
+        "faltas": 5,
+        "datas": [
+          "01/12/2026",
+          "02/12/2026",
+          "03/12/2026",
+          "15/12/2026",
+          "16/12/2026"
+        ]
+      },
+      {
         "login": "y-nicole",
         "nome": "YASMIN NICOLE COELHO DE MELO",
         "setor": "OLOS MANHA",
@@ -2557,20 +2574,6 @@ window.SPECTRE_BI_DATA = {
           "09/12/2026",
           "10/12/2026",
           "11/12/2026"
-        ]
-      },
-      {
-        "login": "pedrofuris",
-        "nome": "PEDRO HENRIQUE FURIS DA COSTA",
-        "setor": "MIDIAS",
-        "supervisor": "DAPHINE/MARIA",
-        "ativo": true,
-        "faltas": 4,
-        "datas": [
-          "01/12/2026",
-          "02/12/2026",
-          "03/12/2026",
-          "16/12/2026"
         ]
       },
       {
@@ -2656,6 +2659,17 @@ window.SPECTRE_BI_DATA = {
         "datas": [
           "03/12/2026",
           "04/12/2026"
+        ]
+      },
+      {
+        "login": "beatriz-m",
+        "nome": "BEATRIZ MARTINS FERREIRA",
+        "setor": "RETOMADOS ADM",
+        "supervisor": "EVELIN",
+        "ativo": true,
+        "faltas": 1,
+        "datas": [
+          "15/12/2026"
         ]
       },
       {
@@ -8779,6 +8793,15 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
+          "login": "pedrofuris",
+          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
           "setor": "OLOS MANHA",
@@ -8810,6 +8833,15 @@ window.SPECTRE_BI_DATA = {
           "nome": "GABRIELLY JAMIELNIAK PRESTES",
           "setor": "RENEG",
           "supervisor": "EVELISE",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
+          "login": "beatriz-m",
+          "nome": "BEATRIZ MARTINS FERREIRA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -9015,15 +9047,6 @@ window.SPECTRE_BI_DATA = {
         {
           "login": "n-colleta",
           "nome": "NICOLLY KATHRYN DELLA COLLETA",
-          "setor": "MIDIAS",
-          "supervisor": "DAPHINE/MARIA",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
-          "login": "pedrofuris",
-          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
           "setor": "MIDIAS",
           "supervisor": "DAPHINE/MARIA",
           "horas": "No relatório",
@@ -9238,6 +9261,33 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
+          "login": "ja-silva",
+          "nome": "JAMILY CORREA DA SILVA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "jennifer_",
+          "nome": "JENNIFER JURISCHKA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "karol-r",
+          "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
           "login": "beatriza",
           "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
           "setor": "RETOMADOS ATIVO",
@@ -9332,6 +9382,24 @@ window.SPECTRE_BI_DATA = {
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
           "supervisor": "ROBERTO",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "mari-s",
+          "nome": "MARIANA STAKOWIAN LORENZI",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "roselidj",
+          "nome": "ROSELI DE JESUS CASTORINO",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
