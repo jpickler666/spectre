@@ -849,7 +849,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "OLOS/MIDIAS",
-        "supervisor": "MARIA DUGONSKI"
+        "supervisor": "MARIA DUGONSKI",
+        "gerente": "DANIELLEN"
       },
       {
         "nome": "ENTREGAS/SALES",
