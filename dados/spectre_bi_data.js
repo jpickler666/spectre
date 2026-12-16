@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:00",
+  "atualizado_em": "16/12/2026 16:02",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -1424,9 +1424,24 @@ window.SPECTRE_BI_DATA = {
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
+      },
+      {
+        "login": "karol-r",
+        "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+        "setor": "RETOMADOS ATIVO",
+        "data_entrada": "",
+        "faixa": "Geral",
+        "ativo": true
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:02",
+        "login": "karol-r",
+        "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+        "de": "NOVO CADASTRO",
+        "para": "RETOMADOS ATIVO"
+      },
       {
         "data": "16/12/2026 15:00",
         "login": "jennifer_",
