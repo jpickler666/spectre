@@ -1430,7 +1430,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "jennifer_",
         "nome": "JENNIFER JURISCHKA",
-        "setor": "RETOMADOS ATIVO",
+        "setor": "RETOMADOS ADM",
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
@@ -1469,6 +1469,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:24",
+        "login": "jennifer_",
+        "nome": "JENNIFER JURISCHKA",
+        "de": "RETOMADOS ATIVO",
+        "para": "RETOMADOS ADM"
+      },
       {
         "data": "16/12/2026 16:23",
         "login": "mari-s",
