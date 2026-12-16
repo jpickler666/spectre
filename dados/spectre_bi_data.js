@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:22",
+  "atualizado_em": "16/12/2026 16:23",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -1462,13 +1462,20 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "mari-s",
         "nome": "MARIANA STAKOWIAN LORENZI",
-        "setor": "RETOMADOS ATIVO",
+        "setor": "RETOMADOS POS",
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:23",
+        "login": "mari-s",
+        "nome": "MARIANA STAKOWIAN LORENZI",
+        "de": "RETOMADOS ATIVO",
+        "para": "RETOMADOS POS"
+      },
       {
         "data": "16/12/2026 16:22",
         "login": "roselidj",
