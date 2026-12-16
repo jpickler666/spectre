@@ -1432,9 +1432,24 @@ window.SPECTRE_BI_DATA = {
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
+      },
+      {
+        "login": "beatriz-m",
+        "nome": "BEATRIZ MARTINS FERREIRA",
+        "setor": "RETOMADOS ATIVO",
+        "data_entrada": "",
+        "faixa": "Geral",
+        "ativo": true
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:02",
+        "login": "beatriz-m",
+        "nome": "BEATRIZ MARTINS FERREIRA",
+        "de": "NOVO CADASTRO",
+        "para": "RETOMADOS ATIVO"
+      },
       {
         "data": "16/12/2026 16:02",
         "login": "karol-r",
