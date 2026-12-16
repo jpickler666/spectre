@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 14:47",
+  "atualizado_em": "16/12/2026 15:00",
   "campanhas": {
     "total_no_ar": 4,
     "com_desconto": 24250,
@@ -1357,9 +1357,24 @@ window.SPECTRE_BI_DATA = {
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
+      },
+      {
+        "login": "ja-silva",
+        "nome": "JAMILY CORREA DA SILVA",
+        "setor": "RETOMADOS ATIVO",
+        "data_entrada": "",
+        "faixa": "Geral",
+        "ativo": true
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 15:00",
+        "login": "ja-silva",
+        "nome": "JAMILY CORREA DA SILVA",
+        "de": "NOVO CADASTRO",
+        "para": "RETOMADOS ATIVO"
+      },
       {
         "data": "15/12/2026 14:55",
         "login": "m-beppler",
