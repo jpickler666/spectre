@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:15",
+  "atualizado_em": "16/12/2026 16:22",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -1454,7 +1454,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "roselidj",
         "nome": "ROSELI DE JESUS CASTORINO",
-        "setor": "RETOMADOS ATIVO",
+        "setor": "RETOMADOS POS",
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
@@ -1469,6 +1469,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:22",
+        "login": "roselidj",
+        "nome": "ROSELI DE JESUS CASTORINO",
+        "de": "RETOMADOS ATIVO",
+        "para": "RETOMADOS POS"
+      },
       {
         "data": "16/12/2026 16:13",
         "login": "ja-silva",
