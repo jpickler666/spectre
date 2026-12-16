@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "15/12/2026 16:33",
+  "atualizado_em": "16/12/2026 10:42",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -37,12 +37,12 @@ window.SPECTRE_BI_DATA = {
     ]
   },
   "carga_c6": {
-    "ultima_data": "11/12/2026",
+    "ultima_data": "16/12/2026",
     "mes_ref": "12/2026",
-    "entradas_dia": 667,
-    "saidas_dia": 942,
-    "entradas_mes": 7662,
-    "saidas_mes": 9914,
+    "entradas_dia": 2667,
+    "saidas_dia": 2364,
+    "entradas_mes": 10329,
+    "saidas_mes": 12278,
     "historico": [
       {
         "data": "01/12",
@@ -97,45 +97,14 @@ window.SPECTRE_BI_DATA = {
         "mes_ref": "12/2026",
         "entradas": 667,
         "saidas": 942
+      },
+      {
+        "data": "16/12",
+        "mes_ref": "12/2026",
+        "entradas": 2667,
+        "saidas": 2364
       }
-    ],
-    "motivos_saida": {
-      "periodo": "mes",
-      "ultima_data": "11/12/2026",
-      "total_saidas": 9914,
-      "resumo": [
-        {
-          "motivo": "Pagamento / Honorários",
-          "qtd": 8947,
-          "pct": 90.2,
-          "cor": "#00D4FF"
-        },
-        {
-          "motivo": "Devolução / Remanejamento C6",
-          "qtd": 771,
-          "pct": 7.8,
-          "cor": "#FF4D6D"
-        },
-        {
-          "motivo": "Ajuizado / Jurídico",
-          "qtd": 100,
-          "pct": 1.0,
-          "cor": "#FFB020"
-        },
-        {
-          "motivo": "Recuperação BSC",
-          "qtd": 95,
-          "pct": 1.0,
-          "cor": "#38BDF8"
-        },
-        {
-          "motivo": "Cancelamento / Prejuízo / Acordo",
-          "qtd": 1,
-          "pct": 0.0,
-          "cor": "#F97316"
-        }
-      ]
-    }
+    ]
   },
   "operadores_c6": {
     "data_ref": "15/12/2026",
