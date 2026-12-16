@@ -624,6 +624,19 @@ if (op.data_ref && !histListas[op.data_ref] && (op.lista || []).length) {
   histListas[op.data_ref] = op.lista;
 }
 
+// Remove desligados de todo o módulo ABS (tabela do dia, gráfico, ranking e PNGs 4K)
+const ehAtivoABS = (login) => {
+  const cad = mapaCadastro[(login || "").trim().toLowerCase()];
+  return !cad || cad.ativo !== false;
+};
+Object.keys(histListas).forEach((dt) => {
+  histListas[dt] = (histListas[dt] || []).filter((x) => ehAtivoABS(x.login));
+});
+if (Array.isArray(op.lista)) {
+  op.lista = op.lista.filter((x) => ehAtivoABS(x.login));
+}
+
+
 document.getElementById("lbl-qtd-setores").textContent = `${setores.length} setor(es)`;
 document.getElementById("tbody-setores").innerHTML =
   setores

@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:47",
+  "atualizado_em": "16/12/2026 17:18",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -158,7 +158,7 @@ window.SPECTRE_BI_DATA = {
   "operadores_c6": {
     "data_ref": "16/12/2026",
     "presentes": 65,
-    "faltaram": 4,
+    "faltaram": 3,
     "historico": [
       {
         "data": "01/12",
@@ -241,20 +241,11 @@ window.SPECTRE_BI_DATA = {
         "data": "16/12",
         "data_full": "16/12/2026",
         "presentes": 65,
-        "faltaram": 4,
+        "faltaram": 3,
         "atestados": 0
       }
     ],
     "lista": [
-      {
-        "login": "pedrofuris",
-        "nome": "PEDRO HENRIQUE FURIS DA COSTA",
-        "setor": "MIDIAS",
-        "supervisor": "DAPHINE/MARIA",
-        "horas": "--",
-        "status": "FALTOU",
-        "cadastrado": true
-      },
       {
         "login": "ana-prun",
         "nome": "ANA CAROLINA PEREIRA PRUNER",
@@ -1349,7 +1340,8 @@ window.SPECTRE_BI_DATA = {
         "setor": "MIDIAS",
         "data_entrada": "04/12/2026",
         "faixa": "Geral",
-        "ativo": true
+        "ativo": false,
+        "data_desligamento": "16/12/2026"
       },
       {
         "login": "g-rique",
@@ -1530,6 +1522,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 17:18",
+        "login": "pedrofuris",
+        "nome": "PEDRO HENRIQUE FURIS DA COSTA",
+        "de": "MIDIAS",
+        "para": "DESLIGADO (16/12/2026)"
+      },
       {
         "data": "16/12/2026 16:25",
         "login": "beatriz-m",
@@ -2517,7 +2516,6 @@ window.SPECTRE_BI_DATA = {
         "czerniak"
       ],
       "16/12/2026": [
-        "pedrofuris",
         "ana-prun",
         "erick-ng",
         "prestesg"
@@ -2529,8 +2527,8 @@ window.SPECTRE_BI_DATA = {
         "nome": "PEDRO HENRIQUE FURIS DA COSTA",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
-        "ativo": true,
-        "faltas": 12,
+        "ativo": false,
+        "faltas": 11,
         "datas": [
           "01/12/2026",
           "02/12/2026",
@@ -2542,8 +2540,7 @@ window.SPECTRE_BI_DATA = {
           "10/12/2026",
           "11/12/2026",
           "14/12/2026",
-          "15/12/2026",
-          "16/12/2026"
+          "15/12/2026"
         ]
       },
       {
@@ -10033,15 +10030,6 @@ window.SPECTRE_BI_DATA = {
         }
       ],
       "16/12/2026": [
-        {
-          "login": "pedrofuris",
-          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
-          "setor": "MIDIAS",
-          "supervisor": "DAPHINE/MARIA",
-          "horas": "--",
-          "status": "FALTOU",
-          "cadastrado": true
-        },
         {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
