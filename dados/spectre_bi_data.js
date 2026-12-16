@@ -1448,9 +1448,24 @@ window.SPECTRE_BI_DATA = {
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
+      },
+      {
+        "login": "mari-s",
+        "nome": "MARIANA STAKOWIAN LORENZI",
+        "setor": "RETOMADOS ATIVO",
+        "data_entrada": "",
+        "faixa": "Geral",
+        "ativo": true
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:03",
+        "login": "mari-s",
+        "nome": "MARIANA STAKOWIAN LORENZI",
+        "de": "NOVO CADASTRO",
+        "para": "RETOMADOS ATIVO"
+      },
       {
         "data": "16/12/2026 16:03",
         "login": "roselidj",
