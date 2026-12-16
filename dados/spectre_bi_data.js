@@ -212,8 +212,8 @@ window.SPECTRE_BI_DATA = {
       {
         "data": "10/12",
         "data_full": "10/12/2026",
-        "presentes": 60,
-        "faltaram": 7,
+        "presentes": 65,
+        "faltaram": 8,
         "atestados": 0
       },
       {
@@ -2483,11 +2483,12 @@ window.SPECTRE_BI_DATA = {
       ],
       "10/12/2026": [
         "keila-b",
+        "pedrofuris",
         "ana-prun",
         "carol-vid",
         "isa-porto",
-        "l-negrao",
         "y-nicole",
+        "l-negrao",
         "prestesg"
       ],
       "11/12/2026": [
@@ -2542,6 +2543,26 @@ window.SPECTRE_BI_DATA = {
         ]
       },
       {
+        "login": "pedrofuris",
+        "nome": "PEDRO HENRIQUE FURIS DA COSTA",
+        "setor": "MIDIAS",
+        "supervisor": "DAPHINE/MARIA",
+        "ativo": true,
+        "faltas": 10,
+        "datas": [
+          "01/12/2026",
+          "02/12/2026",
+          "03/12/2026",
+          "04/12/2026",
+          "07/12/2026",
+          "08/12/2026",
+          "10/12/2026",
+          "14/12/2026",
+          "15/12/2026",
+          "16/12/2026"
+        ]
+      },
+      {
         "login": "y-nicole",
         "nome": "YASMIN NICOLE COELHO DE MELO",
         "setor": "OLOS MANHA",
@@ -2559,25 +2580,6 @@ window.SPECTRE_BI_DATA = {
           "10/12/2026",
           "11/12/2026",
           "14/12/2026"
-        ]
-      },
-      {
-        "login": "pedrofuris",
-        "nome": "PEDRO HENRIQUE FURIS DA COSTA",
-        "setor": "MIDIAS",
-        "supervisor": "DAPHINE/MARIA",
-        "ativo": true,
-        "faltas": 9,
-        "datas": [
-          "01/12/2026",
-          "02/12/2026",
-          "03/12/2026",
-          "04/12/2026",
-          "07/12/2026",
-          "08/12/2026",
-          "14/12/2026",
-          "15/12/2026",
-          "16/12/2026"
         ]
       },
       {
@@ -3447,6 +3449,15 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
+          "login": "pedrofuris",
+          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
           "login": "ana-prun",
           "nome": "ANA CAROLINA PEREIRA PRUNER",
           "setor": "OLOS MANHA",
@@ -3474,19 +3485,19 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "l-negrao",
-          "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS TARDE",
-          "supervisor": "VICTOR",
+          "login": "y-nicole",
+          "nome": "YASMIN NICOLE COELHO DE MELO",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
         },
         {
-          "login": "y-nicole",
-          "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "login": "l-negrao",
+          "nome": "LUCAS DE OLIVEIRA NEGRAO",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -3771,15 +3782,6 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "geiciane-m",
-          "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS TARDE",
-          "supervisor": "VICTOR",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
           "setor": "OLOS MANHA",
@@ -3816,15 +3818,6 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "m-beppler",
-          "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS TARDE",
-          "supervisor": "VICTOR",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
           "login": "miriasilva",
           "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
           "setor": "OLOS MANHA",
@@ -3843,10 +3836,19 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "pedrofuris",
-          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
-          "setor": "MIDIAS",
-          "supervisor": "DAPHINE/MARIA",
+          "login": "geiciane-m",
+          "nome": "GEICIANE PEREIRA MARQUES",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "m-beppler",
+          "nome": "MATHEUS ONESKO BEPPLER",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -3928,6 +3930,42 @@ window.SPECTRE_BI_DATA = {
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
           "supervisor": "EVELISE",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "beatriz-m",
+          "nome": "BEATRIZ MARTINS FERREIRA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ja-silva",
+          "nome": "JAMILY CORREA DA SILVA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "jennifer_",
+          "nome": "JENNIFER JURISCHKA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "karol-r",
+          "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -4036,6 +4074,24 @@ window.SPECTRE_BI_DATA = {
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
           "supervisor": "ROBERTO",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "mari-s",
+          "nome": "MARIANA STAKOWIAN LORENZI",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "roselidj",
+          "nome": "ROSELI DE JESUS CASTORINO",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
