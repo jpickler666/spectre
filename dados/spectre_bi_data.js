@@ -183,8 +183,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "data": "04/12",
-        "presentes": 63,
-        "faltaram": 4,
+        "presentes": 64,
+        "faltaram": 9,
         "data_full": "04/12/2026",
         "atestados": 0
       },
@@ -2449,10 +2449,15 @@ window.SPECTRE_BI_DATA = {
         "y-nicole"
       ],
       "04/12/2026": [
+        "keila-b",
         "olenik-m",
+        "pedrofuris",
         "brenda-ale",
         "camily-ani",
-        "kleycyane-"
+        "isa-porto",
+        "kleycyane-",
+        "y-nicole",
+        "karol-r"
       ],
       "07/12/2026": [
         "keila-b",
@@ -2522,11 +2527,12 @@ window.SPECTRE_BI_DATA = {
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": false,
-        "faltas": 9,
+        "faltas": 10,
         "datas": [
           "01/12/2026",
           "02/12/2026",
           "03/12/2026",
+          "04/12/2026",
           "07/12/2026",
           "08/12/2026",
           "09/12/2026",
@@ -2541,11 +2547,12 @@ window.SPECTRE_BI_DATA = {
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
         "ativo": false,
-        "faltas": 9,
+        "faltas": 10,
         "datas": [
           "01/12/2026",
           "02/12/2026",
           "03/12/2026",
+          "04/12/2026",
           "07/12/2026",
           "08/12/2026",
           "09/12/2026",
@@ -2560,16 +2567,35 @@ window.SPECTRE_BI_DATA = {
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
         "ativo": true,
-        "faltas": 8,
+        "faltas": 9,
         "datas": [
           "01/12/2026",
           "02/12/2026",
           "03/12/2026",
+          "04/12/2026",
           "07/12/2026",
           "08/12/2026",
           "14/12/2026",
           "15/12/2026",
           "16/12/2026"
+        ]
+      },
+      {
+        "login": "keila-b",
+        "nome": "KEILA CRISTINA NUNES BATISTA",
+        "setor": "BACKOFFICE",
+        "supervisor": "SUELLEM",
+        "ativo": false,
+        "faltas": 8,
+        "datas": [
+          "01/12/2026",
+          "02/12/2026",
+          "03/12/2026",
+          "04/12/2026",
+          "07/12/2026",
+          "08/12/2026",
+          "09/12/2026",
+          "10/12/2026"
         ]
       },
       {
@@ -2587,23 +2613,6 @@ window.SPECTRE_BI_DATA = {
           "14/12/2026",
           "15/12/2026",
           "16/12/2026"
-        ]
-      },
-      {
-        "login": "keila-b",
-        "nome": "KEILA CRISTINA NUNES BATISTA",
-        "setor": "BACKOFFICE",
-        "supervisor": "SUELLEM",
-        "ativo": false,
-        "faltas": 7,
-        "datas": [
-          "01/12/2026",
-          "02/12/2026",
-          "03/12/2026",
-          "07/12/2026",
-          "08/12/2026",
-          "09/12/2026",
-          "10/12/2026"
         ]
       },
       {
@@ -2770,6 +2779,17 @@ window.SPECTRE_BI_DATA = {
         "faltas": 1,
         "datas": [
           "02/12/2026"
+        ]
+      },
+      {
+        "login": "karol-r",
+        "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+        "setor": "RETOMADOS ADM",
+        "supervisor": "EVELIN",
+        "ativo": true,
+        "faltas": 1,
+        "datas": [
+          "04/12/2026"
         ]
       },
       {
@@ -5937,10 +5957,28 @@ window.SPECTRE_BI_DATA = {
       ],
       "04/12/2026": [
         {
+          "login": "keila-b",
+          "nome": "KEILA CRISTINA NUNES BATISTA",
+          "setor": "BACKOFFICE",
+          "supervisor": "SUELLEM",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
           "login": "olenik-m",
           "nome": "MARIA EDUARDA CONDOLO OLENIK TEIXEIRA",
           "setor": "MAIORES SALDOS",
           "supervisor": "SUELLEM",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
+          "login": "pedrofuris",
+          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
           "horas": "--",
           "status": "FALTOU",
           "cadastrado": true
@@ -5964,6 +6002,15 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
+          "login": "isa-porto",
+          "nome": "ISABELA PORTO",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
           "login": "kleycyane-",
           "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
           "setor": "OLOS MANHA",
@@ -5973,12 +6020,21 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "keila-b",
-          "nome": "KEILA CRISTINA NUNES BATISTA",
-          "setor": "BACKOFFICE",
-          "supervisor": "SUELLEM",
-          "horas": "No relatório",
-          "status": "PRESENTE",
+          "login": "y-nicole",
+          "nome": "YASMIN NICOLE COELHO DE MELO",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
+          "login": "karol-r",
+          "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "--",
+          "status": "FALTOU",
           "cadastrado": true
         },
         {
@@ -6243,24 +6299,6 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "geiciane-m",
-          "nome": "GEICIANE PEREIRA MARQUES",
-          "setor": "OLOS TARDE",
-          "supervisor": "VICTOR",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
-          "login": "isa-porto",
-          "nome": "ISABELA PORTO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
           "login": "ju-delima",
           "nome": "JULIANA DE LIMA ASSUNCAO",
           "setor": "OLOS MANHA",
@@ -6279,28 +6317,10 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "l-negrao",
-          "nome": "LUCAS DE OLIVEIRA NEGRAO",
-          "setor": "OLOS TARDE",
-          "supervisor": "VICTOR",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
           "login": "m-paula",
           "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
           "setor": "OLOS MANHA",
           "supervisor": "GEORGELYS",
-          "horas": "No relatório",
-          "status": "PRESENTE",
-          "cadastrado": true
-        },
-        {
-          "login": "m-beppler",
-          "nome": "MATHEUS ONESKO BEPPLER",
-          "setor": "OLOS TARDE",
-          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6324,19 +6344,28 @@ window.SPECTRE_BI_DATA = {
           "cadastrado": true
         },
         {
-          "login": "pedrofuris",
-          "nome": "PEDRO HENRIQUE FURIS DA COSTA",
-          "setor": "MIDIAS",
-          "supervisor": "DAPHINE/MARIA",
+          "login": "geiciane-m",
+          "nome": "GEICIANE PEREIRA MARQUES",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
         },
         {
-          "login": "y-nicole",
-          "nome": "YASMIN NICOLE COELHO DE MELO",
-          "setor": "OLOS MANHA",
-          "supervisor": "GEORGELYS",
+          "login": "l-negrao",
+          "nome": "LUCAS DE OLIVEIRA NEGRAO",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "m-beppler",
+          "nome": "MATHEUS ONESKO BEPPLER",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6427,6 +6456,33 @@ window.SPECTRE_BI_DATA = {
           "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
           "setor": "RENEG",
           "supervisor": "EVELISE",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "beatriz-m",
+          "nome": "BEATRIZ MARTINS FERREIRA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ja-silva",
+          "nome": "JAMILY CORREA DA SILVA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "jennifer_",
+          "nome": "JENNIFER JURISCHKA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
@@ -6535,6 +6591,24 @@ window.SPECTRE_BI_DATA = {
           "nome": "YORRANA CALAUDINO DE OLIVEIRA",
           "setor": "RETOMADOS ATIVO",
           "supervisor": "ROBERTO",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "mari-s",
+          "nome": "MARIANA STAKOWIAN LORENZI",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "roselidj",
+          "nome": "ROSELI DE JESUS CASTORINO",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
