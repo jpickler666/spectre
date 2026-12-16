@@ -825,7 +825,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "MAIORES SALDOS",
-        "supervisor": "SUELLEM"
+        "supervisor": "SUELLEM",
+        "gerente": "DRIELY"
       },
       {
         "nome": "RETOMADOS ATIVO",
