@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 15:59",
+  "atualizado_em": "16/12/2026 16:00",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -839,7 +839,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "MIDIAS",
-        "supervisor": "DAPHINE/MARIA"
+        "supervisor": "DAPHINE/MARIA",
+        "gerente": "DANIELLEN"
       },
       {
         "nome": "OLOS MANHA",
