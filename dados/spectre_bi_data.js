@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 16:09",
+  "atualizado_em": "16/12/2026 16:13",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 24689,
@@ -1422,7 +1422,7 @@ window.SPECTRE_BI_DATA = {
       {
         "login": "ja-silva",
         "nome": "JAMILY CORREA DA SILVA",
-        "setor": "RETOMADOS ATIVO",
+        "setor": "RETOMADOS ADM",
         "data_entrada": "",
         "faixa": "Geral",
         "ativo": true
@@ -1469,6 +1469,13 @@ window.SPECTRE_BI_DATA = {
       }
     ],
     "log_movimentacoes": [
+      {
+        "data": "16/12/2026 16:13",
+        "login": "ja-silva",
+        "nome": "JAMILY CORREA DA SILVA",
+        "de": "RETOMADOS ATIVO",
+        "para": "RETOMADOS ADM"
+      },
       {
         "data": "16/12/2026 16:03",
         "login": "mari-s",
