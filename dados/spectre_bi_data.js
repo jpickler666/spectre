@@ -831,7 +831,7 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
-        "gerente": "JOÃO"
+        "gerente": "JOÃO OTTO"
       },
       {
         "nome": "SUPERVISOR",
