@@ -859,7 +859,8 @@ window.SPECTRE_BI_DATA = {
       },
       {
         "nome": "BACKOFFICE LONGA",
-        "supervisor": "ELLEN"
+        "supervisor": "ELLEN",
+        "gerente": "DANIELLEN"
       },
       {
         "nome": "OLOS TARDE",
