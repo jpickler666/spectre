@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "16/12/2026 11:09",
+  "atualizado_em": "16/12/2026 11:16",
   "campanhas": {
     "total_no_ar": 3,
     "com_desconto": 14292,
@@ -104,44 +104,7 @@ window.SPECTRE_BI_DATA = {
         "entradas": 2667,
         "saidas": 2364
       }
-    ],
-    "motivos_saida": {
-      "periodo": "mes",
-      "ultima_data": "16/12/2026",
-      "total_saidas": 12278,
-      "resumo": [
-        {
-          "motivo": "Pagamento / Honorários",
-          "qtd": 9479,
-          "pct": 77.2,
-          "cor": "#00D4FF"
-        },
-        {
-          "motivo": "Devolução / Remanejamento C6",
-          "qtd": 2384,
-          "pct": 19.4,
-          "cor": "#FF4D6D"
-        },
-        {
-          "motivo": "Recuperação BSC",
-          "qtd": 277,
-          "pct": 2.3,
-          "cor": "#38BDF8"
-        },
-        {
-          "motivo": "Ajuizado / Jurídico",
-          "qtd": 137,
-          "pct": 1.1,
-          "cor": "#FFB020"
-        },
-        {
-          "motivo": "Cancelamento / Prejuízo / Acordo",
-          "qtd": 1,
-          "pct": 0.0,
-          "cor": "#F97316"
-        }
-      ]
-    }
+    ]
   },
   "operadores_c6": {
     "data_ref": "15/12/2026",
