@@ -1,9 +1,9 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "17/12/2026 15:01",
+  "atualizado_em": "17/12/2026 15:57",
   "campanhas": {
     "total_no_ar": 5,
-    "com_desconto": 24634,
-    "fora_do_desconto": 4084,
+    "com_desconto": 22535,
+    "fora_do_desconto": 6183,
     "faixa_curta": 15492,
     "faixa_longa": 13226,
     "ativas": [
@@ -19,8 +19,8 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "SPRINT DA RECUPERACAO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 48,
-        "fora_desconto": 227,
+        "contratos": 4,
+        "fora_desconto": 271,
         "faixa_curta": 190,
         "faixa_longa": 85,
         "status": "NO AR"
@@ -28,8 +28,8 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "DESCONTO TURBINADO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 4215,
-        "fora_desconto": 1,
+        "contratos": 4072,
+        "fora_desconto": 144,
         "faixa_curta": 2601,
         "faixa_longa": 1615,
         "status": "NO AR"
@@ -37,8 +37,8 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "NATAL SEM APUROS",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 11059,
-        "fora_desconto": 3783,
+        "contratos": 9147,
+        "fora_desconto": 5695,
         "faixa_curta": 8690,
         "faixa_longa": 6152,
         "status": "NO AR"
