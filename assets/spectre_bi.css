@@ -285,7 +285,7 @@ body {
 .kpi-sub.ok { color: var(--accent); }
 .kpi-sub.bad { color: var(--danger); }
 
-/* Grids */
+/* Grids (2 colunas lado a lado em monitores e notebooks) */
 .charts-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
@@ -639,23 +639,17 @@ textarea:focus {
   transform: translateY(0);
 }
 
-/* Responsividade — monitores Full HD @ 125% Windows (1536px) e notebooks (1366px) */
-@media (max-width: 1580px) {
-  .charts-grid-op {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@media (max-width: 1440px) {
+/* Mantém 2 colunas lado a lado em monitores e notebooks; só empilha em telas estreitas */
+@media (max-width: 1366px) {
   body {
-    grid-template-columns: 205px minmax(0, 1fr);
+    grid-template-columns: 195px minmax(0, 1fr);
   }
-  .charts-grid-2 {
-    grid-template-columns: minmax(0, 1fr);
+  .main {
+    padding: 14px 16px;
   }
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1024px) {
   body {
     grid-template-columns: minmax(0, 1fr);
   }
