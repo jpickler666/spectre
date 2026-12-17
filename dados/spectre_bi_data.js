@@ -1,55 +1,55 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "17/12/2026 10:27",
+  "atualizado_em": "17/12/2026 15:01",
   "campanhas": {
     "total_no_ar": 5,
-    "com_desconto": 24689,
-    "fora_do_desconto": 4063,
-    "faixa_curta": 15361,
-    "faixa_longa": 13391,
+    "com_desconto": 24634,
+    "fora_do_desconto": 4084,
+    "faixa_curta": 15492,
+    "faixa_longa": 13226,
     "ativas": [
       {
         "nome": "PISTA DO RECOMECO",
         "tipo": "RENEG",
-        "contratos": 502,
+        "contratos": 482,
         "fora_desconto": 0,
-        "faixa_curta": 394,
-        "faixa_longa": 108,
+        "faixa_curta": 378,
+        "faixa_longa": 104,
         "status": "NO AR"
       },
       {
         "nome": "SPRINT DA RECUPERACAO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 63,
-        "fora_desconto": 221,
+        "contratos": 48,
+        "fora_desconto": 227,
         "faixa_curta": 190,
-        "faixa_longa": 94,
+        "faixa_longa": 85,
         "status": "NO AR"
       },
       {
         "nome": "DESCONTO TURBINADO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 4177,
-        "fora_desconto": 2,
-        "faixa_curta": 2543,
-        "faixa_longa": 1636,
+        "contratos": 4215,
+        "fora_desconto": 1,
+        "faixa_curta": 2601,
+        "faixa_longa": 1615,
         "status": "NO AR"
       },
       {
         "nome": "NATAL SEM APUROS",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 11073,
-        "fora_desconto": 3762,
-        "faixa_curta": 8608,
-        "faixa_longa": 6227,
+        "contratos": 11059,
+        "fora_desconto": 3783,
+        "faixa_curta": 8690,
+        "faixa_longa": 6152,
         "status": "NO AR"
       },
       {
         "nome": "JANEIRO SEM APERTO",
         "tipo": "RENEG",
-        "contratos": 8874,
-        "fora_desconto": 78,
-        "faixa_curta": 3626,
-        "faixa_longa": 5326,
+        "contratos": 8830,
+        "fora_desconto": 73,
+        "faixa_curta": 3633,
+        "faixa_longa": 5270,
         "status": "NO AR"
       }
     ]
