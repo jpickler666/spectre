@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="assets/spectre_bi.css" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="dados/spectre_bi_data.js" onerror="console.log('Modo demonstração')"></script>
+  <script src="dados/base_ativa_c6.js" onerror="console.log('Base ativa pública indisponível')"></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -185,6 +186,42 @@
               </thead>
               <tbody id="tbody-resumo-motivos">
                 <tr><td colspan="3" class="empty-cell">Clique em "🔄 Analisar" para ver o ranking de saídas do MySQL.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONSULTA DE CONTRATOS NA CARGA_C6 (MYSQL AO VIVO) -->
+             <!-- GRÁFICO: ENTRADAS VS SAÍDAS POR FAIXA DE ENTRADA (AGING_ENTRADA) -->
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>📊 Movimentação por Faixa de Entrada (AGING_ENTRADA)</h3>
+            <span id="lbl-faixas-carga-info">Clique em Atualizar Faixas para ver quantos entraram e saíram em cada faixa</span>
+          </div>
+          <div class="toolbar">
+            <select id="sel-periodo-faixas" onchange="carregarFaixasCarga()" style="padding:4px 8px;">
+              <option value="mes">Mês Atual</option>
+              <option value="dia">Último Dia</option>
+            </select>
+            <button id="btn-atualizar-faixas" class="btn btn-sm btn-accent" onclick="carregarFaixasCarga()">🔄 Atualizar Faixas</button>
+          </div>
+        </div>
+        <div class="charts-grid-2">
+          <div class="chart-box tall"><canvas id="chartFaixasCarga"></canvas></div>
+          <div class="table-wrap scroll-md">
+            <table>
+              <thead>
+                <tr>
+                  <th>Faixa de Entrada</th>
+                  <th>Entraram</th>
+                  <th>Saíram</th>
+                  <th>Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-faixas-carga">
+                <tr><td colspan="4" class="empty-cell">Clique em "🔄 Atualizar Faixas" para carregar do MySQL.</td></tr>
               </tbody>
             </table>
           </div>

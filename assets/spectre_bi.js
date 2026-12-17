@@ -553,6 +553,91 @@ function baixarMotivosSaidaCSV() {
   window.location.href = `${API}/api/carga/exportar?tipo=${encodeURIComponent(tipo)}`;
 }
 
+function renderizarFaixasCargaSalvas(r) {
+  if (!r || !Array.isArray(r.faixas) || !r.faixas.length) return;
+  const faixas = r.faixas;
+  const info = document.getElementById("lbl-faixas-carga-info");
+  const tbody = document.getElementById("tbody-faixas-carga");
+  const rotPer =
+    r.periodo === "dia"
+      ? `Último dia (${r.ultima_data})`
+      : `Mês atual até ${r.ultima_data}`;
+
+  if (info) {
+    info.textContent = `${rotPer} • Entraram: ${Number(r.total_entradas || 0).toLocaleString("pt-BR")} | Saíram: ${Number(r.total_saidas || 0).toLocaleString("pt-BR")}`;
+  }
+
+  const cv = document.getElementById("chartFaixasCarga");
+  if (cv) {
+    if (charts.faixasCarga) charts.faixasCarga.destroy();
+    charts.faixasCarga = new Chart(cv, {
+      type: "bar",
+      data: {
+        labels: faixas.map((x) => x.faixa),
+        datasets: [
+          {
+            label: "Entraram",
+            data: faixas.map((x) => Number(x.entradas || 0)),
+            backgroundColor: "#00E676",
+            borderRadius: 6,
+          },
+          {
+            label: "Saíram",
+            data: faixas.map((x) => Number(x.saidas || 0)),
+            backgroundColor: "#FF4D6D",
+            borderRadius: 6,
+          },
+        ],
+      },
+      options: optBar,
+    });
+  }
+
+  if (tbody) {
+    tbody.innerHTML = faixas
+      .map((x) => {
+        const saldo = Number(x.saldo || 0);
+        const corSaldo = saldo >= 0 ? "pill-ok" : "pill-bad";
+        const sinal = saldo > 0 ? "+" : "";
+        return `<tr>
+          <td><strong>${esc(x.faixa)}</strong></td>
+          <td style="color:#00E676;font-weight:700;">${Number(x.entradas || 0).toLocaleString("pt-BR")}</td>
+          <td style="color:#FF4D6D;font-weight:700;">${Number(x.saidas || 0).toLocaleString("pt-BR")}</td>
+          <td><span class="pill ${corSaldo}">${sinal}${saldo.toLocaleString("pt-BR")}</span></td>
+        </tr>`;
+      })
+      .join("");
+  }
+}
+
+if (cg.faixas_movimentacao) {
+  renderizarFaixasCargaSalvas(cg.faixas_movimentacao);
+}
+
+async function carregarFaixasCarga() {
+  const periodo = document.getElementById("sel-periodo-faixas")?.value || "mes";
+  const btn = document.getElementById("btn-atualizar-faixas");
+  const info = document.getElementById("lbl-faixas-carga-info");
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = "⏳ Calculando...";
+  }
+  if (info) info.textContent = "⏳ Agrupando entradas e saídas por AGING_ENTRADA no MySQL...";
+  try {
+    const r = await postAPI("/api/carga/faixas-movimentacao", { periodo });
+    renderizarFaixasCargaSalvas(r);
+    mostrarToast("📊 Gráfico por Faixa de Entrada atualizado!");
+  } catch (e) {
+    if (info) info.textContent = "❌ Erro ao carregar faixas: " + e.message;
+  } finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = "🔄 Atualizar Faixas";
+    }
+  }
+}
+
+
 // =========================================================================
 // 3. OPERADORES ABS, VIRADA DE MÊS, DESLIGAMENTO & RELATÓRIOS 4K
 // =========================================================================
@@ -2490,6 +2575,52 @@ async function consultarCargaC6(modo) {
     return alert("Digite pelo menos parte do número do contrato para pesquisar.");
   }
 
+    if (IS_PUBLIC_MODE) {
+    const basePub = window.SPECTRE_BASE_ATIVA_C6;
+    if (!basePub || !basePub.contratos) {
+      lbl.textContent = "⚠️ Base pública de contratos ainda não foi publicada.";
+      tbody.innerHTML = `<tr><td colspan="5" class="empty-cell">Atualize os gráficos e publique no GitHub para liberar a consulta.</td></tr>`;
+      return;
+    }
+    const termoUp = termo.toUpperCase();
+    const mapa = basePub.contratos;
+    const encontrados = [];
+    if (mapa[termoUp]) {
+      encontrados.push([termoUp, mapa[termoUp]]);
+    } else {
+      for (const [ct, fx] of Object.entries(mapa)) {
+        if (ct.includes(termoUp)) {
+          encontrados.push([ct, fx]);
+          if (encontrados.length >= 100) break;
+        }
+      }
+    }
+    lbl.textContent = `Consulta Pública • Base ativa de ${basePub.data} (${Number(basePub.total || 0).toLocaleString("pt-BR")} contratos)`;
+    if (!encontrados.length) {
+      tbody.innerHTML = `<tr>
+        <td><strong><code>${esc(termoUp)}</code></strong></td>
+        <td><span class="pill pill-bad">NÃO ESTÁ NA BASE ATUAL</span></td>
+        <td>--</td>
+        <td>Carga ref.: ${esc(basePub.data)}</td>
+        <td><button class="btn btn-sm" onclick="copiar('${esc(termoUp)}').then(() => mostrarToast('📋 Contrato copiado!'))">📋 Copiar</button></td>
+      </tr>`;
+      return;
+    }
+    tbody.innerHTML = encontrados
+      .map(
+        ([ct, fx]) => `<tr>
+          <td><strong><code>${esc(ct)}</code></strong></td>
+          <td><span class="pill pill-ok">ATIVO NA BASE</span></td>
+          <td>Faixa: <strong>${esc(fx)}</strong></td>
+          <td>Na carga de <strong>${esc(basePub.data)}</strong></td>
+          <td><button class="btn btn-sm" onclick="copiar('${esc(ct)}').then(() => mostrarToast('📋 Contrato copiado!'))">📋 Copiar</button></td>
+        </tr>`
+      )
+      .join("");
+    return;
+  }
+
+
   lbl.textContent = "⏳ Consultando tabela CARGA_C6 no MySQL...";
   tbody.innerHTML =
     `<tr><td colspan="5" class="empty-cell">Consultando banco de dados...</td></tr>`;
@@ -2602,7 +2733,9 @@ const IS_PUBLIC_MODE =
     body.modo-publico button[onclick*="importarAbsExcel"],
     body.modo-publico button[onclick*="salvarEmailID"],
     body.modo-publico button[onclick*="excluirEmail"],
-    body.modo-publico button[onclick*="consultarCargaC6"],
+    body.modo-publico button[onclick*="consultarCargaC6('base')"],
+    body.modo-publico button[onclick*="consultarCargaC6('saidas_dia')"],
+    body.modo-publico button[onclick*="consultarCargaC6('saidas_mes')"],
     body.modo-publico button[onclick*="baixarCargaCSV"],
     body.modo-publico button[onclick*="carregarMotivosSaida"],
     body.modo-publico button[onclick*="baixarMotivosSaidaCSV"],
@@ -2622,7 +2755,6 @@ const IS_PUBLIC_MODE =
     "inp-op-login",
     "inp-abs-file",
     "em-id",
-    "inp-busca-contrato-carga",
   ].forEach((id) => {
     const el = document.getElementById(id);
     const panel = el ? el.closest(".panel") : null;
