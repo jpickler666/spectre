@@ -1,15 +1,16 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "18/12/2026 12:10",
+  "atualizado_em": "18/12/2026 12:51",
   "campanhas": {
     "total_no_ar": 6,
     "com_desconto": 22533,
     "fora_do_desconto": 6356,
-    "faixa_curta": 15494,
-    "faixa_longa": 13395,
+    "faixa_curta": 9576,
+    "faixa_longa": 7350,
     "ativas": [
       {
         "nome": "PISTA DO RECOMECO",
         "tipo": "RENEG",
+        "observacao": "",
         "contratos": 478,
         "fora_desconto": 0,
         "faixa_curta": 374,
@@ -19,6 +20,7 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "SPRINT DA RECUPERACAO",
         "tipo": "QUITACAO/ATUALIZACAO",
+        "observacao": "",
         "contratos": 0,
         "fora_desconto": 275,
         "faixa_curta": 193,
@@ -28,6 +30,7 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "CARGA COMPLEMENTAR GARANTIA PERDIDA",
         "tipo": "GARANTIA_PERDIDA",
+        "observacao": "",
         "contratos": 190,
         "fora_desconto": 0,
         "faixa_curta": 7,
@@ -37,6 +40,7 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "DESCONTO TURBINADO",
         "tipo": "QUITACAO/ATUALIZACAO",
+        "observacao": "",
         "contratos": 4066,
         "fora_desconto": 147,
         "faixa_curta": 2606,
@@ -46,6 +50,7 @@ window.SPECTRE_BI_DATA = {
       {
         "nome": "NATAL SEM APUROS",
         "tipo": "QUITACAO/ATUALIZACAO",
+        "observacao": "",
         "contratos": 8983,
         "fora_desconto": 5864,
         "faixa_curta": 8714,
@@ -53,8 +58,9 @@ window.SPECTRE_BI_DATA = {
         "status": "NO AR"
       },
       {
-        "nome": "JANEIRO SEM APERTO",
+        "nome": "JANEIRO SEM APERTO (CARÊNCIA 60 DIAS)",
         "tipo": "RENEG",
+        "observacao": "CARÊNCIA 60 DIAS",
         "contratos": 8816,
         "fora_desconto": 70,
         "faixa_curta": 3600,
