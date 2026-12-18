@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "18/12/2026 15:13",
+  "atualizado_em": "18/12/2026 16:55",
   "campanhas": {
     "total_no_ar": 6,
     "com_desconto": 22533,
@@ -164,9 +164,9 @@ window.SPECTRE_BI_DATA = {
     ]
   },
   "operadores_c6": {
-    "data_ref": "17/12/2026",
-    "presentes": 64,
-    "faltaram": 4,
+    "data_ref": "18/12/2026",
+    "presentes": 65,
+    "faltaram": 3,
     "historico": [
       {
         "data": "01/12",
@@ -258,14 +258,32 @@ window.SPECTRE_BI_DATA = {
         "presentes": 64,
         "faltaram": 4,
         "atestados": 0
+      },
+      {
+        "data": "18/12",
+        "data_full": "18/12/2026",
+        "presentes": 65,
+        "faltaram": 3,
+        "atestados": 0
       }
     ],
     "lista": [
+      {
+        "login": "gis-ap",
+        "nome": "GISLAINE APARECIDA CARDOSO DE LIMA",
+        "setor": "MIDIAS",
+        "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
+        "horas": "--",
+        "status": "FALTOU",
+        "cadastrado": true
+      },
       {
         "login": "ana-prun",
         "nome": "ANA CAROLINA PEREIRA PRUNER",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "--",
         "status": "FALTOU",
         "cadastrado": true
@@ -275,24 +293,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ERICK NEMETH GOUVEIA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
-        "horas": "--",
-        "status": "FALTOU",
-        "cadastrado": true
-      },
-      {
-        "login": "prestesg",
-        "nome": "GABRIELLY JAMIELNIAK PRESTES",
-        "setor": "RENEG",
-        "supervisor": "EVELISE",
-        "horas": "--",
-        "status": "FALTOU",
-        "cadastrado": true
-      },
-      {
-        "login": "an-felix",
-        "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
-        "setor": "RETOMADOS ATIVO",
-        "supervisor": "ROBERTO",
+        "faixa": "Faixa Curta",
         "horas": "--",
         "status": "FALTOU",
         "cadastrado": true
@@ -302,6 +303,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARA MAX AUGUSTO",
         "setor": "BACKOFFICE",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -311,6 +313,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "EMILLY MARCELLY GARCIA PEREIRA",
         "setor": "BACKOFFICE LONGA",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -320,6 +323,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "GABRIEL HENRIQUE MARQUES",
         "setor": "BACKOFFICE LONGA",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -329,6 +333,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "GEOVANA DA SILVA BROJOSKI",
         "setor": "BACKOFFICE LONGA",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -338,6 +343,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ANTHONY MINIKOSKI WZOREK",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -347,6 +353,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ANTONIO CARLOS GERLACH TEIXEIRA",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -356,6 +363,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ELAINE CAROLINE ALVES DE PROENCA",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -365,6 +373,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JOAO VITOR PRESTES DE AZEVEDO",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -374,6 +383,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "PABLO HENRIQUE NOGUEIRA GODOY",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -383,6 +393,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "STEFANI DOS SANTOS VIEGAS ALEXANDRE",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -392,6 +403,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "EMILE VITORIA FAVELA MARTIN",
         "setor": "MAIORES SALDOS",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -401,6 +413,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "GABRIELY DE LIMA KOLICHESKI",
         "setor": "MAIORES SALDOS",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -410,6 +423,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JOAO PEDRO ENES GOMES",
         "setor": "MAIORES SALDOS",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -419,6 +433,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA CONDOLO OLENIK TEIXEIRA",
         "setor": "MAIORES SALDOS",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -428,15 +443,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "NICOLLY PRESTES TAVARES",
         "setor": "MAIORES SALDOS",
         "supervisor": "SUELLEM",
-        "horas": "No relatório",
-        "status": "PRESENTE",
-        "cadastrado": true
-      },
-      {
-        "login": "gis-ap",
-        "nome": "GISLAINE APARECIDA CARDOSO DE LIMA",
-        "setor": "MIDIAS",
-        "supervisor": "DAPHINE/MARIA",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -446,6 +453,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KAUA THALYSSON DA ROCHA SANTOS",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -455,6 +463,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LINDA LINS DE OLIVEIRA",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -464,6 +473,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARCELLY RODRIGUES CARDOZO",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -473,6 +483,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA DE ANDRADE GONCALVES",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -482,6 +493,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA MACHADO",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -491,6 +503,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA SOELI GOVATISKI",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -500,6 +513,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "NICOLLY KATHRYN DELLA COLLETA",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -509,6 +523,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "SAMUEL DOS SANTOS DE AVELAR",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -518,6 +533,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "TAINA VITORIA DOS SANTOS PADILHA",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -527,6 +543,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "VITORIA REGIANE DIAS DE ABREU",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -536,6 +553,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "YASMIN KAMILLI MESSIAS RODRIGUES",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -545,6 +563,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -554,6 +573,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "CAMILY VITORIA MENDES ANICETO",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -563,6 +583,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "CAROLINA VIDAL OLCEZESKI",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -572,6 +593,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JULIANA DE LIMA ASSUNCAO",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -581,6 +603,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LIA BIANCA DOS SANTOS DA SILVA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -590,6 +613,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -599,6 +623,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -608,6 +633,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -617,6 +643,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "GEICIANE PEREIRA MARQUES",
         "setor": "OLOS TARDE",
         "supervisor": "VICTOR",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -626,6 +653,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
         "setor": "OLOS TARDE",
         "supervisor": "VICTOR",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -635,6 +663,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MATHEUS ONESKO BEPPLER",
         "setor": "OLOS TARDE",
         "supervisor": "VICTOR",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -644,6 +673,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "HEVELLYN HAUPTMAN GOMES",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -653,6 +683,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JOAO GUILHERME RAMOS DE SOUZA",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -662,6 +693,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MATHEUS PIRES DE OLIVEIRA",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -671,6 +703,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "NICOLLY APARECIDA GONCALVES",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -680,6 +713,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "SANDRO JOAO DE LARIA MARCON",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -689,6 +723,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "SAULO RICARDO CORREA SALLES",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -698,6 +733,17 @@ window.SPECTRE_BI_DATA = {
         "nome": "DANIEL ALMEIDA MARTINS GALVANI",
         "setor": "RENEG",
         "supervisor": "EVELISE",
+        "faixa": "Geral",
+        "horas": "No relatório",
+        "status": "PRESENTE",
+        "cadastrado": true
+      },
+      {
+        "login": "prestesg",
+        "nome": "GABRIELLY JAMIELNIAK PRESTES",
+        "setor": "RENEG",
+        "supervisor": "EVELISE",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -707,6 +753,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LEONARDO COELHO BRUNATTI",
         "setor": "RENEG",
         "supervisor": "EVELISE",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -716,6 +763,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
         "setor": "RENEG",
         "supervisor": "EVELISE",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -725,6 +773,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "BEATRIZ MARTINS FERREIRA",
         "setor": "RETOMADOS ADM",
         "supervisor": "EVELIN",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -734,6 +783,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JAMILY CORREA DA SILVA",
         "setor": "RETOMADOS ADM",
         "supervisor": "EVELIN",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -743,6 +793,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JENNIFER JURISCHKA",
         "setor": "RETOMADOS ADM",
         "supervisor": "EVELIN",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -752,6 +803,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
         "setor": "RETOMADOS ADM",
         "supervisor": "EVELIN",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -761,6 +813,17 @@ window.SPECTRE_BI_DATA = {
         "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
+        "horas": "No relatório",
+        "status": "PRESENTE",
+        "cadastrado": true
+      },
+      {
+        "login": "an-felix",
+        "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
+        "setor": "RETOMADOS ATIVO",
+        "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -770,6 +833,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "BRUNO FELIPE SANTOS SOARES",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -779,6 +843,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -788,6 +853,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "FATIMA MARCELINO DA SILVA",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -797,6 +863,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JANES GIOVANNA DOS SANTOS MOTER",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -806,6 +873,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JOAO PEDRO ZANON RIBAS",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -815,6 +883,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -824,6 +893,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -833,6 +903,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -842,6 +913,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "THALYTA FIDELIS GONCALVES",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -851,6 +923,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "YORRANA CALAUDINO DE OLIVEIRA",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -860,6 +933,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIANA STAKOWIAN LORENZI",
         "setor": "RETOMADOS POS",
         "supervisor": "KELLEN GRACIELLE",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -869,6 +943,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ROSELI DE JESUS CASTORINO",
         "setor": "RETOMADOS POS",
         "supervisor": "KELLEN GRACIELLE",
+        "faixa": "Geral",
         "horas": "No relatório",
         "status": "PRESENTE",
         "cadastrado": true
@@ -2540,6 +2615,11 @@ window.SPECTRE_BI_DATA = {
         "erick-ng",
         "prestesg",
         "an-felix"
+      ],
+      "18/12/2026": [
+        "gis-ap",
+        "ana-prun",
+        "erick-ng"
       ]
     },
     "ranking_faltas": [
@@ -2548,6 +2628,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "PEDRO HENRIQUE FURIS DA COSTA",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "ativo": false,
         "faltas": 11,
         "datas": [
@@ -2569,6 +2650,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ISABELA PORTO",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": false,
         "faltas": 10,
         "datas": [
@@ -2589,6 +2671,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "YASMIN NICOLE COELHO DE MELO",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": false,
         "faltas": 10,
         "datas": [
@@ -2609,6 +2692,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "GABRIELLY JAMIELNIAK PRESTES",
         "setor": "RENEG",
         "supervisor": "EVELISE",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 8,
         "datas": [
@@ -2627,6 +2711,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KEILA CRISTINA NUNES BATISTA",
         "setor": "BACKOFFICE",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "ativo": false,
         "faltas": 8,
         "datas": [
@@ -2645,15 +2730,32 @@ window.SPECTRE_BI_DATA = {
         "nome": "ANA CAROLINA PEREIRA PRUNER",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": true,
-        "faltas": 6,
+        "faltas": 7,
         "datas": [
           "09/12/2026",
           "10/12/2026",
           "11/12/2026",
           "15/12/2026",
           "16/12/2026",
-          "17/12/2026"
+          "17/12/2026",
+          "18/12/2026"
+        ]
+      },
+      {
+        "login": "erick-ng",
+        "nome": "ERICK NEMETH GOUVEIA",
+        "setor": "OLOS MANHA",
+        "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
+        "ativo": true,
+        "faltas": 4,
+        "datas": [
+          "15/12/2026",
+          "16/12/2026",
+          "17/12/2026",
+          "18/12/2026"
         ]
       },
       {
@@ -2661,6 +2763,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ELAINE CAROLINE ALVES DE PROENCA",
         "setor": "ENTREGAS/SALES",
         "supervisor": "ELLEN",
+        "faixa": "Faixa Longa",
         "ativo": true,
         "faltas": 3,
         "datas": [
@@ -2670,23 +2773,11 @@ window.SPECTRE_BI_DATA = {
         ]
       },
       {
-        "login": "erick-ng",
-        "nome": "ERICK NEMETH GOUVEIA",
-        "setor": "OLOS MANHA",
-        "supervisor": "GEORGELYS",
-        "ativo": true,
-        "faltas": 3,
-        "datas": [
-          "15/12/2026",
-          "16/12/2026",
-          "17/12/2026"
-        ]
-      },
-      {
         "login": "ketlyn-v",
         "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 2,
         "datas": [
@@ -2699,6 +2790,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KLEYCYANE KAROLYNE JESUS RODRIGUES DOS SANTOS",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": false,
         "faltas": 2,
         "datas": [
@@ -2711,6 +2803,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LIA BIANCA DOS SANTOS DA SILVA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 2,
         "datas": [
@@ -2723,6 +2816,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "LUCAS DE OLIVEIRA NEGRAO",
         "setor": "OLOS TARDE",
         "supervisor": "VICTOR",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 2,
         "datas": [
@@ -2735,6 +2829,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA CONDOLO OLENIK TEIXEIRA",
         "setor": "MAIORES SALDOS",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 2,
         "datas": [
@@ -2747,6 +2842,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2758,6 +2854,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "BEATRIZ MARTINS FERREIRA",
         "setor": "RETOMADOS ADM",
         "supervisor": "EVELIN",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2769,6 +2866,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2780,6 +2878,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "CAMILY VITORIA MENDES ANICETO",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2791,6 +2890,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "CAROLINA VIDAL OLCEZESKI",
         "setor": "OLOS MANHA",
         "supervisor": "GEORGELYS",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2798,10 +2898,23 @@ window.SPECTRE_BI_DATA = {
         ]
       },
       {
+        "login": "gis-ap",
+        "nome": "GISLAINE APARECIDA CARDOSO DE LIMA",
+        "setor": "MIDIAS",
+        "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
+        "ativo": true,
+        "faltas": 1,
+        "datas": [
+          "18/12/2026"
+        ]
+      },
+      {
         "login": "hevellyn-h",
         "nome": "HEVELLYN HAUPTMAN GOMES",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2813,6 +2926,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "JOAO GUILHERME RAMOS DE SOUZA",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2824,6 +2938,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
         "setor": "RETOMADOS ADM",
         "supervisor": "EVELIN",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2835,6 +2950,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "KAUA THALYSSON DA ROCHA SANTOS",
         "setor": "MIDIAS",
         "supervisor": "DAPHINE/MARIA",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2846,6 +2962,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
         "setor": "RETOMADOS ATIVO",
         "supervisor": "ROBERTO",
+        "faixa": "Geral",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -2857,6 +2974,7 @@ window.SPECTRE_BI_DATA = {
         "nome": "SAULO RICARDO CORREA SALLES",
         "setor": "RECEPITIVO",
         "supervisor": "SUELLEM",
+        "faixa": "Faixa Curta",
         "ativo": true,
         "faltas": 1,
         "datas": [
@@ -11287,6 +11405,688 @@ window.SPECTRE_BI_DATA = {
           "nome": "ROSELI DE JESUS CASTORINO",
           "setor": "RETOMADOS POS",
           "supervisor": "KELLEN GRACIELLE",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        }
+      ],
+      "18/12/2026": [
+        {
+          "login": "gis-ap",
+          "nome": "GISLAINE APARECIDA CARDOSO DE LIMA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
+          "login": "ana-prun",
+          "nome": "ANA CAROLINA PEREIRA PRUNER",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
+          "login": "erick-ng",
+          "nome": "ERICK NEMETH GOUVEIA",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "--",
+          "status": "FALTOU",
+          "cadastrado": true
+        },
+        {
+          "login": "mara-max",
+          "nome": "MARA MAX AUGUSTO",
+          "setor": "BACKOFFICE",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "emill-m",
+          "nome": "EMILLY MARCELLY GARCIA PEREIRA",
+          "setor": "BACKOFFICE LONGA",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "g-rique",
+          "nome": "GABRIEL HENRIQUE MARQUES",
+          "setor": "BACKOFFICE LONGA",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "geovana-b",
+          "nome": "GEOVANA DA SILVA BROJOSKI",
+          "setor": "BACKOFFICE LONGA",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "wzorek",
+          "nome": "ANTHONY MINIKOSKI WZOREK",
+          "setor": "ENTREGAS/SALES",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "gerlach-",
+          "nome": "ANTONIO CARLOS GERLACH TEIXEIRA",
+          "setor": "ENTREGAS/SALES",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "elainecp",
+          "nome": "ELAINE CAROLINE ALVES DE PROENCA",
+          "setor": "ENTREGAS/SALES",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "joao-a",
+          "nome": "JOAO VITOR PRESTES DE AZEVEDO",
+          "setor": "ENTREGAS/SALES",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ph-godoy",
+          "nome": "PABLO HENRIQUE NOGUEIRA GODOY",
+          "setor": "ENTREGAS/SALES",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "s-viegas",
+          "nome": "STEFANI DOS SANTOS VIEGAS ALEXANDRE",
+          "setor": "ENTREGAS/SALES",
+          "supervisor": "ELLEN",
+          "faixa": "Faixa Longa",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "emilemarti",
+          "nome": "EMILE VITORIA FAVELA MARTIN",
+          "setor": "MAIORES SALDOS",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "gabriely-k",
+          "nome": "GABRIELY DE LIMA KOLICHESKI",
+          "setor": "MAIORES SALDOS",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "jp-gomes",
+          "nome": "JOAO PEDRO ENES GOMES",
+          "setor": "MAIORES SALDOS",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "olenik-m",
+          "nome": "MARIA EDUARDA CONDOLO OLENIK TEIXEIRA",
+          "setor": "MAIORES SALDOS",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "nicoll-y",
+          "nome": "NICOLLY PRESTES TAVARES",
+          "setor": "MAIORES SALDOS",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "thalysso",
+          "nome": "KAUA THALYSSON DA ROCHA SANTOS",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "linda-o",
+          "nome": "LINDA LINS DE OLIVEIRA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "mcardozo",
+          "nome": "MARCELLY RODRIGUES CARDOZO",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "an-drade",
+          "nome": "MARIA EDUARDA DE ANDRADE GONCALVES",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ma-chado",
+          "nome": "MARIA EDUARDA MACHADO",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "m-soeli",
+          "nome": "MARIA SOELI GOVATISKI",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "n-colleta",
+          "nome": "NICOLLY KATHRYN DELLA COLLETA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ssamuel",
+          "nome": "SAMUEL DOS SANTOS DE AVELAR",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "taina-pd",
+          "nome": "TAINA VITORIA DOS SANTOS PADILHA",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "vitoria-a",
+          "nome": "VITORIA REGIANE DIAS DE ABREU",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "milli-ya",
+          "nome": "YASMIN KAMILLI MESSIAS RODRIGUES",
+          "setor": "MIDIAS",
+          "supervisor": "DAPHINE/MARIA",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "brenda-ale",
+          "nome": "BRENDA ALEJANDRA URBANEJA CORREA",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "camily-ani",
+          "nome": "CAMILY VITORIA MENDES ANICETO",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "carol-vid",
+          "nome": "CAROLINA VIDAL OLCEZESKI",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ju-delima",
+          "nome": "JULIANA DE LIMA ASSUNCAO",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "lia-silva",
+          "nome": "LIA BIANCA DOS SANTOS DA SILVA",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "m-paula",
+          "nome": "MARIA EDUARDA DOS SANTOS DE PAULA",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "miriasilva",
+          "nome": "MIRIA DE SOUZA CAVALHEIRO DA SILVA",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "myllena-p",
+          "nome": "MYLLENA CRISTINA NASCIMENTO PERISSUTTE",
+          "setor": "OLOS MANHA",
+          "supervisor": "GEORGELYS",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "geiciane-m",
+          "nome": "GEICIANE PEREIRA MARQUES",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "l-negrao",
+          "nome": "LUCAS DE OLIVEIRA NEGRAO",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "m-beppler",
+          "nome": "MATHEUS ONESKO BEPPLER",
+          "setor": "OLOS TARDE",
+          "supervisor": "VICTOR",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "hevellyn-h",
+          "nome": "HEVELLYN HAUPTMAN GOMES",
+          "setor": "RECEPITIVO",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "jg-ramos",
+          "nome": "JOAO GUILHERME RAMOS DE SOUZA",
+          "setor": "RECEPITIVO",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "matheus-p",
+          "nome": "MATHEUS PIRES DE OLIVEIRA",
+          "setor": "RECEPITIVO",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "nicolly-ap",
+          "nome": "NICOLLY APARECIDA GONCALVES",
+          "setor": "RECEPITIVO",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "sandro-j",
+          "nome": "SANDRO JOAO DE LARIA MARCON",
+          "setor": "RECEPITIVO",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "saulo_s",
+          "nome": "SAULO RICARDO CORREA SALLES",
+          "setor": "RECEPITIVO",
+          "supervisor": "SUELLEM",
+          "faixa": "Faixa Curta",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "D-GALVANI",
+          "nome": "DANIEL ALMEIDA MARTINS GALVANI",
+          "setor": "RENEG",
+          "supervisor": "EVELISE",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "prestesg",
+          "nome": "GABRIELLY JAMIELNIAK PRESTES",
+          "setor": "RENEG",
+          "supervisor": "EVELISE",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "leo-coelho",
+          "nome": "LEONARDO COELHO BRUNATTI",
+          "setor": "RENEG",
+          "supervisor": "EVELISE",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "VICENTAI",
+          "nome": "LUIZ HENRIQUE VICENTAINER DO AMARAL",
+          "setor": "RENEG",
+          "supervisor": "EVELISE",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "beatriz-m",
+          "nome": "BEATRIZ MARTINS FERREIRA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ja-silva",
+          "nome": "JAMILY CORREA DA SILVA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "jennifer_",
+          "nome": "JENNIFER JURISCHKA",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "karol-r",
+          "nome": "KAROLAYNE RAFAELA EVANGELISTA SOARES",
+          "setor": "RETOMADOS ADM",
+          "supervisor": "EVELIN",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "beatriza",
+          "nome": "ANA BEATRIZ ALMEIDA DE CAMARGO",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "an-felix",
+          "nome": "ANA JULIA CARDOSO FELIX DA SILVA",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "bruno-s",
+          "nome": "BRUNO FELIPE SANTOS SOARES",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "eloiz-e",
+          "nome": "ELOIZE REBECA MAFRA DOS SANTOS",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "fa_silva",
+          "nome": "FATIMA MARCELINO DA SILVA",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "janes-g",
+          "nome": "JANES GIOVANNA DOS SANTOS MOTER",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "j-zanon",
+          "nome": "JOAO PEDRO ZANON RIBAS",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "josilei-s",
+          "nome": "JOSILEI CRISTIANE DOMINGOS DA SILVA",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "ketlyn-v",
+          "nome": "KETLYN VITORIA MARTINS DE ARAUJO",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "czerniak",
+          "nome": "MARIA EDUARDA SOBEGEIRO CZERNIAK",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "t-fdelis",
+          "nome": "THALYTA FIDELIS GONCALVES",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "yo-rrana",
+          "nome": "YORRANA CALAUDINO DE OLIVEIRA",
+          "setor": "RETOMADOS ATIVO",
+          "supervisor": "ROBERTO",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "mari-s",
+          "nome": "MARIANA STAKOWIAN LORENZI",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
+          "faixa": "Geral",
+          "horas": "No relatório",
+          "status": "PRESENTE",
+          "cadastrado": true
+        },
+        {
+          "login": "roselidj",
+          "nome": "ROSELI DE JESUS CASTORINO",
+          "setor": "RETOMADOS POS",
+          "supervisor": "KELLEN GRACIELLE",
+          "faixa": "Geral",
           "horas": "No relatório",
           "status": "PRESENTE",
           "cadastrado": true
