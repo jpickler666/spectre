@@ -1,55 +1,64 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "18/12/2026 08:32",
+  "atualizado_em": "18/12/2026 12:10",
   "campanhas": {
-    "total_no_ar": 5,
-    "com_desconto": 22535,
-    "fora_do_desconto": 6183,
-    "faixa_curta": 15492,
-    "faixa_longa": 13226,
+    "total_no_ar": 6,
+    "com_desconto": 22533,
+    "fora_do_desconto": 6356,
+    "faixa_curta": 15494,
+    "faixa_longa": 13395,
     "ativas": [
       {
         "nome": "PISTA DO RECOMECO",
         "tipo": "RENEG",
-        "contratos": 482,
+        "contratos": 478,
         "fora_desconto": 0,
-        "faixa_curta": 378,
+        "faixa_curta": 374,
         "faixa_longa": 104,
         "status": "NO AR"
       },
       {
         "nome": "SPRINT DA RECUPERACAO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 4,
-        "fora_desconto": 271,
-        "faixa_curta": 190,
-        "faixa_longa": 85,
+        "contratos": 0,
+        "fora_desconto": 275,
+        "faixa_curta": 193,
+        "faixa_longa": 82,
+        "status": "NO AR"
+      },
+      {
+        "nome": "CARGA COMPLEMENTAR GARANTIA PERDIDA",
+        "tipo": "GARANTIA_PERDIDA",
+        "contratos": 190,
+        "fora_desconto": 0,
+        "faixa_curta": 7,
+        "faixa_longa": 183,
         "status": "NO AR"
       },
       {
         "nome": "DESCONTO TURBINADO",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 4072,
-        "fora_desconto": 144,
-        "faixa_curta": 2601,
-        "faixa_longa": 1615,
+        "contratos": 4066,
+        "fora_desconto": 147,
+        "faixa_curta": 2606,
+        "faixa_longa": 1607,
         "status": "NO AR"
       },
       {
         "nome": "NATAL SEM APUROS",
         "tipo": "QUITACAO/ATUALIZACAO",
-        "contratos": 9147,
-        "fora_desconto": 5695,
-        "faixa_curta": 8690,
-        "faixa_longa": 6152,
+        "contratos": 8983,
+        "fora_desconto": 5864,
+        "faixa_curta": 8714,
+        "faixa_longa": 6133,
         "status": "NO AR"
       },
       {
         "nome": "JANEIRO SEM APERTO",
         "tipo": "RENEG",
-        "contratos": 8830,
-        "fora_desconto": 73,
-        "faixa_curta": 3633,
-        "faixa_longa": 5270,
+        "contratos": 8816,
+        "fora_desconto": 70,
+        "faixa_curta": 3600,
+        "faixa_longa": 5286,
         "status": "NO AR"
       }
     ]
