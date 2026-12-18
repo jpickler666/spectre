@@ -1,3 +1,98 @@
+// =========================================================================
+// SPECTRE OS v5.0 — Painel Operacional BI (assets/spectre_bi.js)
+// =========================================================================
+const IS_PUBLIC_MODE =
+  typeof window.IS_PUBLIC_MODE !== "undefined"
+    ? Boolean(window.IS_PUBLIC_MODE)
+    : window.location.protocol === "file:" ||
+      window.location.hostname.includes("github.io");
+
+const SUPERINTENDENTE_OPERACAO = {
+  cargo: "SUPERINTENDENTE",
+  nome: "Isabel Mariana",
+};
+
+// Mapeamento canônico de gerentes (unifica grafias como DRIELY / DRIELLY automaticamente)
+const NOMES_CANONICOS_GERENTE = {
+  DRIELY: "DRIELY",
+  DANIELEN: "DANIELLEN",
+  JOAO_OTO: "JOÃO OTTO",
+  CRISTIAN: "CRISTIAN",
+};
+
+function normalizarChavePessoa(nome) {
+  return String(nome || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toUpperCase()
+    .replace(/[^A-Z0-9/\s]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/([A-Z])\1+/g, "$1");
+}
+
+function normalizarGerenteInfo(rawNome) {
+  const bruto = String(rawNome || "").trim();
+  const chave = normalizarChavePessoa(bruto);
+  if (!chave || chave === "SEM GERENTE") {
+    return { chave: "SEM GERENTE", nome: "Sem Gerente" };
+  }
+  const chaveUnderscore = chave.replace(/\s+/g, "_");
+  const canonico =
+    NOMES_CANONICOS_GERENTE[chaveUnderscore] ||
+    NOMES_CANONICOS_GERENTE[chave] ||
+    bruto.toUpperCase();
+  return { chave, nome: canonico };
+}
+
+function drawRoundedRect(ctx, x, y, w, h, r, fill, stroke = null, lineWidth = 1.5) {
+  const rad = Math.min(r, w / 2, h / 2);
+  ctx.beginPath();
+  ctx.moveTo(x + rad, y);
+  ctx.arcTo(x + w, y, x + w, y + h, rad);
+  ctx.arcTo(x + w, y + h, x, y + h, rad);
+  ctx.arcTo(x, y + h, x, y, rad);
+  ctx.arcTo(x, y, x + w, y, rad);
+  ctx.closePath();
+  if (fill) {
+    ctx.fillStyle = fill;
+    ctx.fill();
+  }
+  if (stroke) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = lineWidth;
+    ctx.stroke();
+  }
+}
+
+function wrapCanvasText(ctx, text, maxWidth, maxLines = 2) {
+  const words = String(text || "").split(/\s+/).filter(Boolean);
+  if (!words.length) return [""];
+  const lines = [];
+  let current = words[0];
+
+  for (let i = 1; i < words.length; i++) {
+    const test = `${current} ${words[i]}`;
+    if (ctx.measureText(test).width <= maxWidth) {
+      current = test;
+    } else {
+      lines.push(current);
+      current = words[i];
+      if (lines.length === maxLines - 1) {
+        const rest = words.slice(i).join(" ");
+        let trimmed = rest;
+        while (trimmed.length > 1 && ctx.measureText(trimmed + "…").width > maxWidth) {
+          trimmed = trimmed.slice(0, -1);
+        }
+        lines.push(trimmed === rest ? rest : trimmed + "…");
+        return lines;
+      }
+    }
+  }
+  lines.push(current);
+  return lines.slice(0, maxLines);
+}
+
 const API =
   window.location.port === "5500" || !window.location.protocol.startsWith("http")
     ? "http://127.0.0.1:8765"
@@ -37,7 +132,6 @@ const DADOS_DEMO = {
     log_movimentacoes: [],
     ranking_faltas: [],
   },
-  emails_ids: [],
 };
 
 const DATA = window.SPECTRE_BI_DATA || DADOS_DEMO;
@@ -141,10 +235,6 @@ const TITULOS = {
     "Presença de Operadores (ABS) & Setores — C6 Bank",
     "Importação em lote (data automática pelo D4), virada de mês, desligamentos e relatórios 4K",
   ],
-  "tab-emails": [
-    "IDs de E-mail — Safra & C6 Bank",
-    "Cadastro manual de IDs, textos e artes salvo no Spectre",
-  ],
 };
 
 document.getElementById("lbl-atualizado").textContent =
@@ -152,6 +242,7 @@ document.getElementById("lbl-atualizado").textContent =
 document.getElementById("badge-upd").textContent = DATA.atualizado_em || "--";
 
 function ativarAba(id) {
+  if (!TITULOS[id]) id = "tab-campanhas";
   document
     .querySelectorAll("#nav-menu button")
     .forEach((b) => b.classList.toggle("active", b.dataset.tab === id));
@@ -172,7 +263,7 @@ document.querySelectorAll("#nav-menu button").forEach((btn) =>
   btn.addEventListener("click", () => ativarAba(btn.dataset.tab))
 );
 const ultimaAba = localStorage.getItem("spectre_tab");
-if (ultimaAba && TITULOS[ultimaAba]) ativarAba(ultimaAba);
+ativarAba(ultimaAba && TITULOS[ultimaAba] ? ultimaAba : "tab-campanhas");
 
 const optBar = {
   responsive: true,
@@ -729,7 +820,7 @@ document.getElementById("tbody-setores").innerHTML =
       (s) => `<tr>
         <td><strong>${esc(s.nome)}</strong></td>
         <td>${esc(s.supervisor)}</td>
-        <td><span class="pill pill-c6">${esc(s.gerente || "Sem Gerente")}</span></td>
+        <td><span class="pill pill-c6">${esc(normalizarGerenteInfo(s.gerente).nome)}</span></td>
         <td style="white-space:nowrap;">
           <button class="btn btn-sm" onclick="editarSetor('${esc(s.nome)}','${esc(s.supervisor)}','${esc(s.gerente || "")}')" title="Editar setor/supervisor/gerente">✏️</button>
           <button class="btn btn-danger" onclick="excluirSetor('${esc(s.nome)}')" title="Excluir setor">✕</button>
@@ -1128,27 +1219,6 @@ function renderOperadoresDia() {
     `<tr><td colspan="4" class="empty-cell">Nenhum operador encontrado.</td></tr>`;
 }
 
-async function sincronizarEmailsSheets() {
-  const btn = document.getElementById("btn-sync-sheets-emails");
-  const caminho = (document.getElementById("inp-url-sheets-emails")?.value || "").trim();
-  if (btn) { btn.disabled = true; btn.textContent = "⏳ Lendo Drive..."; }
-  try {
-    const r = await postAPI("/api/email/sincronizar-sheets", {
-      caminho: caminho.endsWith(".json") ? caminho : "",
-    });
-    alert(`✅ Sincronizado com AÇÕES MASSIVAS!\n\n• Novos: ${r.novos}\n• Atualizados: ${r.atualizados}\n• Ignorados (vermelho/inativo): ${r.ignorados}\n• Total no BI: ${r.total}`);
-    location.reload();
-  } catch (e) {
-    alert("Erro ao sincronizar: " + e.message);
-  } finally {
-    if (btn) { btn.disabled = false; btn.textContent = "🔄 Sincronizar AÇÕES MASSIVAS"; }
-  }
-}
-
-const savedSheetsUrl = localStorage.getItem("spectre_sheets_emails_url");
-if (savedSheetsUrl && document.getElementById("inp-url-sheets-emails")) {
-  document.getElementById("inp-url-sheets-emails").value = savedSheetsUrl;
-}
 
 function atualizarPorMes() {
   const mesSel = document.getElementById("filtro-mes-abs")?.value || "TODOS";
@@ -1862,8 +1932,456 @@ function obterBaseCapacityAtivos() {
   }).sort((a, b) => a.setor.localeCompare(b.setor) || a.nome.localeCompare(b.nome));
 }
 
+function montarHierarquiaCapacity(baseAtivos) {
+  const mapaGerentePorSetor = {};
+  (op.setores || []).forEach((s) => {
+    mapaGerentePorSetor[s.nome] = normalizarGerenteInfo(s.gerente);
+  });
+
+  const porGerente = {};
+  baseAtivos.forEach((o) => {
+    const gerInfo =
+      mapaGerentePorSetor[o.setor] || normalizarGerenteInfo("Sem Gerente");
+    const supRaw =
+      o.supervisor && o.supervisor !== "--"
+        ? o.supervisor.trim()
+        : "Sem Supervisor";
+    const chaveSup = normalizarChavePessoa(supRaw) || "SEM SUPERVISOR";
+
+    if (!porGerente[gerInfo.chave]) {
+      porGerente[gerInfo.chave] = {
+        nome: gerInfo.nome,
+        total: 0,
+        sups: {},
+      };
+    }
+
+    const gerObj = porGerente[gerInfo.chave];
+    gerObj.total += 1;
+
+    if (!gerObj.sups[chaveSup]) {
+      gerObj.sups[chaveSup] = {
+        supervisor: supRaw.toUpperCase(),
+        setores: {},
+        qtd: 0,
+        ehAdm: false,
+      };
+    }
+
+    const supObj = gerObj.sups[chaveSup];
+    supObj.qtd += 1;
+    const setorNome = o.setor || "Sem Setor";
+    supObj.setores[setorNome] = (supObj.setores[setorNome] || 0) + 1;
+    if (/ADM|ADMIN/i.test(setorNome)) supObj.ehAdm = true;
+  });
+
+  return Object.values(porGerente)
+    .map((ger) => ({
+      nome: ger.nome,
+      total: ger.total,
+      supervisores: Object.values(ger.sups)
+        .map((s) => ({
+          supervisor: s.supervisor,
+          qtd: s.qtd,
+          ehAdm: s.ehAdm,
+          setoresLista: Object.entries(s.setores)
+            .sort((a, b) => b[1] - a[1])
+            .map(([st, q]) => ({ nome: st, qtd: q })),
+          setoresTexto: Object.keys(s.setores).join(" / "),
+        }))
+        .sort((a, b) => b.qtd - a.qtd || a.supervisor.localeCompare(b.supervisor)),
+    }))
+    .sort((a, b) => b.total - a.total || a.nome.localeCompare(b.nome));
+}
+
+function renderHierarquiaCapacity(baseAtivos) {
+  const box = document.getElementById("grid-hierarquia-capacity");
+  const info = document.getElementById("lbl-hierarquia-info");
+  if (!box) return;
+
+  const gerentes = montarHierarquiaCapacity(baseAtivos);
+  const totalSups = gerentes.reduce((acc, g) => acc + g.supervisores.length, 0);
+  const totalAdm = baseAtivos.filter((o) => /ADM|ADMIN/i.test(o.setor)).length;
+
+  if (info) {
+    info.textContent = `${SUPERINTENDENTE_OPERACAO.cargo}: ${SUPERINTENDENTE_OPERACAO.nome} • ${baseAtivos.length} ativo(s) • ${gerentes.length} gerente(s) • ${totalSups} supervisor(es) • ADM: ${totalAdm}`;
+  }
+
+  if (!gerentes.length) {
+    box.innerHTML = `<div class="empty-cell">Nenhum operador ativo cadastrado.</div>`;
+    return;
+  }
+
+  const cardSuper = `
+    <div style="grid-column:1 / -1;background:linear-gradient(135deg,#131924 0%,#10202C 100%);border:1px solid #263B4D;border-top:3px solid #FFB020;border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <div>
+        <div style="font-size:10.5px;letter-spacing:1.4px;color:#FFB020;font-weight:800;text-transform:uppercase;">👑 ${esc(SUPERINTENDENTE_OPERACAO.cargo)}</div>
+        <div style="font-size:20px;font-weight:800;color:#EDF4F8;margin-top:2px;">${esc(SUPERINTENDENTE_OPERACAO.nome)}</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <span class="pill pill-ok" style="font-size:13px;padding:5px 12px;">${baseAtivos.length} Colaboradores Ativos</span>
+        <span class="pill pill-safra" style="font-size:12px;padding:5px 11px;">${gerentes.length} Gerentes</span>
+        <span class="pill pill-c6" style="font-size:12px;padding:5px 11px;">${totalSups} Supervisores</span>
+      </div>
+    </div>
+  `;
+
+  const cardsGerentes = gerentes
+    .map((ger) => {
+      const linhas = ger.supervisores
+        .map((s) => {
+          const detalheSetores =
+            s.setoresLista.length > 1
+              ? s.setoresLista.map((st) => `${st.nome} (${st.qtd})`).join(" • ")
+              : s.setoresTexto;
+          return `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 11px;border-radius:10px;background:#0D131D;border:1px solid #1C2736;margin-top:7px;">
+            <div style="min-width:0;">
+              <strong style="color:#EDF4F8;font-size:13px;">${esc(s.supervisor)}</strong>
+              <div class="sub-cell" style="margin-top:2px;line-height:1.35;">${esc(detalheSetores)} ${
+                s.ehAdm
+                  ? '<span class="pill pill-c6" style="margin-left:4px;">ADM</span>'
+                  : ""
+              }</div>
+            </div>
+            <span class="pill pill-ok" style="font-size:13px;flex-shrink:0;">${s.qtd} OP${
+              s.qtd === 1 ? "" : "s"
+            }</span>
+          </div>`;
+        })
+        .join("");
+
+      return `<div style="background:#131924;border:1px solid #1E2A3A;border-top:3px solid #00E676;border-radius:14px;padding:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid #1E2A3A;">
+          <div>
+            <div style="font-size:10.5px;color:#7893A8;font-weight:700;letter-spacing:1px;text-transform:uppercase;">Gerente</div>
+            <div style="font-size:17px;font-weight:800;color:#EDF4F8;">${esc(ger.nome)}</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:23px;font-weight:800;color:#00E676;line-height:1;">${ger.total}</div>
+            <div style="font-size:11px;color:#7893A8;margin-top:2px;">OPs no total</div>
+          </div>
+        </div>
+        ${linhas}
+      </div>`;
+    })
+    .join("");
+
+  box.innerHTML = cardSuper + cardsGerentes;
+}
+
+function gerarHierarquiaCapacityPNG(copiarClipboard = false) {
+  try {
+    const base = obterBaseCapacityAtivos();
+    if (!base.length) return alert("Nenhum funcionário ativo cadastrado.");
+
+    const gerentes = montarHierarquiaCapacity(base);
+    const totalSups = gerentes.reduce((acc, g) => acc + g.supervisores.length, 0);
+    const totalAdm = base.filter((o) => /ADM|ADMIN/i.test(o.setor)).length;
+    const hoje = new Date().toLocaleDateString("pt-BR");
+
+    const PAD = 44;
+    const GAP_COL = 26;
+    const NUM_GER = gerentes.length;
+    const COL_W = NUM_GER <= 3 ? 470 : NUM_GER === 4 ? 390 : 340;
+    const W = Math.max(
+      1320,
+      PAD * 2 + NUM_GER * COL_W + Math.max(0, NUM_GER - 1) * GAP_COL
+    );
+
+    const HEADER_H = 114;
+    const SUPER_W = 420;
+    const SUPER_H = 104;
+    const SUPER_Y = HEADER_H + 18;
+
+    const BUS_Y = SUPER_Y + SUPER_H + 34;
+    const GER_Y = BUS_Y + 26;
+    const GER_H = 84;
+
+    const BOX_SUP_Y = GER_Y + GER_H + 28;
+    const SUP_CARD_H = 66;
+    const SUP_CARD_GAP = 10;
+    const BOX_PAD = 14;
+
+    const alturasBoxSup = gerentes.map(
+      (g) =>
+        BOX_PAD * 2 +
+        24 +
+        Math.max(1, g.supervisores.length) * SUP_CARD_H +
+        Math.max(0, g.supervisores.length - 1) * SUP_CARD_GAP
+    );
+    const maxBoxSupH = Math.max(...alturasBoxSup, 140);
+    const H = BOX_SUP_Y + maxBoxSupH + 58;
+
+    const SCALE = Math.max(2, Math.min(3840 / W, 16000 / H, 2.8));
+    const cv = document.createElement("canvas");
+    cv.width = Math.round(W * SCALE);
+    cv.height = Math.round(H * SCALE);
+    const ctx = cv.getContext("2d");
+    ctx.scale(SCALE, SCALE);
+    ctx.textBaseline = "alphabetic";
+
+    // 1. Fundo Dark Premium Spectre OS + Barra Neon Gradiente no Topo
+    const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+    bgGrad.addColorStop(0, "#090E14");
+    bgGrad.addColorStop(1, "#0B0D10");
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, W, H);
+
+    const topGrad = ctx.createLinearGradient(0, 0, W, 0);
+    topGrad.addColorStop(0, "#00E676");
+    topGrad.addColorStop(0.5, "#00D4FF");
+    topGrad.addColorStop(1, "#A855F7");
+    ctx.fillStyle = topGrad;
+    ctx.fillRect(0, 0, W, 7);
+
+    // 2. Cabeçalho Executivo + Pílulas de KPI
+    ctx.fillStyle = "#00E676";
+    ctx.font = "bold 13px Segoe UI";
+    ctx.fillText("SPECTRE OS • ORGANOGRAMA OPERACIONAL C6 BANK", PAD, 42);
+
+    ctx.fillStyle = "#F3F5F8";
+    ctx.font = "bold 28px Segoe UI";
+    ctx.fillText("Organograma Operação C6 BANK — JCS Junior Advogados", PAD, 76);
+
+    ctx.fillStyle = "#8A94A6";
+    ctx.font = "600 13px Segoe UI";
+    ctx.fillText(`Base Ativa em ${hoje}  •  Sem desligados`, PAD, 100);
+
+    const kpisTopo = [
+      { lbl: "ATIVOS", val: String(base.length), cor: "#00E676" },
+      { lbl: "GERENTES", val: String(NUM_GER), cor: "#00D4FF" },
+      { lbl: "SUPERVISORES", val: String(totalSups), cor: "#FFB020" },
+      { lbl: "ADM", val: String(totalAdm), cor: "#A855F7" },
+    ];
+    const kW = 104,
+      kGap = 10;
+    const startKX = W - PAD - (kpisTopo.length * kW + (kpisTopo.length - 1) * kGap);
+    kpisTopo.forEach((k, idx) => {
+      const kx = startKX + idx * (kW + kGap);
+      drawRoundedRect(ctx, kx, 28, kW, 64, 10, "#131822", "#233042", 1.2);
+      ctx.fillStyle = k.cor;
+      ctx.fillRect(kx + 12, 28, kW - 24, 3);
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#8A94A6";
+      ctx.font = "bold 10px Segoe UI";
+      ctx.fillText(k.lbl, kx + kW / 2, 49);
+      ctx.fillStyle = "#F3F5F8";
+      ctx.font = "bold 24px Segoe UI";
+      ctx.fillText(k.val, kx + kW / 2, 79);
+    });
+    ctx.textAlign = "left";
+
+    ctx.fillStyle = "#1E2A3A";
+    ctx.fillRect(PAD, HEADER_H, W - PAD * 2, 1.5);
+
+    // 3. NÍVEL 1 — SUPERINTENDENTE (ISABEL MARIANA) NO TOPO
+    const superX = (W - SUPER_W) / 2;
+    drawRoundedRect(ctx, superX, SUPER_Y, SUPER_W, SUPER_H, 14, "#131A24", "#FFB020", 2);
+    drawRoundedRect(ctx, superX, SUPER_Y, SUPER_W, 28, 12, "#2A210D", "#FFB020", 1);
+
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#FFB020";
+    ctx.font = "bold 12px Segoe UI";
+    ctx.fillText(`👑 ${SUPERINTENDENTE_OPERACAO.cargo}`, superX + SUPER_W / 2, SUPER_Y + 19);
+
+    ctx.fillStyle = "#F3F5F8";
+    ctx.font = "bold 24px Segoe UI";
+    ctx.fillText(SUPERINTENDENTE_OPERACAO.nome, superX + SUPER_W / 2, SUPER_Y + 60);
+
+    const pillSupW = 216;
+    drawRoundedRect(
+      ctx,
+      superX + (SUPER_W - pillSupW) / 2,
+      SUPER_Y + 71,
+      pillSupW,
+      24,
+      12,
+      "#0E2F1E",
+      "#00E676",
+      1
+    );
+    ctx.fillStyle = "#00E676";
+    ctx.font = "bold 12px Segoe UI";
+    ctx.fillText(
+      `${base.length} COLABORADORES ATIVOS`,
+      superX + SUPER_W / 2,
+      SUPER_Y + 87
+    );
+
+    // 4. CONECTORES ORTOGONAIS (SUPERINTENDENTE -> BARRA -> GERENTES)
+    const larguraTotalGer = NUM_GER * COL_W + Math.max(0, NUM_GER - 1) * GAP_COL;
+    const startGerX = (W - larguraTotalGer) / 2;
+    const centrosGer = gerentes.map(
+      (_, idx) => startGerX + idx * (COL_W + GAP_COL) + COL_W / 2
+    );
+
+    ctx.strokeStyle = "#334E68";
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.moveTo(W / 2, SUPER_Y + SUPER_H);
+    ctx.lineTo(W / 2, BUS_Y);
+    if (centrosGer.length > 1) {
+      ctx.moveTo(centrosGer[0], BUS_Y);
+      ctx.lineTo(centrosGer[centrosGer.length - 1], BUS_Y);
+    }
+    centrosGer.forEach((cx) => {
+      ctx.moveTo(cx, BUS_Y);
+      ctx.lineTo(cx, GER_Y);
+    });
+    ctx.stroke();
+
+    const drawNodeDot = (nx, ny, cor) => {
+      ctx.beginPath();
+      ctx.arc(nx, ny, 4.5, 0, Math.PI * 2);
+      ctx.fillStyle = cor;
+      ctx.fill();
+    };
+    drawNodeDot(W / 2, BUS_Y, "#FFB020");
+    centrosGer.forEach((cx) => drawNodeDot(cx, BUS_Y, "#00D4FF"));
+
+    // 5. NÍVEL 2 (GERENTES) + NÍVEL 3 (QUADRADO ÚNICO DE SUPERVISORES POR GERENTE)
+    const coresGerente = ["#00E676", "#00D4FF", "#A855F7", "#FFB020", "#38BDF8"];
+
+    gerentes.forEach((ger, idx) => {
+      const gx = startGerX + idx * (COL_W + GAP_COL);
+      const cx = centrosGer[idx];
+      const corGer = coresGerente[idx % coresGerente.length];
+
+      drawRoundedRect(ctx, gx, GER_Y, COL_W, GER_H, 13, "#131A24", corGer, 1.8);
+      ctx.fillStyle = corGer;
+      ctx.fillRect(gx + 16, GER_Y, COL_W - 32, 4);
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#8A94A6";
+      ctx.font = "bold 11px Segoe UI";
+      ctx.fillText("GERENTE", gx + 18, GER_Y + 26);
+
+      ctx.fillStyle = "#F3F5F8";
+      ctx.font = "bold 22px Segoe UI";
+      ctx.fillText(ger.nome, gx + 18, GER_Y + 56);
+
+      const gerPillW = 142;
+      drawRoundedRect(
+        ctx,
+        gx + COL_W - gerPillW - 16,
+        GER_Y + 24,
+        gerPillW,
+        36,
+        18,
+        "#0E2F1E",
+        "#00E676",
+        1.2
+      );
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#00E676";
+      ctx.font = "bold 13.5px Segoe UI";
+      ctx.fillText(
+        `${ger.total} Colaborador${ger.total === 1 ? "" : "es"}`,
+        gx + COL_W - gerPillW / 2 - 16,
+        GER_Y + 47
+      );
+
+      // Conector curto do Gerente para o quadrado único dos seus supervisores
+      ctx.strokeStyle = "#334E68";
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.moveTo(cx, GER_Y + GER_H);
+      ctx.lineTo(cx, BOX_SUP_Y);
+      ctx.stroke();
+      drawNodeDot(cx, BOX_SUP_Y, corGer);
+
+      // Quadrado único agrupando todos os supervisores desse gerente
+      const boxH = alturasBoxSup[idx];
+      drawRoundedRect(ctx, gx, BOX_SUP_Y, COL_W, boxH, 14, "#0E141D", "#243447", 1.6);
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#7893A8";
+      ctx.font = "bold 10.5px Segoe UI";
+      ctx.fillText(
+        `SUPERVISORES (${ger.supervisores.length})`,
+        gx + BOX_PAD + 2,
+        BOX_SUP_Y + 22
+      );
+
+      let sy = BOX_SUP_Y + 34;
+      ger.supervisores.forEach((s) => {
+        const innerW = COL_W - BOX_PAD * 2;
+        const accentSup = s.ehAdm ? "#A855F7" : corGer;
+
+        drawRoundedRect(ctx, gx + BOX_PAD, sy, innerW, SUP_CARD_H, 10, "#16202E", "#223246", 1);
+        ctx.fillStyle = accentSup;
+        ctx.fillRect(gx + BOX_PAD, sy + 8, 4, SUP_CARD_H - 16);
+
+        const badgeW = 78;
+        const badgeX = gx + BOX_PAD + innerW - badgeW - 12;
+        drawRoundedRect(
+          ctx,
+          badgeX,
+          sy + (SUP_CARD_H - 28) / 2,
+          badgeW,
+          28,
+          14,
+          "#0E2F1E",
+          "#00E676",
+          1
+        );
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#00E676";
+        ctx.font = "bold 13px Segoe UI";
+        ctx.fillText(
+          `${s.qtd} OP${s.qtd === 1 ? "" : "s"}`,
+          badgeX + badgeW / 2,
+          sy + SUP_CARD_H / 2 + 5
+        );
+
+        const textMaxW = innerW - badgeW - 34;
+        ctx.textAlign = "left";
+        ctx.fillStyle = "#F3F5F8";
+        ctx.font = "bold 15px Segoe UI";
+        const nomeExib = s.ehAdm ? `${s.supervisor}  [ADM]` : s.supervisor;
+        ctx.fillText(
+          wrapCanvasText(ctx, nomeExib, textMaxW, 1)[0],
+          gx + BOX_PAD + 14,
+          sy + 24
+        );
+
+        const setoresStr =
+          s.setoresLista.length > 1
+            ? s.setoresLista.map((st) => `${st.nome} (${st.qtd})`).join(" • ")
+            : s.setoresTexto;
+        ctx.fillStyle = "#94A3B8";
+        ctx.font = "600 11px Segoe UI";
+        const linhasSetor = wrapCanvasText(ctx, setoresStr, textMaxW, 2);
+        linhasSetor.forEach((ln, li) => {
+          ctx.fillText(ln, gx + BOX_PAD + 14, sy + 42 + li * 14);
+        });
+
+        sy += SUP_CARD_H + SUP_CARD_GAP;
+      });
+    });
+
+    // 6. Rodapé
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#64748B";
+    ctx.font = "12px Segoe UI";
+    ctx.fillText(
+      `Gerado em 4K Ultra HD pelo Spectre OS em ${new Date().toLocaleString("pt-BR")}`,
+      PAD,
+      H - 18
+    );
+
+    exportarCanvasPNG(
+      cv,
+      `ORGANOGRAMA_CAPACITY_C6_${hoje.replace(/\//g, "-")}_4K.png`,
+      copiarClipboard
+    );
+  } catch (e) {
+    alert("Erro ao gerar Organograma PNG: " + e.message);
+  }
+}
+
 function renderCapacity() {
-    const tbody = document.getElementById("tbody-capacity");
+  const tbody = document.getElementById("tbody-capacity");
   if (!tbody) return;
 
   const selSetor = document.getElementById("filtro-cap-setor");
@@ -1873,193 +2391,20 @@ function renderCapacity() {
 
   const base = obterBaseCapacityAtivos();
   const porSetor = {};
-  let curta = 0, longa = 0;
+  let curta = 0,
+    longa = 0;
   base.forEach((o) => {
     porSetor[o.setor] = (porSetor[o.setor] || 0) + 1;
     if (o.faixa === "Faixa Curta") curta++;
     else if (o.faixa === "Faixa Longa") longa++;
   });
 
-  function montarHierarquiaCapacity(base) {
-  const mapaGerente = {};
-  (op.setores || []).forEach((s) => {
-    mapaGerente[s.nome] = (s.gerente || "Sem Gerente").trim() || "Sem Gerente";
-  });
-
-  const porGerente = {};
-  base.forEach((o) => {
-    const ger = mapaGerente[o.setor] || "Sem Gerente";
-    const sup = o.supervisor && o.supervisor !== "--" ? o.supervisor : "Sem Supervisor";
-    const chaveSup = `${sup}::${o.setor}`;
-    if (!porGerente[ger]) porGerente[ger] = { total: 0, sups: {} };
-    porGerente[ger].total += 1;
-    if (!porGerente[ger].sups[chaveSup]) {
-      porGerente[ger].sups[chaveSup] = { supervisor: sup, setor: o.setor, qtd: 0 };
-    }
-    porGerente[ger].sups[chaveSup].qtd += 1;
-  });
-
-  return Object.entries(porGerente).sort(([, dA], [, dB]) => dB.total - dA.total);
-}
-
-function renderHierarquiaCapacity(base) {
-  const box = document.getElementById("grid-hierarquia-capacity");
-  const info = document.getElementById("lbl-hierarquia-info");
-  if (!box) return;
-
-  const lista = montarHierarquiaCapacity(base);
-  const totalAdm = base.filter((o) => /ADM|ADMIN/i.test(o.setor)).length;
-  if (info) {
-    info.textContent = `Total Geral: ${base.length} ativo(s) • ${lista.length} gerente(s) • ADM: ${totalAdm}`;
-  }
-
-  box.innerHTML =
-    lista
-      .map(([gerente, dados]) => {
-        const supsOrd = Object.values(dados.sups).sort((a, b) => b.qtd - a.qtd);
-        const linhas = supsOrd
-          .map((s) => {
-            const ehAdm = /ADM|ADMIN/i.test(s.setor);
-            return `<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:8px;background:#0F141D;margin-top:6px;">
-              <div>
-                <strong style="color:#EDF4F8;">${esc(s.supervisor)}</strong>
-                <div class="sub-cell">${esc(s.setor)} ${ehAdm ? '<span class="pill pill-c6" style="margin-left:4px;">ADM</span>' : ""}</div>
-              </div>
-              <span class="pill pill-ok" style="font-size:13px;">${s.qtd} OP${s.qtd === 1 ? "" : "s"}</span>
-            </div>`;
-          })
-          .join("");
-
-        return `<div style="background:#131924;border:1px solid #1E2A3A;border-top:3px solid #00E676;border-radius:14px;padding:14px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div>
-              <div style="font-size:11px;color:#7893A8;font-weight:700;text-transform:uppercase;">Gerente</div>
-              <div style="font-size:17px;font-weight:800;color:#EDF4F8;">${esc(gerente)}</div>
-            </div>
-            <div style="text-align:right;">
-              <div style="font-size:22px;font-weight:800;color:#00E676;">${dados.total}</div>
-              <div style="font-size:11px;color:#7893A8;">OPs no total</div>
-            </div>
-          </div>
-          ${linhas}
-        </div>`;
-      })
-      .join("") || `<div class="empty-cell">Nenhum operador ativo cadastrado.</div>`;
-}
-
-function gerarHierarquiaCapacityPNG(copiarClipboard = false) {
-  try {
-    const base = obterBaseCapacityAtivos();
-    if (!base.length) return alert("Nenhum funcionário ativo cadastrado.");
-
-    const lista = montarHierarquiaCapacity(base);
-    const totalAdm = base.filter((o) => /ADM|ADMIN/i.test(o.setor)).length;
-    const hoje = new Date().toLocaleDateString("pt-BR");
-
-    const PAD = 36, GAP = 22, COL_W = 520;
-    const NUM_COLS = Math.min(Math.max(lista.length, 1), 3);
-    const W = PAD * 2 + NUM_COLS * COL_W + (NUM_COLS - 1) * GAP;
-    const colunas = Array.from({ length: NUM_COLS }, () => ({ h: 0, itens: [] }));
-
-    lista.forEach(([ger, dados]) => {
-      let menor = 0;
-      for (let i = 1; i < NUM_COLS; i++) {
-        if (colunas[i].h < colunas[menor].h) menor = i;
-      }
-      const qtdSups = Object.keys(dados.sups).length;
-      const altCard = 78 + qtdSups * 46 + 18;
-      colunas[menor].itens.push([ger, dados, altCard]);
-      colunas[menor].h += altCard + GAP;
-    });
-
-    const TOP_Y = 140;
-    const H = TOP_Y + Math.max(...colunas.map((c) => c.h), 180) + 46;
-    const SCALE = Math.min(3840 / W, 2.5);
-    const cv = document.createElement("canvas");
-    cv.width = Math.round(W * SCALE);
-    cv.height = Math.round(H * SCALE);
-    const ctx = cv.getContext("2d");
-    ctx.scale(SCALE, SCALE);
-
-    ctx.fillStyle = "#060D13";
-    ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "#00E676";
-    ctx.fillRect(0, 0, W, 6);
-
-    ctx.fillStyle = "#00E676";
-    ctx.font = "bold 13px Segoe UI";
-    ctx.fillText("SPECTRE OS • CAPACITY HIERÁRQUICO (GERAL + ADM)", PAD, 38);
-    ctx.fillStyle = "#EDF4F8";
-    ctx.font = "bold 28px Segoe UI";
-    ctx.fillText(`Gerentes → Supervisores → OPs (${hoje})`, PAD, 76);
-
-    ctx.fillStyle = "#0D1B26";
-    ctx.fillRect(PAD, 92, W - PAD * 2, 34);
-    ctx.fillStyle = "#8EF5BE";
-    ctx.font = "bold 14px Segoe UI";
-    ctx.fillText(`TOTAL GERAL ATIVOS: ${base.length}   •   GERENTES: ${lista.length}   •   ADM: ${totalAdm}`, PAD + 14, 114);
-
-    colunas.forEach((col, ci) => {
-      const x = PAD + ci * (COL_W + GAP);
-      let y = TOP_Y;
-      col.itens.forEach(([ger, dados, altCard]) => {
-        ctx.fillStyle = "#0D1B26";
-        ctx.fillRect(x, y, COL_W, altCard);
-        ctx.fillStyle = "#00E676";
-        ctx.fillRect(x, y, COL_W, 4);
-
-        ctx.fillStyle = "#7893A8";
-        ctx.font = "bold 11px Segoe UI";
-        ctx.fillText("GERENTE", x + 16, y + 26);
-        ctx.fillStyle = "#EDF4F8";
-        ctx.font = "bold 20px Segoe UI";
-        ctx.fillText(ger.toUpperCase(), x + 16, y + 50);
-
-        ctx.fillStyle = "#00E676";
-        ctx.font = "bold 24px Segoe UI";
-        ctx.textAlign = "right";
-        ctx.fillText(`${dados.total} OPs`, x + COL_W - 16, y + 48);
-        ctx.textAlign = "left";
-
-        let ry = y + 70;
-        Object.values(dados.sups)
-          .sort((a, b) => b.qtd - a.qtd)
-          .forEach((s) => {
-            ctx.fillStyle = "#122433";
-            ctx.fillRect(x + 14, ry, COL_W - 28, 38);
-            ctx.fillStyle = "#EDF4F8";
-            ctx.font = "bold 14px Segoe UI";
-            ctx.fillText(s.supervisor, x + 26, ry + 17);
-            ctx.fillStyle = "#7893A8";
-            ctx.font = "11px Segoe UI";
-            ctx.fillText(s.setor, x + 26, ry + 32);
-
-            ctx.fillStyle = "#00D4FF";
-            ctx.font = "bold 15px Segoe UI";
-            ctx.textAlign = "right";
-            ctx.fillText(`${s.qtd} OP${s.qtd === 1 ? "" : "s"}`, x + COL_W - 26, ry + 24);
-            ctx.textAlign = "left";
-            ry += 46;
-          });
-
-        y += altCard + GAP;
-      });
-    });
-
-    exportarCanvasPNG(cv, `HIERARQUIA_CAPACITY_${hoje.replace(/\//g, "-")}_4K.png`, copiarClipboard);
-  } catch (e) {
-    alert("Erro ao gerar Hierarquia PNG: " + e.message);
-  }
-}
-
-
   document.getElementById("kpi-cap-total").textContent = base.length;
   document.getElementById("kpi-cap-curta").textContent = curta;
   document.getElementById("kpi-cap-longa").textContent = longa;
   document.getElementById("kpi-cap-setores").textContent = Object.keys(porSetor).length;
 
-  // Gráfico de headcount por setor
-    const setoresOrd = Object.entries(porSetor).sort((a, b) => b[1] - a[1]);
+  const setoresOrd = Object.entries(porSetor).sort((a, b) => b[1] - a[1]);
   if (charts.capacitySetor) charts.capacitySetor.destroy();
   const cvChart = document.getElementById("chartCapacitySetor");
   if (cvChart) {
@@ -2067,57 +2412,63 @@ function gerarHierarquiaCapacityPNG(copiarClipboard = false) {
       type: "bar",
       data: {
         labels: setoresOrd.map((x) => x[0]),
-        datasets: [{
-          label: "Ativos no Setor",
-          data: setoresOrd.map((x) => x[1]),
-          backgroundColor: "#00D4FF",
-          borderRadius: 6,
-          maxBarThickness: 42,
-        }],
+        datasets: [
+          {
+            label: "Ativos no Setor",
+            data: setoresOrd.map((x) => x[1]),
+            backgroundColor: "#00D4FF",
+            borderRadius: 6,
+            maxBarThickness: 42,
+          },
+        ],
       },
       options: optBar,
     });
   }
 
-  // Filtros da tabela
-  const busca = (document.getElementById("busca-cap")?.value || "").trim().toLowerCase();
+  const busca = (document.getElementById("busca-cap")?.value || "")
+    .trim()
+    .toLowerCase();
   const fSetor = selSetor?.value || "TODOS";
   const fFaixa = document.getElementById("filtro-cap-faixa")?.value || "TODAS";
 
   const filtrados = base.filter((o) => {
     if (fSetor !== "TODOS" && o.setor !== fSetor) return false;
     if (fFaixa !== "TODAS" && o.faixa !== fFaixa) return false;
-    if (busca && !`${o.nome} ${o.login} ${o.setor} ${o.supervisor} ${o.admissao}`.toLowerCase().includes(busca)) return false;
+    if (
+      busca &&
+      !`${o.nome} ${o.login} ${o.setor} ${o.supervisor} ${o.admissao}`
+        .toLowerCase()
+        .includes(busca)
+    )
+      return false;
     return true;
   });
 
   document.getElementById("lbl-qtd-cap").textContent = `${filtrados.length} ativo(s)`;
-  tbody.innerHTML = filtrados.map((o) => {
-    const pillFx = o.faixa === "Faixa Curta" ? "pill-safra" : o.faixa === "Faixa Longa" ? "pill-warn" : "pill-c6";
-    return `<tr>
-      <td><strong>${esc(o.setor)}</strong></td>
-      <td>${esc(o.supervisor)}</td>
-      <td><strong>${esc(o.nome)}</strong><div class="sub-cell"><code>${esc(o.login)}</code></div></td>
-      <td><span class="pill ${pillFx}">${esc(o.faixa)}</span></td>
-      <td><strong>${esc(o.admissao)}</strong></td>
-      <td><span class="pill pill-ok">ATIVO</span></td>
-    </tr>`;
-  }).join("") || `<tr><td colspan="6" class="empty-cell">Nenhum funcionário ativo encontrado.</td></tr>`;
-  tbody.innerHTML = filtrados.map((o) => {
-    const pillFx = o.faixa === "Faixa Curta" ? "pill-safra" : o.faixa === "Faixa Longa" ? "pill-warn" : "pill-c6";
-    return `<tr>
-      <td><strong>${esc(o.setor)}</strong></td>
-      <td>${esc(o.supervisor)}</td>
-      <td><strong>${esc(o.nome)}</strong><div class="sub-cell"><code>${esc(o.login)}</code></div></td>
-      <td><span class="pill ${pillFx}">${esc(o.faixa)}</span></td>
-      <td><strong>${esc(o.admissao)}</strong></td>
-      <td><span class="pill pill-ok">ATIVO</span></td>
-    </tr>`;
-  }).join("") || `<tr><td colspan="6" class="empty-cell">Nenhum funcionário ativo encontrado.</td></tr>`;
+  tbody.innerHTML =
+    filtrados
+      .map((o) => {
+        const pillFx =
+          o.faixa === "Faixa Curta"
+            ? "pill-safra"
+            : o.faixa === "Faixa Longa"
+            ? "pill-warn"
+            : "pill-c6";
+        return `<tr>
+          <td><strong>${esc(o.setor)}</strong></td>
+          <td>${esc(o.supervisor)}</td>
+          <td><strong>${esc(o.nome)}</strong><div class="sub-cell"><code>${esc(o.login)}</code></div></td>
+          <td><span class="pill ${pillFx}">${esc(o.faixa)}</span></td>
+          <td><strong>${esc(o.admissao)}</strong></td>
+          <td><span class="pill pill-ok">ATIVO</span></td>
+        </tr>`;
+      })
+      .join("") ||
+    `<tr><td colspan="6" class="empty-cell">Nenhum funcionário ativo encontrado.</td></tr>`;
 
-  renderHierarquiaCapacity(base);   // <--- COLA AQUI!
+  renderHierarquiaCapacity(base);
 }
-
 
 function gerarCapacityPNG(copiarClipboard = false) {
   try {
@@ -2300,12 +2651,16 @@ renderCapacity();
 
 async function salvarSetor() {
   try {
+    const gerenteBruto = document.getElementById("inp-setor-gerente")?.value || "";
+    const gerentePadrao = gerenteBruto.trim()
+      ? normalizarGerenteInfo(gerenteBruto).nome
+      : "";
     await postAPI("/api/setor", {
       acao: "salvar",
       nome_antigo: document.getElementById("inp-setor-antigo").value.trim(),
       nome: document.getElementById("inp-setor-nome").value,
       supervisor: document.getElementById("inp-setor-sup").value,
-      gerente: document.getElementById("inp-setor-gerente")?.value || "",
+      gerente: gerentePadrao,
     });
     location.reload();
   } catch (e) {
@@ -2442,122 +2797,6 @@ async function importarAbsExcel() {
   }
 }
 
-// =========================================================================
-// 4. IDs DE E-MAIL (SAFRA & C6)
-// =========================================================================
-let bancoFiltro = "TODOS";
-
-function renderEmails() {
-  const termo = document.getElementById("busca-email").value.trim().toLowerCase();
-  const lista = (DATA.emails_ids || []).filter(
-    (i) =>
-      (bancoFiltro === "TODOS" || i.banco === bancoFiltro) &&
-      (!termo ||
-        `${i.id} ${i.campanha} ${i.texto || ""}`.toLowerCase().includes(termo))
-  );
-
-  document.getElementById("tbody-emails").innerHTML =
-    lista
-      .map(
-        (i, idx) => `<tr>
-          <td><span class="pill ${
-            i.banco === "SAFRA" ? "pill-safra" : "pill-c6"
-          }">${esc(i.banco)}</span></td>
-          <td><strong>${esc(i.id)}</strong></td>
-          <td>
-            <strong>${esc(i.campanha)}</strong>
-            <div class="sub-cell" style="max-width:340px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(
-              i.texto || ""
-            )}</div>
-          </td>
-          <td>${esc(i.data)}</td>
-          <td><span class="pill ${
-            i.status === "ATIVO" ? "pill-ok" : "pill-bad"
-          }">${esc(i.status)}</span></td>
-          <td style="white-space:nowrap;">
-            <button class="btn btn-sm" onclick="copiar('${esc(
-              i.id
-            )}').then(() => mostrarToast('📋 ID copiado!'))">📋 ID</button>
-            ${
-              i.texto || i.imagem
-                ? `<button class="btn btn-sm btn-accent" onclick="abrirModalEmail(${idx})">🖼️ Ver</button>`
-                : ""
-            }
-            <button class="btn btn-danger" onclick="excluirEmail('${esc(
-              i.id
-            )}')">✕</button>
-          </td>
-        </tr>`
-      )
-      .join("") ||
-    `<tr><td colspan="6" class="empty-cell">Nenhum ID cadastrado.</td></tr>`;
-
-  window._emailsFiltrados = lista;
-}
-
-function abrirModalEmail(idx) {
-  const item = (window._emailsFiltrados || [])[idx];
-  if (!item) return;
-  document.getElementById(
-    "modal-titulo"
-  ).textContent = `${item.banco} — ID ${item.id} (${item.campanha})`;
-  document.getElementById("modal-texto").textContent =
-    item.texto || "(Sem texto cadastrado)";
-  const imgEl = document.getElementById("modal-img");
-  if (item.imagem) {
-    imgEl.src = item.imagem;
-    imgEl.style.display = "block";
-  } else {
-    imgEl.style.display = "none";
-  }
-  document.getElementById("modal-email").classList.add("open");
-}
-
-async function salvarEmailID() {
-  const imgInp = document.getElementById("em-img");
-  let imgB64 = "",
-    imgNome = "";
-  if (imgInp.files.length) {
-    imgB64 = await lerArquivoBase64(imgInp.files[0]);
-    imgNome = imgInp.files[0].name;
-  }
-  try {
-    await postAPI("/api/email", {
-      acao: "salvar",
-      banco: document.getElementById("em-banco").value,
-      id: document.getElementById("em-id").value,
-      campanha: document.getElementById("em-camp").value,
-      texto: document.getElementById("em-texto").value,
-      status: document.getElementById("em-status").value,
-      imagem_base64: imgB64,
-      imagem_nome: imgNome,
-    });
-    location.reload();
-  } catch (e) {
-    alert("Erro ao salvar ID (verifique se bi_server.py está rodando): " + e.message);
-  }
-}
-
-async function excluirEmail(id) {
-  if (!confirm(`Excluir o ID "${id}"?`)) return;
-  try {
-    await postAPI("/api/email", { acao: "excluir", id });
-    location.reload();
-  } catch (e) {
-    alert(e.message);
-  }
-}
-
-document.querySelectorAll(".toolbar .filter-btn").forEach((btn) =>
-  btn.addEventListener("click", () => {
-    document
-      .querySelectorAll(".toolbar .filter-btn")
-      .forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    bancoFiltro = btn.dataset.banco;
-    renderEmails();
-  })
-);
 document.getElementById("busca-email").addEventListener("input", renderEmails);
 renderEmails();
 
@@ -2579,7 +2818,7 @@ async function consultarCargaC6(modo) {
     const basePub = window.SPECTRE_BASE_ATIVA_C6;
     if (!basePub || !basePub.contratos) {
       lbl.textContent = "⚠️ Base pública de contratos ainda não foi publicada.";
-      tbody.innerHTML = `<tr><td colspan="5" class="empty-cell">Atualize os gráficos e publique no GitHub para liberar a consulta.</td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="6" class="empty-cell">Atualize os gráficos e publique no GitHub para liberar a consulta.</td></tr>`;
       return;
     }
     const termoUp = termo.toUpperCase();
@@ -2601,6 +2840,7 @@ async function consultarCargaC6(modo) {
         <td><strong><code>${esc(termoUp)}</code></strong></td>
         <td><span class="pill pill-bad">NÃO ESTÁ NA BASE ATUAL</span></td>
         <td>--</td>
+        <td>--</td>
         <td>Carga ref.: ${esc(basePub.data)}</td>
         <td><button class="btn btn-sm" onclick="copiar('${esc(termoUp)}').then(() => mostrarToast('📋 Contrato copiado!'))">📋 Copiar</button></td>
       </tr>`;
@@ -2612,6 +2852,7 @@ async function consultarCargaC6(modo) {
           <td><strong><code>${esc(ct)}</code></strong></td>
           <td><span class="pill pill-ok">ATIVO NA BASE</span></td>
           <td>Faixa: <strong>${esc(fx)}</strong></td>
+          <td>--</td>
           <td>Na carga de <strong>${esc(basePub.data)}</strong></td>
           <td><button class="btn btn-sm" onclick="copiar('${esc(ct)}').then(() => mostrarToast('📋 Contrato copiado!'))">📋 Copiar</button></td>
         </tr>`
@@ -2623,7 +2864,7 @@ async function consultarCargaC6(modo) {
 
   lbl.textContent = "⏳ Consultando tabela CARGA_C6 no MySQL...";
   tbody.innerHTML =
-    `<tr><td colspan="5" class="empty-cell">Consultando banco de dados...</td></tr>`;
+    `<tr><td colspan="6" class="empty-cell">Consultando banco de dados...</td></tr>`;
 
   try {
     const r = await postAPI("/api/carga/consultar", { modo, termo, limite: 500 });
@@ -2662,11 +2903,10 @@ async function consultarCargaC6(modo) {
         })
         .join("") ||
       `<tr><td colspan="6" class="empty-cell">Nenhum contrato encontrado para essa consulta.</td></tr>`;
-      ;
   } 
   catch (e) {
     lbl.textContent = "❌ Erro ao consultar MySQL";
-    tbody.innerHTML = `<tr><td colspan="5" class="empty-cell" style="color:#FF4D6D;">Erro: ${esc(
+    tbody.innerHTML = `<tr><td colspan="6" class="empty-cell" style="color:#FF4D6D;">Erro: ${esc(
       e.message
     )}</td></tr>`;
   }
@@ -2686,8 +2926,10 @@ function baixarCargaCSV(tipo) {
 // --- BOTÃO ATUALIZAR SQL ---
 async function atualizarGraficosBI() {
   const btn = document.getElementById("btn-atualizar-bi");
-  btn.disabled = true;
-  btn.textContent = "⏳ Atualizando SQL...";
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = "⏳ Atualizando SQL...";
+  }
   try {
     await postAPI("/atualizar-bi", {});
     location.reload();
@@ -2695,18 +2937,17 @@ async function atualizarGraficosBI() {
     alert(
       "Deixe o bi_server.py rodando para usar o botão.\n\nDetalhe: " + e.message
     );
-    btn.disabled = false;
-    btn.textContent = "🔄 Atualizar Gráficos";
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = "🔄 Atualizar Gráficos";
+    }
   }
 }
 
 // =========================================================================
 // 6. MODO PÚBLICO (SOMENTE LEITURA) & AUTO-ATUALIZAÇÃO (GITHUB PAGES)
 // =========================================================================
-const IS_PUBLIC_MODE =
-  typeof window.IS_PUBLIC_MODE !== "undefined"
-    ? window.IS_PUBLIC_MODE
-    : (window.location.protocol === "file:" || window.location.hostname.includes("github.io"));
+
 
 (function inicializarModoPublicoEAutoSync() {
   if (!IS_PUBLIC_MODE) return;
@@ -2720,7 +2961,9 @@ const IS_PUBLIC_MODE =
     body.modo-publico #btn-atualizar-bi,
     body.modo-publico #btn-analisar-saidas,
     body.modo-publico #btn-importar-abs,
+    body.modo-publico #btn-atualizar-faixas,
     body.modo-publico #sel-periodo-motivos,
+    body.modo-publico #sel-periodo-faixas,
     body.modo-publico button[onclick*="salvarSetor"],
     body.modo-publico button[onclick*="excluirSetor"],
     body.modo-publico button[onclick*="editarSetor"],
@@ -2731,8 +2974,6 @@ const IS_PUBLIC_MODE =
     body.modo-publico button[onclick*="reativarOperador"],
     body.modo-publico button[onclick*="alternarAtestado"],
     body.modo-publico button[onclick*="importarAbsExcel"],
-    body.modo-publico button[onclick*="salvarEmailID"],
-    body.modo-publico button[onclick*="excluirEmail"],
     body.modo-publico button[onclick*="consultarCargaC6('base')"],
     body.modo-publico button[onclick*="consultarCargaC6('saidas_dia')"],
     body.modo-publico button[onclick*="consultarCargaC6('saidas_mes')"],
@@ -2754,7 +2995,6 @@ const IS_PUBLIC_MODE =
     "inp-setor-nome",
     "inp-op-login",
     "inp-abs-file",
-    "em-id",
   ].forEach((id) => {
     const el = document.getElementById(id);
     const panel = el ? el.closest(".panel") : null;

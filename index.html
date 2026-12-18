@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SPECTRE OS v4.4 — Painel Operacional BI</title>
+  <title>SPECTRE OS v5.0 — Painel Operacional BI</title>
   <link rel="stylesheet" href="assets/spectre_bi.css" />
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script src="dados/spectre_bi_data.js" onerror="console.log('Modo demonstração')"></script>
   <script src="dados/base_ativa_c6.js" onerror="console.log('Base ativa pública indisponível')"></script>
 </head>
 <body>
   <aside class="sidebar">
     <div class="brand">
-      <div class="tag">SPECTRE OS v4.4</div>
+      <div class="tag">SPECTRE OS v5.0</div>
       <h1>Central BI</h1>
       <div class="status-pill"><span class="status-dot"></span> DADOS LOCAIS</div>
     </div>
@@ -24,7 +24,6 @@
         <button class="active" data-tab="tab-campanhas">🎯 Campanhas &amp; Descontos</button>
         <button data-tab="tab-carga">📦 Dados de Carga (C6)</button>
         <button data-tab="tab-operadores">👥 Operadores ABS (C6)</button>
-        <button data-tab="tab-emails">📧 IDs E-mail (Safra / C6)</button>
       </div>
     </div>
 
@@ -43,7 +42,7 @@
       </div>
       <div class="badges">
         <button id="btn-atualizar-bi" class="btn btn-accent" onclick="atualizarGraficosBI()">🔄 Atualizar Gráficos</button>
-        <div class="badge">Ambiente: <strong>Spectre OS v4.4</strong></div>
+        <div class="badge">Ambiente: <strong>Spectre OS v5.0</strong></div>
         <div class="badge">Atualização: <strong id="badge-upd">--</strong></div>
       </div>
     </header>
@@ -158,7 +157,6 @@
           <div class="chart-box tall"><canvas id="chartCargaDiaria"></canvas></div>
         </div>
 
-        <!-- GRÁFICO DE PIZZA: MOTIVOS DE SAÍDA DA BASE -->
         <div class="panel">
           <div class="panel-header">
             <div>
@@ -192,8 +190,6 @@
         </div>
       </div>
 
-      <!-- CONSULTA DE CONTRATOS NA CARGA_C6 (MYSQL AO VIVO) -->
-             <!-- GRÁFICO: ENTRADAS VS SAÍDAS POR FAIXA DE ENTRADA (AGING_ENTRADA) -->
       <div class="panel">
         <div class="panel-header">
           <div>
@@ -228,7 +224,6 @@
         </div>
       </div>
 
-      <!-- CONSULTA DE CONTRATOS NA CARGA_C6 (MYSQL AO VIVO) -->
       <div class="panel">
         <div class="panel-header">
           <div>
@@ -253,15 +248,6 @@
         <div class="table-wrap scroll-lg">
           <table>
             <thead>
-              <tr>
-                <th>Contrato / Cliente</th>
-                <th>Status / Motivo</th>
-                <th>Detalhe / Faixa</th>
-                <th>Última Carga / Saída</th>
-                <th>Ação</th>
-              </tr>
-            </thead>
-                        <thead>
               <tr>
                 <th>Contrato / Cliente</th>
                 <th>Status / Motivo</th>
@@ -304,7 +290,6 @@
         </div>
       </div>
 
-      <!-- Barra de Importação em Lote + Relatórios 4K -->
       <div class="panel">
         <div class="panel-header">
           <h3>📥 Importar Planilhas de ABS (Excel / CSV) &amp; Exportar Relatórios 4K</h3>
@@ -320,14 +305,13 @@
         </div>
       </div>
 
-      <!-- Setores e Cadastro de Operadores -->
       <div class="charts-grid-2">
         <div class="panel">
           <div class="panel-header">
             <h3>🏢 Setores &amp; Supervisores</h3>
             <span id="lbl-qtd-setores">0 setores</span>
           </div>
-                    <div class="form-row mb-12">
+          <div class="form-row mb-12">
             <input type="hidden" id="inp-setor-antigo" />
             <input type="text" id="inp-setor-nome" placeholder="Nome do Setor (ex: C6 Cobrança ou ADM)" style="flex:1;" />
             <input type="text" id="inp-setor-sup" placeholder="Supervisor" style="flex:1;" />
@@ -344,15 +328,14 @@
                   <th>Ação</th>
                 </tr>
               </thead>
-                            <tbody id="tbody-setores"></tbody>
+              <tbody id="tbody-setores"></tbody>
             </table>
           </div>
-        </div> <!-- fecha o card Setores & Supervisores -->
+        </div>
 
         <div class="panel">
           <div class="panel-header">
             <h3>➕ Cadastrar / Editar / Desligar Operador</h3>
-
             <div class="toolbar">
               <span id="lbl-qtd-cad-op">0 ativos</span>
               <input type="text" id="busca-cad-op" placeholder="Filtrar cadastro..." oninput="renderCadastroOperadores()" style="width:130px;padding:4px 8px;" />
@@ -391,7 +374,6 @@
         </div>
       </div>
 
-      <!-- Gráfico Diário + Detalhamento do Dia com Virada de Mês -->
       <div class="charts-grid-op">
         <div class="panel">
           <div class="panel-header">
@@ -443,7 +425,6 @@
         </div>
       </div>
 
-      <!-- NOVO PAINEL: Detalhamento do Operador (Quadro Completo com Ativos e Desligados) -->
       <div class="panel">
         <div class="panel-header">
           <div class="toolbar">
@@ -451,12 +432,12 @@
             <span id="lbl-qtd-detalhe-op" class="badge">0 operadores</span>
           </div>
           <div class="toolbar">
-            <input 
-              type="text" 
-              id="busca-detalhe-op" 
-              placeholder="Pesquisar por nome, login, equipe, sup..." 
-              oninput="renderDetalhamentoOperadores()" 
-              style="min-width:230px;padding:5px 9px;" 
+            <input
+              type="text"
+              id="busca-detalhe-op"
+              placeholder="Pesquisar por nome, login, equipe, sup..."
+              oninput="renderDetalhamentoOperadores()"
+              style="min-width:230px;padding:5px 9px;"
             />
             <select id="filtro-status-detalhe-op" onchange="renderDetalhamentoOperadores()" style="padding:5px 9px;">
               <option value="TODOS">Todos (Ativos &amp; Desligados)</option>
@@ -494,7 +475,6 @@
         </div>
       </div>
 
-      <!-- Ranking do Mês + Log de Movimentações -->
       <div class="charts-grid-2">
         <div class="panel">
           <div class="panel-header">
@@ -538,108 +518,47 @@
       </div>
     </section>
 
-    <!-- ABA 4: IDs DE E-MAIL (SAFRA & C6) -->
-    <section id="tab-emails" class="tab-page">
-      <div class="form-row mb-8">
-        <input type="text" id="inp-url-sheets-emails" placeholder="Cole a URL /exec do Apps Script (AÇÕES MASSIVAS)..." style="flex:1;" />
-      <button id="btn-sync-sheets-emails" class="btn btn-cyan" onclick="sincronizarEmailsSheets()">🔄 Sincronizar AÇÕES MASSIVAS</button>
-    </div>
-      <div class="panel">
-        <div class="panel-header">
-          <h3>➕ Cadastrar ID de E-mail (com Texto e Arte)</h3>
-          <span>Salvo direto no Spectre</span>
+    <!-- ABA 4: CAPACITY (C6) — SOMENTE ATIVOS (SEM DESLIGADOS) -->
+    <section id="tab-capacity" class="tab-page">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Total Ativos (Capacity)</div>
+          <div class="kpi-value" id="kpi-cap-total">0</div>
+          <div class="kpi-sub ok">Operadores na ativa</div>
         </div>
-        <div class="form-row mb-8">
-          <select id="em-banco">
-            <option value="SAFRA">SAFRA</option>
-            <option value="C6">C6</option>
-          </select>
-          <input type="text" id="em-id" placeholder="ID do E-mail" style="width:160px;" />
-          <input type="text" id="em-camp" placeholder="Nome da Campanha / Assunto" style="flex:1; min-width:200px;" />
-          <select id="em-status">
-            <option value="ATIVO">ATIVO</option>
-            <option value="INATIVO">INATIVO</option>
-          </select>
-          <input type="file" id="em-img" accept="image/*" style="max-width:210px;" />
+        <div class="kpi-card cyan">
+          <div class="kpi-label">Faixa Curta (≤60d)</div>
+          <div class="kpi-value" id="kpi-cap-curta">0</div>
+          <div class="kpi-sub ok">Headcount curta</div>
         </div>
-        <div class="form-row">
-          <textarea id="em-texto" rows="2" placeholder="Texto / copy do e-mail..." style="flex:1;"></textarea>
-          <button class="btn btn-accent" onclick="salvarEmailID()">💾 Salvar ID</button>
+        <div class="kpi-card amber">
+          <div class="kpi-label">Faixa Longa (61d+)</div>
+          <div class="kpi-value" id="kpi-cap-longa">0</div>
+          <div class="kpi-sub">Headcount longa</div>
+        </div>
+        <div class="kpi-card purple">
+          <div class="kpi-label">Setores / Equipes</div>
+          <div class="kpi-value" id="kpi-cap-setores">0</div>
+          <div class="kpi-sub">Com operadores ativos</div>
         </div>
       </div>
 
       <div class="panel">
         <div class="panel-header">
-          <h3>Controle de IDs de E-mail — Safra &amp; C6</h3>
+          <div>
+            <h3>📋 Capacity por Setor &amp; Admissão (Somente Ativos)</h3>
+            <span id="lbl-cap-info">Desligados ocultos automaticamente no painel e no PNG 4K</span>
+          </div>
           <div class="toolbar">
-            <button class="btn filter-btn active" data-banco="TODOS">Todos</button>
-            <button class="btn filter-btn" data-banco="SAFRA">Safra</button>
-            <button class="btn filter-btn" data-banco="C6">C6 Bank</button>
-            <input type="text" id="busca-email" placeholder="Buscar por ID, campanha ou texto..." style="min-width:230px;" />
+            <button class="btn btn-cyan" onclick="gerarCapacityPNG(false)">📸 Baixar Capacity (PNG 4K)</button>
+            <button class="btn btn-cyan" onclick="gerarCapacityPNG(true)">📋 Copiar Capacity</button>
+            <button class="btn btn-purple" onclick="gerarRelatorioCapacity()">📥 Baixar Excel (CSV)</button>
           </div>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Banco</th>
-                <th>ID</th>
-                <th>Campanha / Texto</th>
-                <th>Data</th>
-                <th>Status</th>
-                <th>Ações</th>
-              </tr>
-            </thead>
-            <tbody id="tbody-emails"></tbody>
-          </table>
-        </div>
+        <div class="chart-box compact"><canvas id="chartCapacitySetor"></canvas></div>
       </div>
-    </section>
-  
-    <!-- ABA 5: CAPACITY (C6) — SOMENTE ATIVOS (SEM DESLIGADOS) -->
-<section id="tab-capacity" class="tab-page">
-  <div class="kpi-grid">
-    <div class="kpi-card">
-      <div class="kpi-label">Total Ativos (Capacity)</div>
-      <div class="kpi-value" id="kpi-cap-total">0</div>
-      <div class="kpi-sub ok">Operadores na ativa</div>
-    </div>
-    <div class="kpi-card cyan">
-      <div class="kpi-label">Faixa Curta (≤60d)</div>
-      <div class="kpi-value" id="kpi-cap-curta">0</div>
-      <div class="kpi-sub ok">Headcount curta</div>
-    </div>
-    <div class="kpi-card amber">
-      <div class="kpi-label">Faixa Longa (61d+)</div>
-      <div class="kpi-value" id="kpi-cap-longa">0</div>
-      <div class="kpi-sub">Headcount longa</div>
-    </div>
-    <div class="kpi-card purple">
-      <div class="kpi-label">Setores / Equipes</div>
-      <div class="kpi-value" id="kpi-cap-setores">0</div>
-      <div class="kpi-sub">Com operadores ativos</div>
-    </div>
-  </div>
 
-  <div class="panel">
-    <div class="panel-header">
-      <div>
-        <h3>📋 Capacity por Setor &amp; Admissão (Somente Ativos)</h3>
-        <span id="lbl-cap-info">Desligados ocultos automaticamente no painel e no PNG 4K</span>
-      </div>
-      <div class="toolbar">
-        <button class="btn btn-cyan" onclick="gerarCapacityPNG(false)">📸 Baixar Capacity (PNG 4K)</button>
-        <button class="btn btn-cyan" onclick="gerarCapacityPNG(true)">📋 Copiar Capacity</button>
-        <button class="btn btn-purple" onclick="gerarRelatorioCapacity()">📥 Baixar Excel (CSV)</button>
-      </div>
-    </div>
-    <div class="chart-box compact"><canvas id="chartCapacitySetor"></canvas></div>
-  </div>
-
-  <div class="panel">
-    <div class="panel-header">
-      <div class="toolbar">
-              <div class="panel">
+      <div class="panel">
         <div class="panel-header">
           <div>
             <h3>🏢 Hierarquia — Gerente → Supervisores → OPs (Geral + ADM)</h3>
@@ -653,52 +572,42 @@
         <div id="grid-hierarquia-capacity" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;"></div>
       </div>
 
-        <h3>👥 Quadro de Funcionários por Setor</h3>
-        <span id="lbl-qtd-cap" class="badge">0 ativos</span>
+      <div class="panel">
+        <div class="panel-header">
+          <div class="toolbar">
+            <h3>👥 Quadro de Funcionários por Setor</h3>
+            <span id="lbl-qtd-cap" class="badge">0 ativos</span>
+          </div>
+          <div class="toolbar">
+            <input type="text" id="busca-cap" placeholder="Buscar funcionário, login ou sup..." oninput="renderCapacity()" style="min-width:220px;padding:5px 9px;" />
+            <select id="filtro-cap-setor" onchange="renderCapacity()" style="padding:5px 9px;"></select>
+            <select id="filtro-cap-faixa" onchange="renderCapacity()" style="padding:5px 9px;">
+              <option value="TODAS">Todas faixas</option>
+              <option value="Faixa Curta">Faixa Curta (≤60d)</option>
+              <option value="Faixa Longa">Faixa Longa (61d+)</option>
+              <option value="Geral">Geral / Ambas</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap scroll-lg">
+          <table>
+            <thead>
+              <tr>
+                <th>Setor / Equipe</th>
+                <th>Supervisor</th>
+                <th>Funcionário / Login</th>
+                <th>Faixa</th>
+                <th>Data Admissão</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-capacity"></tbody>
+          </table>
+        </div>
       </div>
-      <div class="toolbar">
-        <input type="text" id="busca-cap" placeholder="Buscar funcionário, login ou sup..." oninput="renderCapacity()" style="min-width:220px;padding:5px 9px;" />
-        <select id="filtro-cap-setor" onchange="renderCapacity()" style="padding:5px 9px;"></select>
-        <select id="filtro-cap-faixa" onchange="renderCapacity()" style="padding:5px 9px;">
-          <option value="TODAS">Todas faixas</option>
-          <option value="Faixa Curta">Faixa Curta (≤60d)</option>
-          <option value="Faixa Longa">Faixa Longa (61d+)</option>
-          <option value="Geral">Geral / Ambas</option>
-        </select>
-      </div>
-    </div>
-    <div class="table-wrap scroll-lg">
-      <table>
-        <thead>
-          <tr>
-            <th>Setor / Equipe</th>
-            <th>Supervisor</th>
-            <th>Funcionário / Login</th>
-            <th>Faixa</th>
-            <th>Data Admissão</th>
-            <th>Status</th>
-          </tr>
-        </thead>
-        <tbody id="tbody-capacity"></tbody>
-      </table>
-    </div>
-  </div>
-</section>
+    </section>
+  </main>
 
-
-  <!-- Modal de Visualização de E-mail -->
-  <div class="modal-bg" id="modal-email" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="modal-box">
-      <div class="panel-header" style="margin:0;">
-        <h3 id="modal-titulo">Detalhes do E-mail</h3>
-        <button class="btn btn-sm" onclick="document.getElementById('modal-email').classList.remove('open')">✕ Fechar</button>
-      </div>
-      <div id="modal-texto" class="modal-texto"></div>
-      <img id="modal-img" style="display:none;" alt="Arte do e-mail" />
-    </div>
-  </div>
-
-  <!-- Toast de Notificação -->
   <div id="spectre-toast" class="toast"></div>
 
   <script src="assets/spectre_bi.js"></script>

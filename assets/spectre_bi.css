@@ -285,7 +285,7 @@ body {
 .kpi-sub.ok { color: var(--accent); }
 .kpi-sub.bad { color: var(--danger); }
 
-/* Grids (2 colunas lado a lado em monitores e notebooks) */
+/* Grids */
 .charts-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
@@ -579,6 +579,7 @@ textarea:focus {
   align-items: center;
   justify-content: center;
   padding: 20px;
+  overflow-y: auto;
 }
 
 .modal-bg.open {
@@ -597,10 +598,14 @@ textarea:focus {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  margin: auto;
 }
 
 .modal-box img {
+  width: 100%;
   max-width: 100%;
+  height: auto;
+  object-fit: contain;
   border-radius: 10px;
   border: 1px solid var(--border);
 }
@@ -639,7 +644,6 @@ textarea:focus {
   transform: translateY(0);
 }
 
-/* Mantém 2 colunas lado a lado em monitores e notebooks; só empilha em telas estreitas */
 @media (max-width: 1366px) {
   body {
     grid-template-columns: 195px minmax(0, 1fr);
