@@ -1,5 +1,5 @@
 window.SPECTRE_BI_DATA = {
-  "atualizado_em": "17/12/2026 17:24",
+  "atualizado_em": "18/12/2026 08:32",
   "campanhas": {
     "total_no_ar": 5,
     "com_desconto": 22535,
@@ -55,12 +55,12 @@ window.SPECTRE_BI_DATA = {
     ]
   },
   "carga_c6": {
-    "ultima_data": "17/12/2026",
+    "ultima_data": "18/12/2026",
     "mes_ref": "12/2026",
-    "entradas_dia": 808,
-    "saidas_dia": 746,
-    "entradas_mes": 11137,
-    "saidas_mes": 13024,
+    "entradas_dia": 656,
+    "saidas_dia": 747,
+    "entradas_mes": 29788,
+    "saidas_mes": 31766,
     "historico": [
       {
         "data": "01/12",
@@ -117,177 +117,36 @@ window.SPECTRE_BI_DATA = {
         "saidas": 942
       },
       {
+        "data": "14/12",
+        "mes_ref": "12/2026",
+        "entradas": 8717,
+        "saidas": 10184
+      },
+      {
+        "data": "15/12",
+        "mes_ref": "12/2026",
+        "entradas": 1720,
+        "saidas": 951
+      },
+      {
         "data": "16/12",
         "mes_ref": "12/2026",
-        "entradas": 2667,
-        "saidas": 2364
+        "entradas": 10225,
+        "saidas": 9224
       },
       {
         "data": "17/12",
         "mes_ref": "12/2026",
         "entradas": 808,
         "saidas": 746
+      },
+      {
+        "data": "18/12",
+        "mes_ref": "12/2026",
+        "entradas": 656,
+        "saidas": 747
       }
-    ],
-    "motivos_saida": {
-      "periodo": "dia",
-      "ultima_data": "17/12/2026",
-      "total_saidas": 746,
-      "resumo": [
-        {
-          "motivo": "Devolução / Remanejamento C6",
-          "qtd": 554,
-          "pct": 74.3,
-          "cor": "#FF4D6D"
-        },
-        {
-          "motivo": "Pagamento / Honorários",
-          "qtd": 78,
-          "pct": 10.5,
-          "cor": "#00D4FF"
-        },
-        {
-          "motivo": "Recuperação BSC",
-          "qtd": 58,
-          "pct": 7.8,
-          "cor": "#38BDF8"
-        },
-        {
-          "motivo": "Ajuizado / Jurídico",
-          "qtd": 56,
-          "pct": 7.5,
-          "cor": "#FFB020"
-        }
-      ]
-    },
-    "faixas_movimentacao": {
-      "periodo": "mes",
-      "ultima_data": "17/12/2026",
-      "total_entradas": 11137,
-      "total_saidas": 13024,
-      "faixas": [
-        {
-          "faixa": "A - EM DIA",
-          "entradas": 2,
-          "saidas": 0,
-          "saldo": 2
-        },
-        {
-          "faixa": "A - NOVAS ENTRADAS",
-          "entradas": 7197,
-          "saidas": 5152,
-          "saldo": 2045
-        },
-        {
-          "faixa": "AA - DE 1 A 6 DIAS",
-          "entradas": 2042,
-          "saidas": 2018,
-          "saldo": 24
-        },
-        {
-          "faixa": "AAA - DE 7 A 14 DIAS",
-          "entradas": 872,
-          "saidas": 1909,
-          "saldo": -1037
-        },
-        {
-          "faixa": "B - DE 15 A 30 DIAS",
-          "entradas": 69,
-          "saidas": 2258,
-          "saldo": -2189
-        },
-        {
-          "faixa": "C - DE 31 A 60 DIAS",
-          "entradas": 678,
-          "saidas": 1102,
-          "saldo": -424
-        },
-        {
-          "faixa": "D - DE 61 A 90 DIAS",
-          "entradas": 197,
-          "saidas": 298,
-          "saldo": -101
-        },
-        {
-          "faixa": "E - DE 91 A 120 DIAS",
-          "entradas": 58,
-          "saidas": 90,
-          "saldo": -32
-        },
-        {
-          "faixa": "F - DE 121 A 150 DIAS",
-          "entradas": 10,
-          "saidas": 51,
-          "saldo": -41
-        },
-        {
-          "faixa": "G - DE 151 A 180 DIAS",
-          "entradas": 6,
-          "saidas": 23,
-          "saldo": -17
-        },
-        {
-          "faixa": "H - DE 181 A 210 DIAS",
-          "entradas": 0,
-          "saidas": 20,
-          "saldo": -20
-        },
-        {
-          "faixa": "I - DE 211 A 240 DIAS",
-          "entradas": 0,
-          "saidas": 21,
-          "saldo": -21
-        },
-        {
-          "faixa": "J - DE 241 A 270 DIAS",
-          "entradas": 0,
-          "saidas": 15,
-          "saldo": -15
-        },
-        {
-          "faixa": "L - DE 271 A 300 DIAS",
-          "entradas": 0,
-          "saidas": 12,
-          "saldo": -12
-        },
-        {
-          "faixa": "M - DE 301 A 330 DIAS",
-          "entradas": 0,
-          "saidas": 5,
-          "saldo": -5
-        },
-        {
-          "faixa": "N - DE 331 A 360 DIAS",
-          "entradas": 0,
-          "saidas": 12,
-          "saldo": -12
-        },
-        {
-          "faixa": "O - DE 361 A 540 DIAS",
-          "entradas": 3,
-          "saidas": 25,
-          "saldo": -22
-        },
-        {
-          "faixa": "P - DE 541 A 720 DIAS",
-          "entradas": 1,
-          "saidas": 6,
-          "saldo": -5
-        },
-        {
-          "faixa": "Q - DE 721 A 1080 DIAS",
-          "entradas": 2,
-          "saidas": 5,
-          "saldo": -3
-        },
-        {
-          "faixa": "R - ACIMA DE 1080 DIAS",
-          "entradas": 0,
-          "saidas": 2,
-          "saldo": -2
-        }
-      ]
-    }
+    ]
   },
   "operadores_c6": {
     "data_ref": "17/12/2026",
